@@ -90,18 +90,32 @@ h2 em{font-style:normal;color:var(--green-d)}
 .mmenu .mm-foot .btn{width:100%;height:44px;background:var(--green);color:#fff;border-radius:2px;margin-top:4px}
 
 /* ─── hero ─── */
-.hero{position:relative;padding:calc(var(--head) + 86px) 0 90px;min-height:470px;display:flex;align-items:center;overflow:hidden;isolation:isolate;background:#E9EFEC}
+.hero{position:relative;padding:calc(var(--head) + 86px) 0 90px;min-height:470px;display:flex;align-items:center;overflow:hidden;isolation:isolate;background:#0B1814}
 .hero-bg{position:absolute;inset:0;z-index:-2}
 .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 52%}
 .hero-veil{position:absolute;inset:0;z-index:-1;background:
-  linear-gradient(90deg,rgba(246,249,247,.98) 0%,rgba(246,249,247,.95) 26%,rgba(246,249,247,.78) 44%,rgba(246,249,247,.22) 66%,rgba(246,249,247,0) 80%),
-  linear-gradient(180deg,rgba(246,249,247,.55) 0%,rgba(246,249,247,0) 26%,rgba(11,42,34,.06) 100%)}
+  linear-gradient(90deg,rgba(11,24,20,.78) 0%,rgba(11,24,20,.52) 55%,rgba(11,24,20,.25) 100%),
+  linear-gradient(180deg,rgba(11,24,20,.26) 0%,rgba(11,24,20,0) 36%,rgba(11,24,20,.14) 100%)}
 .hero-in{display:block}
 .hero-copy{max-width:660px}
-.hero h1{font-size:clamp(34px,4.6vw,58px);font-weight:800;line-height:1.14;letter-spacing:-.05em;word-break:keep-all}
-.hero h1 em{font-style:normal;color:var(--green-d)}
-.hero-sub{margin-top:20px;font-size:16.5px;line-height:1.72;color:#2F463E;max-width:520px;word-break:keep-all}
+.hero h1{font-size:clamp(34px,4.6vw,58px);font-weight:800;line-height:1.14;letter-spacing:-.05em;word-break:keep-all;color:#fff}
+.hero h1 em{font-style:normal;color:#7AE2A8}
+.hero-sub{margin-top:20px;font-size:16.5px;line-height:1.72;color:rgba(255,255,255,.86);max-width:520px;word-break:keep-all}
 .hero-cta{margin-top:26px}
+.hero .btn-solid{background:#11995B;height:46px;padding:0 22px;font-size:14.5px}
+.hero .btn-solid:hover{background:#0E8650}
+
+/* ─── 5대 사업 분야 라인 바 ─── */
+.svcbar{background:#fff;border-top:1px solid #E3E8E5;border-bottom:1px solid #E3E8E5}
+.svcbar-in{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.svcbar-item{display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:9px;align-items:start;padding:19px 18px 20px;border-left:1px solid #E3E8E5;transition:background .15s}
+.svcbar-item:first-child{border-left:0;padding-left:0}
+.svcbar-item:last-child{padding-right:0}
+.svcbar-item .no{grid-column:1;grid-row:1 / span 2;font-size:12px;font-weight:700;color:var(--green-d);letter-spacing:.02em;line-height:1.45;padding-top:3px}
+.svcbar-item .nm{grid-column:2;grid-row:1;display:block;font-size:16.5px;font-weight:700;letter-spacing:-.03em;line-height:1.35;color:var(--ink)}
+.svcbar-item .kw{grid-column:2;grid-row:2;display:block;font-size:12.5px;line-height:1.5;color:var(--muted);margin-top:2px;word-break:keep-all}
+.svcbar-item:hover{background:var(--bg)}
+.svcbar-item:hover .nm{color:var(--green-d)}
 
 /* ─── about ─── */
 .about{background:#fff;padding:68px 0 72px}
@@ -319,8 +333,15 @@ h2 em{font-style:normal;color:var(--green-d)}
   .nav,.hd > .wrap > .btn{display:none}
   .burger{display:block}
   .hero{padding:calc(var(--head) + 56px) 0 60px;min-height:0}
-  .hero-veil{background:linear-gradient(180deg,rgba(246,249,247,.96) 0%,rgba(246,249,247,.9) 40%,rgba(246,249,247,.72) 64%,rgba(246,249,247,.4) 100%)}
+  .hero-veil{background:linear-gradient(180deg,rgba(11,24,20,.80) 0%,rgba(11,24,20,.73) 55%,rgba(11,24,20,.68) 100%)}
   .hero-bg img{object-position:64% 50%}
+  .hero .btn-solid{background:#11995B}
+  .svcbar-in{grid-template-columns:minmax(0,1fr)}
+  .svcbar-item{grid-template-columns:26px 96px minmax(0,1fr);column-gap:10px;align-items:baseline;padding:13px 0;border-left:0;border-top:1px solid #E3E8E5}
+  .svcbar-item:first-child{border-top:0}
+  .svcbar-item .no{grid-row:1;padding-top:0}
+  .svcbar-item .nm{grid-column:2;grid-row:1;font-size:15px}
+  .svcbar-item .kw{grid-column:3;grid-row:1;margin-top:0}
   .about-grid,.svc-grid,.ins-grid,.area-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
   .about-grid{gap:26px}
   .proc{grid-template-columns:1fr 1fr}
@@ -448,6 +469,27 @@ h2 em{font-style:normal;color:var(--green-d)}
     </div>
   </div>
 </section>
+
+<!-- ═════════ 5대 사업 분야 라인 바 ═════════ -->
+<nav class="svcbar" aria-label="5대 핵심 사업 분야">
+  <div class="wrap svcbar-in">
+    <a class="svcbar-item" href="#services" data-svc-link="1">
+      <span class="no">01</span><b class="nm">수질·폐수</b><small class="kw">폐수처리장 운영·수질 측정</small>
+    </a>
+    <a class="svcbar-item" href="#services" data-svc-link="2">
+      <span class="no">02</span><b class="nm">대기·악취</b><small class="kw">방지시설·악취 저감</small>
+    </a>
+    <a class="svcbar-item" href="#services" data-svc-link="3">
+      <span class="no">03</span><b class="nm">실내공기질</b><small class="kw">다중이용시설 측정·컨설팅</small>
+    </a>
+    <a class="svcbar-item" href="#services" data-svc-link="4">
+      <span class="no">04</span><b class="nm">환경 인허가</b><small class="kw">통합허가·배출시설 대행</small>
+    </a>
+    <a class="svcbar-item" href="#services" data-svc-link="5">
+      <span class="no">05</span><b class="nm">정밀점검</b><small class="kw">24시간 긴급대응·유지보수</small>
+    </a>
+  </div>
+</nav>
 
 <!-- ═════════ ABOUT ═════════ -->
 <section class="about" id="about">
@@ -904,6 +946,10 @@ h2 em{font-style:normal;color:var(--green-d)}
       if(k==='Home') n=0; if(k==='End') n=tabs.length-1;
       if(n!==null){ e.preventDefault(); activateTab(tabs[n].getAttribute('data-svc'), true); }
     });
+  });
+  /* 5대 사업 분야 라인 바 → 해당 탭 활성화 후 #services로 이동(앵커 기본 스크롤) */
+  $$('.svcbar-item').forEach(function(a){
+    a.addEventListener('click', function(){ activateTab(a.getAttribute('data-svc-link')); });
   });
 
   /* ── case filter ── */
