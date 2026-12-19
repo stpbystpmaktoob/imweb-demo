@@ -1097,7 +1097,13 @@ h2 em{font-style:normal;color:var(--green-d)}
     jeju:{name:'제주',short:'제주 · 서귀포',centers:'제주 협력센터',cities:'제주, 서귀포',eta:'예약 방문 · 72시간 이내',note:'도서 지역 특성상 방문 일정을 조율해 진행하며, 원격 상담을 먼저 지원합니다.'}
   };
   var CITY={}; // 도시 → 권역
-  Object.keys(REG).forEach(function(k){ REG[k].cities.split(',').forEach(function(c){ CITY[c.trim()]=k; }); });
+  Object.keys(REG).forEach(function(k){ CITY[REG[k].name]=k; REG[k].cities.split(',').forEach(function(c){ CITY[c.trim()]=k; }); });
+  CITY['서울특별시']='metro'; CITY['경기도']='metro'; CITY['경기']='metro'; CITY['인천광역시']='metro';
+  CITY['강원도']='gangwon'; CITY['강원특별자치도']='gangwon';
+  CITY['충청북도']='chungcheong'; CITY['충청남도']='chungcheong'; CITY['충북']='chungcheong'; CITY['충남']='chungcheong'; CITY['세종시']='chungcheong';
+  CITY['경상북도']='yeongnam'; CITY['경상남도']='yeongnam'; CITY['경북']='yeongnam'; CITY['경남']='yeongnam'; CITY['울산광역시']='yeongnam'; CITY['부산광역시']='yeongnam'; CITY['대구광역시']='yeongnam';
+  CITY['전라북도']='honam'; CITY['전라남도']='honam'; CITY['전북']='honam'; CITY['전남']='honam'; CITY['광주광역시']='honam';
+  CITY['제주도']='jeju'; CITY['제주특별자치도']='jeju'; CITY['서귀포시']='jeju';
   CITY['분당']='metro'; CITY['판교']='metro'; CITY['송도']='metro'; CITY['위례']='metro'; CITY['광명']='metro'; CITY['부천']='metro'; CITY['안양']='metro'; CITY['화성']='metro'; CITY['김포']='metro'; CITY['파주']='metro'; CITY['의정부']='metro';
   CITY['강남']='metro'; CITY['서초']='metro'; CITY['송파']='metro'; CITY['마포']='metro'; CITY['영등포']='metro';
   CITY['삼척']='gangwon'; CITY['태백']='gangwon'; CITY['홍천']='gangwon';
@@ -1140,8 +1146,12 @@ h2 em{font-style:normal;color:var(--green-d)}
     if(hit){
       selectRegion(hit, true);
       var r=REG[hit];
-      var josa2=(function(w){var c=w.charCodeAt(w.length-1);return (c>=0xAC00&&c<=0xD7A3&&((c-0xAC00)%28===0))?'는':'은';})(q);
-      areaResult.innerHTML='<b>'+q+'</b>'+josa2+' <b>'+r.name+'</b> 방문 지역입니다 · '+r.eta+' · 거점: '+r.centers;
+      if(q===r.name || q===r.name+'도'){
+        areaResult.innerHTML='<b>'+q+'</b> 권역입니다 · '+r.eta+' · 거점: '+r.centers;
+      } else {
+        var josa2=(function(w){var c=w.charCodeAt(w.length-1);return (c>=0xAC00&&c<=0xD7A3&&((c-0xAC00)%28===0))?'는':'은';})(q);
+        areaResult.innerHTML='<b>'+q+'</b>'+josa2+' <b>'+r.name+'</b> 방문 지역입니다 · '+r.eta+' · 거점: '+r.centers;
+      }
       areaResult.classList.remove('bad');
     } else {
       areaResult.innerHTML='「'+q+'」 검색 결과가 없습니다. <b>상담으로 방문 가능 여부를 확인</b>해 드립니다. <a href="#contact" style="color:#0B7A4C;font-weight:700;text-decoration:underline">문의하기 →</a>';
