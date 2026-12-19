@@ -1140,7 +1140,8 @@ h2 em{font-style:normal;color:var(--green-d)}
     if(hit){
       selectRegion(hit, true);
       var r=REG[hit];
-      areaResult.innerHTML='<b>'+q+'</b>은(는) <b>'+r.name+'</b> 방문 지역입니다 · '+r.eta+' · 거점: '+r.centers;
+      var josa2=(function(w){var c=w.charCodeAt(w.length-1);return (c>=0xAC00&&c<=0xD7A3&&((c-0xAC00)%28===0))?'는':'은';})(q);
+      areaResult.innerHTML='<b>'+q+'</b>'+josa2+' <b>'+r.name+'</b> 방문 지역입니다 · '+r.eta+' · 거점: '+r.centers;
       areaResult.classList.remove('bad');
     } else {
       areaResult.innerHTML='「'+q+'」 검색 결과가 없습니다. <b>상담으로 방문 가능 여부를 확인</b>해 드립니다. <a href="#contact" style="color:#0B7A4C;font-weight:700;text-decoration:underline">문의하기 →</a>';
