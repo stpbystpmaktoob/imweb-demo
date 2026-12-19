@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="ko" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에코웨이 | 환경 전문 서비스 · 수질·대기·실내공기질·환경 컨설팅</title>
+<meta name="description" content="수질·폐수, 대기·악취, 실내공기질부터 환경 인허가 컨설팅까지. 20년 현장 데이터로 진단하고 끝까지 관리하는 환경 전문 서비스 기업 에코웨이.">
+<meta name="theme-color" content="#0F4433">
+<meta property="og:title" content="에코웨이 | 환경 전문 서비스">
+<meta property="og:description" content="깨끗한 물, 맑은 공기, 그 내일을 현장에서. 수질·대기·실내공기질·환경 컨설팅 전문 서비스.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Ccircle cx='22' cy='22' r='21' fill='%230F4433'/%3E%3Cpath d='M22 9c7.5 3.2 12 8.6 12 15a12 12 0 0 1-24 0c0-6.4 4.5-11.8 12-15Z' fill='%23CBEF6B'/%3E%3Cpath d='M22 17v13M22 24c-3.2 0-5.2-2-6-5M22 27c3.2 0 5.2-2 6-5' stroke='%230F4433' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-ExtraBold.woff2") format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Instrument";src:url("assets/fonts/InstrumentSerif-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument";src:url("assets/fonts/InstrumentSerif-Italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+
+:root{
+  --ink:#0B2A22; --ink-2:#143D31; --forest:#0F4433; --green:#12A467; --green-d:#0B7A4C;
+  --lime:#CBEF6B; --mint:#E6F6EE; --mint-2:#D3EEDF; --sky:#E4F2F7;
+  --bg:#F4F8F5; --bg-2:#EEF5F0; --paper:#fff; --muted:#566B63; --soft:#7A8D86;
+  --line:rgba(11,42,34,.12); --line-2:rgba(11,42,34,.2);
+  --sh:0 30px 70px -34px rgba(11,42,34,.34); --sh-2:0 14px 34px -18px rgba(11,42,34,.25);
+  --head:76px; --r:24px;
+  --sans:"Pretendard",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --serif:"Instrument","Pretendard",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.66;letter-spacing:-.014em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--lime);color:var(--ink)}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.wrap{width:min(1240px,calc(100% - 48px));margin:0 auto;position:relative}
+section{position:relative;scroll-margin-top:calc(var(--head) + 4px)}
+h2{font-size:clamp(30px,3.6vw,52px);font-weight:800;line-height:1.16;letter-spacing:-.045em;word-break:keep-all}
+h2 em{font-style:normal;color:var(--green-d)}
+.lead{font-size:17px;line-height:1.75;color:var(--muted);max-width:600px;word-break:keep-all}
+.lab{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.22em;color:var(--green-d);text-transform:uppercase;margin-bottom:16px}
+.lab::before{content:"";width:26px;height:2px;background:var(--green);border-radius:2px}
+.sec{padding:104px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:44px;flex-wrap:wrap}
+.sec-head .lead{max-width:470px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.6,.2,1),transform .8s cubic-bezier(.2,.6,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+.no-js .rv{opacity:1;transform:none}
+.ico{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ─── buttons ─── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:48px;padding:0 22px;border-radius:999px;font-size:14.5px;font-weight:700;letter-spacing:-.01em;border:1px solid transparent;transition:transform .22s,background .22s,color .22s,border-color .22s,box-shadow .22s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-solid{background:var(--green);color:#fff;box-shadow:0 12px 26px -14px rgba(18,164,103,.9)}
+.btn-solid:hover{background:var(--green-d)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--forest)}
+.btn-line{border-color:var(--line-2);color:var(--ink);background:#fff}
+.btn-line:hover{border-color:var(--ink);background:var(--ink);color:#fff}
+.btn-ghost{border-color:rgba(11,42,34,.28);color:var(--ink);background:rgba(255,255,255,.6);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:#fff;border-color:var(--ink)}
+.btn-lg{height:56px;padding:0 28px;font-size:15.5px}
+.btn-sm{height:42px;padding:0 18px;font-size:13.5px}
+
+/* ─── header ─── */
+.hd{position:fixed;top:0;left:0;right:0;z-index:80;height:var(--head);background:rgba(255,255,255,.88);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid transparent;transition:background .3s,border-color .3s,box-shadow .3s}
+.hd.scrolled{background:rgba(255,255,255,.96);border-bottom-color:var(--line);box-shadow:0 18px 34px -28px rgba(11,42,34,.45)}
+.hd-in{height:100%;display:flex;align-items:center;gap:22px}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo-mark{width:38px;height:38px}
+.logo-txt{display:flex;flex-direction:column;line-height:1.05}
+.logo-txt b{font-size:19px;font-weight:800;letter-spacing:.08em}
+.logo-txt small{font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:.06em;margin-top:2px}
+.nav{display:flex;align-items:center;gap:2px;margin-left:auto}
+.nav a{padding:9px 14px;border-radius:999px;font-size:15px;font-weight:600;transition:background .2s,color .2s;white-space:nowrap}
+.nav a:hover{background:var(--mint)}
+.nav a.active{color:var(--green-d);background:var(--mint)}
+.hd .btn{flex:none}
+.burger{display:none;width:44px;height:44px;margin-left:auto;position:relative;z-index:90;border-radius:12px}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s,background .3s}
+.burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:28px}
+.burger.on span{background:#fff}
+.burger.on span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--green),var(--lime));z-index:100;transition:width .1s linear}
+
+/* mobile menu */
+.mmenu{position:fixed;inset:0;z-index:85;background:var(--ink);color:#fff;padding:calc(var(--head) + 22px) 26px 34px;display:flex;flex-direction:column;justify-content:space-between;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;overflow:auto}
+.mmenu.on{opacity:1;visibility:visible}
+.mmenu nav{display:flex;flex-direction:column}
+.mmenu nav a{display:flex;justify-content:space-between;align-items:baseline;padding:16px 2px;border-bottom:1px solid rgba(255,255,255,.14);font-size:25px;font-weight:700;letter-spacing:-.03em}
+.mmenu nav a span{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--lime);letter-spacing:.02em}
+.mmenu .mm-foot{margin-top:26px;display:flex;flex-direction:column;gap:12px;font-size:13.5px;color:rgba(255,255,255,.72)}
+.mmenu .mm-foot .btn{width:100%;height:52px;background:var(--lime);color:var(--ink)}
+
+/* ─── hero ─── */
+.hero{position:relative;min-height:100svh;padding:calc(var(--head) + 56px) 0 132px;display:flex;align-items:center;overflow:hidden;isolation:isolate;background:#E9F2EC}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 52%;animation:hzoom 18s cubic-bezier(.2,.6,.2,1) both}
+@keyframes hzoom{from{transform:scale(1.07)}to{transform:scale(1)}}
+.hero-veil{position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(244,249,246,.98) 0%,rgba(244,249,246,.95) 25%,rgba(244,249,246,.78) 43%,rgba(244,249,246,.22) 64%,rgba(244,249,246,0) 78%),
+  linear-gradient(180deg,rgba(244,249,246,.68) 0%,rgba(244,249,246,0) 20%,rgba(11,42,34,.08) 100%)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.52fr);gap:40px;align-items:end;width:100%}
+.hero-copy{max-width:700px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.2em;color:var(--green-d);background:rgba(255,255,255,.82);border:1px solid rgba(18,164,103,.28);border-radius:999px;padding:8px 15px;margin-bottom:24px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(18,164,103,.18);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(18,164,103,.18)}50%{box-shadow:0 0 0 8px rgba(18,164,103,.06)}}
+.hero h1{font-size:clamp(38px,5.1vw,74px);font-weight:800;line-height:1.12;letter-spacing:-.05em;word-break:keep-all}
+.hero h1 em{font-style:normal;color:var(--green-d);background:linear-gradient(transparent 64%,rgba(203,239,107,.72) 0);padding:0 2px}
+.hero-sub{margin-top:24px;font-size:17.5px;line-height:1.78;color:#31473F;max-width:520px;word-break:keep-all}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:30px;font-size:13px;font-weight:600;color:#3F564E}
+.hero-tags span{display:inline-flex;align-items:center;gap:6px}
+.hero-tags .ico{width:15px;height:15px;color:var(--green)}
+.hero-card{align-self:end;justify-self:end;width:100%;max-width:290px;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.7);border-radius:22px;padding:22px 22px 20px;box-shadow:var(--sh);margin-bottom:6px}
+.hc-badge{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--ink);border-radius:999px;padding:5px 11px}
+.hc-badge i{width:7px;height:7px;border-radius:50%;background:var(--lime)}
+.hero-card b{display:block;font-size:22px;font-weight:800;line-height:1.3;letter-spacing:-.035em;margin-top:14px}
+.hero-card p{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.55}
+.hero-card a{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:15px;font-weight:800;color:var(--green-d)}
+
+/* metrics card */
+.metrics-wrap{position:relative;z-index:6;margin-top:-78px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:var(--sh);padding:30px 10px}
+.metric{padding:4px 26px;border-right:1px solid var(--line)}
+.metric:last-child{border-right:0}
+.metric .num{font-size:clamp(30px,3.2vw,44px);font-weight:800;letter-spacing:-.045em;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.metric .num small{font-size:.56em;font-weight:800;margin-left:2px;color:var(--green-d)}
+.metric .t{font-size:14.5px;font-weight:700;margin-top:8px}
+.metric .d{font-size:12.5px;color:var(--muted);margin-top:2px}
+
+/* cert strip */
+.certs{padding:26px 0 0}
+.certs .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 10px}
+.cert{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;font-size:13.5px;font-weight:600;color:var(--ink-2)}
+.cert .ico{width:15px;height:15px;color:var(--green)}
+.certs .exnote{margin-left:auto;font-size:12px;color:var(--soft)}
+
+/* ─── about ─── */
+.about{background:#fff;padding:104px 0 110px}
+.about-grid{display:grid;grid-template-columns:1fr 1.04fr;gap:60px;align-items:center}
+.about-media{position:relative}
+.about-media img{width:100%;aspect-ratio:4/3.1;object-fit:cover;border-radius:28px;box-shadow:var(--sh)}
+.about-badge{position:absolute;left:22px;bottom:22px;background:rgba(11,42,34,.88);color:#fff;backdrop-filter:blur(8px);border-radius:18px;padding:14px 18px;display:flex;align-items:center;gap:14px}
+.about-badge b{font-family:var(--serif);font-size:34px;font-weight:400;line-height:1;color:var(--lime)}
+.about-badge span{font-size:12.5px;line-height:1.4;color:rgba(255,255,255,.85);display:block}
+.about-badge span strong{display:block;font-size:14px;color:#fff}
+.about-copy .lead{margin-top:18px}
+.about-copy p.body{margin-top:14px;font-size:15px;line-height:1.8;color:var(--muted);word-break:keep-all}
+.strengths{margin-top:26px;border-top:1px solid var(--line)}
+.strength{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);align-items:start}
+.strength .n{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--green);line-height:1.2}
+.strength b{display:block;font-size:16.5px;font-weight:800;letter-spacing:-.02em}
+.strength span{display:block;font-size:14px;color:var(--muted);line-height:1.6;margin-top:2px;word-break:keep-all}
+
+/* ─── services ─── */
+.services{background:var(--bg-2);padding:104px 0}
+.svc-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:24px;align-items:start}
+.svc-tabs{display:flex;flex-direction:column;gap:8px}
+.svc-tab{display:grid;grid-template-columns:38px 1fr 26px;gap:12px;align-items:center;text-align:left;padding:17px 18px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.6);transition:background .25s,color .25s,border-color .25s,transform .25s}
+.svc-tab:hover{background:#fff;transform:translateX(3px)}
+.svc-tab .no{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--green);line-height:1}
+.svc-tab b{display:block;font-size:17.5px;font-weight:800;letter-spacing:-.025em}
+.svc-tab small{display:block;font-size:12px;color:var(--muted);letter-spacing:.02em;margin-top:1px}
+.svc-tab .arw{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1px solid currentColor;opacity:.5;transition:opacity .25s}
+.svc-tab .arw .ico{width:13px;height:13px}
+.svc-tab[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:var(--sh-2)}
+.svc-tab[aria-selected="true"] small{color:rgba(255,255,255,.68)}
+.svc-tab[aria-selected="true"] .no{color:var(--lime)}
+.svc-tab[aria-selected="true"] .arw{opacity:1}
+.svc-panel{background:#fff;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh-2)}
+.svc-panel figure{position:relative;height:clamp(190px,22vw,290px);overflow:hidden;background:var(--mint)}
+.svc-panel figure img{width:100%;height:100%;object-fit:cover}
+.svc-panel figure figcaption{position:absolute;left:18px;top:18px;background:rgba(255,255,255,.92);font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--green-d);border-radius:999px;padding:6px 12px}
+.svc-body{padding:26px 30px 30px}
+.svc-body h3{font-size:clamp(22px,2.3vw,30px);font-weight:800;letter-spacing:-.04em;line-height:1.25}
+.svc-body > p{font-size:15px;line-height:1.75;color:var(--muted);margin-top:10px;word-break:keep-all}
+.svc-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:9px 18px;margin-top:20px}
+.svc-list li{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.5;font-weight:500;color:var(--ink-2)}
+.svc-list .ico{width:17px;height:17px;color:var(--green);margin-top:2px}
+.svc-body .btn{margin-top:24px}
+
+/* process */
+.process{padding:88px 0;background:#fff}
+.proc{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.step{padding:26px 22px 28px;border-right:1px solid var(--line);position:relative;background:#fff}
+.step:last-child{border-right:0}
+.step.hot{background:var(--ink);color:#fff}
+.step .sn{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--green);line-height:1}
+.step.hot .sn{color:var(--lime)}
+.step b{display:block;font-size:17px;font-weight:800;letter-spacing:-.03em;margin-top:14px}
+.step p{font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:6px;word-break:keep-all}
+.step.hot p{color:rgba(255,255,255,.74)}
+.step small{display:inline-block;margin-top:14px;font-size:11.5px;font-weight:700;letter-spacing:.04em;border-radius:999px;padding:4px 10px;background:var(--mint);color:var(--green-d)}
+.step.hot small{background:rgba(203,239,107,.18);color:var(--lime)}
+
+/* ─── cases ─── */
+.cases-sec{background:var(--bg);padding:104px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line-2);background:#fff;border-radius:999px;padding:9px 17px;font-size:14px;font-weight:600;color:var(--ink-2);transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.case{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.case:hover{transform:translateY(-5px);box-shadow:var(--sh)}
+.case-img{position:relative;aspect-ratio:16/9.6;overflow:hidden;background:var(--mint)}
+.case-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.case:hover .case-img img{transform:scale(1.05)}
+.case-cat{position:absolute;left:14px;top:14px;background:rgba(255,255,255,.94);color:var(--green-d);font-size:12px;font-weight:700;border-radius:999px;padding:5px 11px}
+.case-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.case-body h3{font-size:17.5px;font-weight:800;letter-spacing:-.03em;line-height:1.36;word-break:keep-all}
+.case-body .cli{font-size:13px;color:var(--soft);margin-top:5px}
+.case-stat{margin-top:auto;padding-top:18px;border-top:1px dashed var(--line-2);margin-top:18px}
+.case-stat b{display:block;font-size:23px;font-weight:800;letter-spacing:-.035em;color:var(--green-d);line-height:1.2}
+.case-stat span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
+.exnote{font-size:12px;color:var(--soft);margin-top:16px}
+
+/* ─── insight ─── */
+.insight{background:#fff;padding:104px 0}
+.ins-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:26px;align-items:stretch}
+.art-feat{position:relative;display:flex;flex-direction:column;text-align:left;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:transform .3s,box-shadow .3s;min-height:100%}
+.art-feat:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.art-feat .aimg{aspect-ratio:16/9.2;overflow:hidden;background:var(--mint)}
+.art-feat .aimg img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.art-feat:hover .aimg img{transform:scale(1.04)}
+.art-feat .abody{padding:24px 28px 28px;display:flex;flex-direction:column;flex:1}
+.art-meta{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--soft)}
+.art-cat{display:inline-block;background:var(--mint);color:var(--green-d);font-weight:700;border-radius:999px;padding:4px 10px;font-size:12px}
+.art-feat h3{font-size:clamp(21px,2.2vw,28px);font-weight:800;letter-spacing:-.035em;line-height:1.3;margin-top:14px;word-break:keep-all}
+.art-feat p{font-size:14.5px;color:var(--muted);line-height:1.7;margin-top:10px;word-break:keep-all}
+.art-feat .more{margin-top:auto;padding-top:18px;font-size:14px;font-weight:700;color:var(--green-d);display:inline-flex;align-items:center;gap:6px}
+.art-list{display:flex;flex-direction:column;gap:12px}
+.art-row{display:grid;grid-template-columns:1fr 34px;gap:14px;align-items:center;text-align:left;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px;transition:transform .25s,border-color .25s,box-shadow .25s;flex:0 0 auto}
+.art-cta{flex:1 1 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:linear-gradient(120deg,var(--ink) 0%,var(--forest) 100%);color:#fff;border-radius:20px;padding:22px 24px;min-height:96px}
+.art-cta b{display:block;font-size:17px;font-weight:800;letter-spacing:-.03em}
+.art-cta span{display:block;font-size:13px;color:rgba(255,255,255,.7);margin-top:4px;line-height:1.5}
+.art-cta .btn{background:var(--lime);color:var(--ink);flex:none}
+.art-cta .btn:hover{background:#fff}
+.art-row:hover{transform:translateX(4px);border-color:var(--green);box-shadow:var(--sh-2)}
+.art-row h3{font-size:16.5px;font-weight:800;letter-spacing:-.03em;line-height:1.4;margin-top:9px;word-break:keep-all}
+.art-row .arw{width:34px;height:34px;border-radius:50%;background:var(--mint);display:grid;place-items:center;color:var(--green-d)}
+.art-row .arw .ico{width:15px;height:15px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:120;display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.modal.on{opacity:1;visibility:visible}
+.modal-back{position:absolute;inset:0;background:rgba(6,26,21,.62);backdrop-filter:blur(4px)}
+.modal-box{position:relative;background:#fff;border-radius:24px;width:min(680px,100%);max-height:86svh;overflow:auto;padding:34px 34px 30px;box-shadow:var(--sh);transform:translateY(14px);transition:transform .25s}
+.modal.on .modal-box{transform:none}
+.modal-close{position:absolute;right:16px;top:16px;width:38px;height:38px;border-radius:50%;background:var(--bg-2);display:grid;place-items:center}
+.modal-close:hover{background:var(--mint-2)}
+.modal-box h3{font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-.04em;line-height:1.3;margin-top:14px;padding-right:34px;word-break:keep-all}
+.modal-body{margin-top:18px;font-size:15px;line-height:1.85;color:#33473F}
+.modal-body p{margin-top:12px;word-break:keep-all}
+.modal-body h4{font-size:16px;font-weight:800;margin-top:22px;color:var(--ink)}
+.modal-body ul{margin:8px 0 0 18px}
+.modal-body li{margin-top:5px}
+.modal-foot{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--soft)}
+
+/* ─── area ─── */
+.area{background:var(--bg-2);padding:104px 0}
+.area-grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:34px;align-items:start}
+.map-card{position:relative;width:100%;max-width:480px;margin:0 auto;aspect-ratio:910/1202;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh-2);background:#DCEBF0}
+.map-card > img{width:100%;height:100%;object-fit:fill;display:block;filter:saturate(.82) brightness(1.02)}
+.map-card::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4), inset 0 -90px 90px -60px rgba(11,42,34,.35)}
+.map-attr{position:absolute;right:10px;bottom:8px;z-index:5;font-size:10.5px;color:#3C564E;background:rgba(255,255,255,.82);padding:2px 7px;border-radius:6px}
+.map-attr a{text-decoration:underline}
+.pin{position:absolute;transform:translate(-50%,-50%);z-index:4;display:flex;align-items:center;gap:6px;padding:0;border-radius:999px}
+.pin .dot{width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid var(--green);box-shadow:0 2px 10px rgba(11,42,34,.35);flex:none;transition:transform .2s,background .2s}
+.pin .pl{font-size:11.5px;font-weight:700;color:var(--ink);background:rgba(255,255,255,.94);border-radius:999px;padding:3px 9px;box-shadow:0 4px 12px -4px rgba(11,42,34,.4);white-space:nowrap;transition:background .2s,color .2s}
+.pin.left{flex-direction:row-reverse}
+.pin:hover .dot{transform:scale(1.15)}
+.pin[aria-pressed="true"] .dot{background:var(--ink);border-color:var(--lime);transform:scale(1.2)}
+.pin[aria-pressed="true"] .pl{background:var(--ink);color:#fff}
+.pin[aria-pressed="true"]::before{content:"";position:absolute;left:8px;top:50%;width:16px;height:16px;border-radius:50%;border:2px solid var(--green);transform:translate(-50%,-50%);animation:ring 1.8s ease-out infinite}
+@keyframes ring{0%{transform:translate(-50%,-50%) scale(1);opacity:.8}100%{transform:translate(-50%,-50%) scale(3.4);opacity:0}}
+.map-legend{position:absolute;left:12px;top:12px;z-index:5;display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.9);border-radius:999px;padding:6px 12px;font-size:11.5px;font-weight:600;color:var(--ink-2);box-shadow:var(--sh-2)}
+.map-legend i{width:9px;height:9px;border-radius:50%;background:var(--green);border:2px solid #fff;box-shadow:0 0 0 1px var(--green)}
+.area-side{display:flex;flex-direction:column;gap:16px}
+.area-search{display:flex;gap:8px}
+.area-search label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.area-search input{flex:1 1 0;width:0;min-width:0;height:52px;border:1px solid var(--line-2);border-radius:14px;padding:0 16px;background:#fff;font-size:15px}
+.area-search input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(18,164,103,.15)}
+.area-search .btn{height:52px;border-radius:14px}
+.area-result{font-size:13.5px;line-height:1.6;color:var(--ink-2);background:#fff;border:1px dashed var(--line-2);border-radius:14px;padding:12px 15px;min-height:46px}
+.area-result b{color:var(--green-d)}
+.area-result.bad{border-color:#E0A3A3;background:#FDF4F4;color:#8C3B3B}
+.regions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.region{border:1px solid var(--line);background:#fff;border-radius:14px;padding:11px 10px;text-align:center;font-size:14px;font-weight:700;transition:background .2s,color .2s,border-color .2s}
+.region:hover{border-color:var(--green)}
+.region[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.region small{display:block;font-size:11px;font-weight:500;color:var(--soft);margin-top:1px}
+.region[aria-pressed="true"] small{color:rgba(255,255,255,.65)}
+.region-detail{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;box-shadow:var(--sh-2)}
+.region-detail .rd-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.region-detail h3{font-size:22px;font-weight:800;letter-spacing:-.035em}
+.region-detail .eta{font-size:12.5px;font-weight:700;color:var(--green-d);background:var(--mint);border-radius:999px;padding:5px 11px}
+.region-detail dl{display:grid;grid-template-columns:74px 1fr;gap:8px 12px;margin-top:15px;font-size:14px}
+.region-detail dt{color:var(--soft);font-weight:600}
+.region-detail dd{color:var(--ink-2);line-height:1.55}
+.region-detail .btn{margin-top:18px}
+.region-detail .rd-note{font-size:12px;color:var(--soft);margin-top:12px}
+
+/* ─── contact ─── */
+.contact{background:var(--forest);color:#fff;padding:104px 0 110px;overflow:hidden;isolation:isolate}
+.contact::before{content:"";position:absolute;right:-160px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(203,239,107,.24),rgba(203,239,107,0));z-index:-1}
+.contact::after{content:"";position:absolute;left:-180px;bottom:-220px;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(18,164,103,.35),rgba(18,164,103,0));z-index:-1}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:start}
+.contact .lab{color:var(--lime)}
+.contact .lab::before{background:var(--lime)}
+.contact h2{color:#fff}
+.contact h2 em{color:var(--lime)}
+.contact .lead{color:rgba(255,255,255,.76);margin-top:18px}
+.cinfo{margin-top:34px;display:flex;flex-direction:column;gap:16px}
+.cinfo-row{display:flex;gap:14px;align-items:flex-start}
+.cinfo-row .ci{width:42px;height:42px;border-radius:13px;background:rgba(255,255,255,.1);display:grid;place-items:center;flex:none;color:var(--lime)}
+.cinfo-row b{display:block;font-size:15.5px;font-weight:700}
+.cinfo-row span{display:block;font-size:13.5px;color:rgba(255,255,255,.68);margin-top:2px;line-height:1.5}
+.cinfo-row a:hover{text-decoration:underline}
+.csteps{margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:rgba(255,255,255,.72)}
+.csteps span{display:inline-flex;align-items:center;gap:7px}
+.csteps .ico{width:15px;height:15px;color:var(--lime)}
+.form-card{background:#fff;color:var(--ink);border-radius:26px;padding:30px 30px 28px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+.form-card h3{font-size:22px;font-weight:800;letter-spacing:-.035em}
+.form-card .fc-sub{font-size:13px;color:var(--soft);margin-top:4px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px 14px;margin-top:20px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-size:13px;font-weight:700;color:var(--ink-2)}
+.field label i{font-style:normal;color:var(--green);margin-left:2px}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line-2);border-radius:12px;background:#FBFDFC;padding:0 14px;height:48px;font-size:14.5px;transition:border-color .2s,box-shadow .2s,background .2s}
+.field textarea{height:auto;min-height:112px;padding:12px 14px;resize:vertical;line-height:1.6}
+.field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23566B63' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:36px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);background:#fff;box-shadow:0 0 0 3px rgba(18,164,103,.15)}
+.field.bad input,.field.bad select,.field.bad textarea{border-color:#D46868;background:#FEF7F7}
+.err{font-size:12px;color:#B34242;min-height:0;display:none}
+.field.bad .err{display:block}
+.agree{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--muted);line-height:1.5;grid-column:1/-1;margin-top:2px}
+.agree input{width:18px;height:18px;margin-top:2px;accent-color:var(--green);flex:none}
+.agree.bad{color:#B34242}
+.fsubmit{margin-top:20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.fsubmit .btn{flex:1;min-width:200px;height:54px}
+.fsubmit small{font-size:12px;color:var(--soft)}
+.cdone{text-align:center;padding:26px 6px 10px}
+.cdone .ok{width:62px;height:62px;border-radius:50%;background:var(--mint);display:grid;place-items:center;margin:0 auto;color:var(--green-d)}
+.cdone .ok .ico{width:28px;height:28px;stroke-width:2.2}
+.cdone h4{font-size:23px;font-weight:800;letter-spacing:-.03em;margin-top:16px}
+.cdone p{font-size:14.5px;color:var(--muted);margin-top:8px;line-height:1.65}
+.cdone .no{display:inline-block;margin-top:14px;font-size:13.5px;font-weight:700;color:var(--green-d);background:var(--mint);border-radius:999px;padding:7px 15px}
+.cdone .btn{margin-top:20px}
+
+/* ─── footer ─── */
+.ft{background:#fff;padding:54px 0 30px;border-top:1px solid var(--line)}
+.ft-top{display:grid;grid-template-columns:1.4fr .8fr .8fr .9fr;gap:34px}
+.ft-brand p{font-size:13.5px;color:var(--muted);line-height:1.7;margin-top:14px;max-width:360px;word-break:keep-all}
+.ft h5{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:var(--soft);margin-bottom:12px}
+.ft ul{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:14px}
+.ft ul a:hover{color:var(--green-d)}
+.ft ul li{color:var(--muted)}
+.ft-bot{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-size:12px;color:var(--soft);line-height:1.6}
+.ft-bot .legal{max-width:720px}
+
+/* fixed mobile bar + top btn */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;grid-template-columns:1fr 1.35fr;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mbar .btn{height:50px;padding:0 10px;font-size:14.5px}
+.topbtn{position:fixed;right:22px;bottom:26px;z-index:60;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;box-shadow:var(--sh-2);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .25s}
+.topbtn.on{opacity:1;visibility:visible}
+.topbtn:hover{transform:translateY(-3px)}
+
+/* ─── responsive ─── */
+@media (max-width:1100px){
+  .nav a{padding:9px 10px;font-size:14px}
+  .about-grid{gap:40px}
+}
+@media (max-width:980px){
+  .nav,.hd > .wrap > .btn{display:none}
+  .burger{display:block}
+  .hero{padding-bottom:120px}
+  .hero-in{grid-template-columns:1fr}
+  .hero-card{display:none}
+  .hero-veil{background:linear-gradient(180deg,rgba(244,249,246,.97) 0%,rgba(244,249,246,.9) 34%,rgba(244,249,246,.72) 56%,rgba(244,249,246,.3) 100%)}
+  .hero-bg img{object-position:64% 50%}
+  .metrics{grid-template-columns:1fr 1fr;padding:12px 8px;row-gap:8px}
+  .metric{padding:14px 20px}
+  .metric:nth-child(2n){border-right:0}
+  .metric:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .about-grid,.svc-grid,.ins-grid,.area-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .about-grid{gap:34px}
+  .about-media{order:0}
+  .proc{grid-template-columns:1fr 1fr}
+  .step{border-bottom:1px solid var(--line)}
+  .step:nth-child(2n){border-right:0}
+  .step:nth-child(5){border-right:1px solid var(--line)}
+  .cases{grid-template-columns:1fr 1fr}
+  .ft-top{grid-template-columns:1fr 1fr}
+  .map-card{max-width:460px}
+  .contact-grid{gap:34px}
+  .contact-grid .lead{margin-top:14px}
+}
+@media (max-width:760px){
+  :root{--head:64px}
+  .wrap{width:calc(100% - 40px)}
+  .sec,.about,.services,.cases-sec,.insight,.area,.contact,.process{padding:72px 0}
+  .hero{padding:calc(var(--head) + 34px) 0 104px;min-height:0}
+  .hero h1{font-size:clamp(34px,9.6vw,46px)}
+  .hero-sub{font-size:16px;margin-top:18px}
+  .hero-cta{margin-top:26px}
+  .hero-cta .btn{width:100%}
+  .hero-tags{gap:8px 14px;font-size:12.5px;margin-top:24px}
+  .kicker{letter-spacing:.13em;font-size:11.5px;padding:7px 13px}
+  .art-cta{padding:18px 18px}
+  .metrics-wrap{margin-top:-60px}
+  .metrics{border-radius:22px;padding:8px 2px}
+  .metric{padding:12px 16px}
+  .metric .num{font-size:30px}
+  .metric .t{font-size:13.5px}
+  .metric .d{font-size:11.5px}
+  .certs .exnote{margin-left:0;width:100%}
+  .sec-head{margin-bottom:30px;gap:14px}
+  .lead{font-size:15.5px}
+  .about-media img{border-radius:22px;aspect-ratio:4/3.3}
+  .about-badge{left:14px;bottom:14px;padding:11px 14px}
+  .about-badge b{font-size:28px}
+  .svc-tab{grid-template-columns:28px 1fr 22px;padding:14px 15px}
+  .svc-tab b{font-size:16px}
+  .svc-body{padding:22px 20px 24px}
+  .svc-list{grid-template-columns:1fr}
+  .proc{grid-template-columns:1fr}
+  .step{border-right:0!important;border-bottom:1px solid var(--line);padding:20px 20px 22px}
+  .step:last-child{border-bottom:0}
+  .cases{grid-template-columns:1fr}
+  .area-grid{gap:22px;min-width:0}
+  .area-side{min-width:0}
+  .regions{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .regions .region{padding:11px 4px;font-size:13px;word-break:keep-all}
+  .regions .region small{font-size:10px}
+  .form-card{padding:22px 20px 22px;border-radius:22px}
+  .fgrid{grid-template-columns:1fr}
+  .ft-top{grid-template-columns:1fr 1fr;gap:26px}
+  .ft-brand{grid-column:1/-1}
+  .ft{padding-bottom:96px}
+  .mbar{display:grid}
+  .topbtn{right:14px;bottom:82px;width:42px;height:42px}
+  .modal-box{padding:26px 20px 22px}
+}
+@media (max-width:400px){
+  .metric{padding:12px 13px}
+  .regions{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<!-- ═════════ HEADER ═════════ -->
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="#top" aria-label="에코웨이 홈으로">
+      <svg class="logo-mark" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#0F4433"/><path d="M22 9c7.5 3.2 12 8.6 12 15a12 12 0 0 1-24 0c0-6.4 4.5-11.8 12-15Z" fill="#CBEF6B"/><path d="M22 17v13M22 24c-3.2 0-5.2-2-6-5M22 27c3.2 0 5.2-2 6-5" stroke="#0F4433" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      <span class="logo-txt"><b>ECOWAY</b><small>환경 전문 서비스</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#about" data-spy="about">회사 소개</a>
+      <a href="#services" data-spy="services">주요 사업 분야</a>
+      <a href="#cases" data-spy="cases">성공 사례</a>
+      <a href="#insight" data-spy="insight">환경 정보</a>
+      <a href="#area" data-spy="area">서비스 지역</a>
+      <a href="#contact" data-spy="contact">문의하기</a>
+    </nav>
+    <a class="btn btn-sm btn-solid" href="#contact">무료 현장 진단</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <nav aria-label="모바일 메뉴">
+    <a href="#about">회사 소개 <span>About</span></a>
+    <a href="#services">주요 사업 분야 <span>Services</span></a>
+    <a href="#cases">성공 사례 <span>Cases</span></a>
+    <a href="#insight">환경 정보 <span>Insight</span></a>
+    <a href="#area">서비스 지역 <span>Area</span></a>
+    <a href="#contact">문의하기 <span>Contact</span></a>
+  </nav>
+  <div class="mm-foot">
+    <span>평일 09:00–18:00 · 긴급 대응 24시간</span>
+    <span>대표전화 02-1234-5678 (예시)</span>
+    <a class="btn" href="#contact">무료 현장 진단 신청</a>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ═════════ HERO ═════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg"><img src="img/hero.jpg" alt="아침 햇살 아래 하수처리시설 원형 침전지를 점검하는 환경 엔지니어" fetchpriority="high"></div>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="kicker"><i aria-hidden="true"></i>ENVIRONMENTAL SERVICE · SINCE 2004</p>
+      <h1>깨끗한 물, 맑은 공기,<br>그 내일을 <em>현장</em>에서</h1>
+      <p class="hero-sub">수질·폐수, 대기·악취, 실내공기질부터 환경 인허가까지. 20년 현장 데이터로 진단하고, 설계하고, 끝까지 관리하는 환경 전문 서비스 기업입니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-solid btn-lg" href="#contact">무료 현장 진단 신청
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost btn-lg" href="#services">사업 분야 보기</a>
+      </div>
+      <div class="hero-tags">
+        <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>환경부 측정대행업 등록</span>
+        <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>ISO 14001 · ISO 9001</span>
+        <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>환경 기술 특허 3건</span>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="긴급 대응 안내">
+      <span class="hc-badge"><i aria-hidden="true"></i>긴급 대응 24H</span>
+      <b>야간·주말에도<br>현장으로 갑니다</b>
+      <p>권역별 5개 거점 · 수도권 평균 2시간 이내 도착</p>
+      <a href="tel:0212345678">02-1234-5678 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </aside>
+  </div>
+</section>
+
+<!-- ═════════ METRICS ═════════ -->
+<div class="metrics-wrap">
+  <div class="wrap">
+    <div class="metrics rv" role="list" aria-label="주요 실적 지표">
+      <div class="metric" role="listitem">
+        <div class="num"><span data-count="20" data-dec="0">20</span><small>년+</small></div>
+        <div class="t">현장 경험</div><div class="d">2004년 설립 이후</div>
+      </div>
+      <div class="metric" role="listitem">
+        <div class="num"><span data-count="1240" data-dec="0">1,240</span><small>+</small></div>
+        <div class="t">누적 수행 현장</div><div class="d">진단·운영·컨설팅 합계</div>
+      </div>
+      <div class="metric" role="listitem">
+        <div class="num"><span data-count="98.2" data-dec="1">98.2</span><small>%</small></div>
+        <div class="t">시설 평균 가동률</div><div class="d">운영 대행 현장 기준</div>
+      </div>
+      <div class="metric" role="listitem">
+        <div class="num"><span data-count="32" data-dec="0">32</span><small>명</small></div>
+        <div class="t">환경 전문 인력</div><div class="d">기술사·기사·측정분석</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="certs">
+  <div class="wrap">
+    <span class="cert"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.4 8 8 9 4.6-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>환경부 측정대행업 등록</span>
+    <span class="cert"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.4 8 8 9 4.6-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>ISO 14001 환경경영</span>
+    <span class="cert"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.4 8 8 9 4.6-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>ISO 9001 품질경영</span>
+    <span class="cert"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.4 8 8 9 4.6-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>환경 기술 특허 3건</span>
+    <span class="exnote">* 시안 예시 표기 — 실제 인증서·실적 자료로 교체</span>
+  </div>
+</div>
+
+<!-- ═════════ ABOUT ═════════ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-media rv">
+      <img src="img/about.jpg" alt="폭기조에서 태블릿과 서류를 보며 설비를 점검하는 두 명의 환경 엔지니어" loading="lazy">
+      <div class="about-badge"><b>20</b><span><strong>YEARS ON SITE</strong>2004년부터 현장에서</span></div>
+    </div>
+    <div class="about-copy rv d1">
+      <p class="lab">ABOUT US · 회사 소개</p>
+      <h2>환경을 다루는 일은,<br>결국 <em>숫자</em>로 증명됩니다.</h2>
+      <p class="lead">현장마다 오염원도, 설비도, 법적 기준도 다릅니다. 에코웨이는 20년간 축적한 측정·설계·운영 데이터로 가장 현실적인 해법을 찾습니다.</p>
+      <p class="body">진단부터 인허가, 시공, 운영 대행, 사후 모니터링까지 한 팀이 책임집니다. 담당자가 바뀌어도 기록은 남고, 개선의 결과는 보고서의 숫자로 확인하실 수 있습니다.</p>
+      <div class="strengths">
+        <div class="strength"><span class="n">01</span><div><b>직접 측정하고 진단합니다</b><span>자체 측정 장비와 분석 인력을 갖춰 외주 없이 원인부터 확인합니다.</span></div></div>
+        <div class="strength"><span class="n">02</span><div><b>인허가까지 한 번에</b><span>환경영향평가·화학물질·ISO 대응을 한 창구에서 진행합니다.</span></div></div>
+        <div class="strength"><span class="n">03</span><div><b>365일 24시간 대응</b><span>권역별 거점으로 야간·주말 긴급 상황에도 출동합니다.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ SERVICES ═════════ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="lab">SERVICE · 주요 사업 분야</p>
+        <h2>현장에 맞는<br><em>환경 솔루션</em> 다섯 가지</h2>
+      </div>
+      <p class="lead">물, 공기, 그리고 법규. 사업장을 둘러싼 환경 문제를 다섯 분야로 나눠 전담 조직이 맡습니다.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-tabs rv" role="tablist" aria-label="사업 분야 선택">
+        <button class="svc-tab" role="tab" id="svc-tab-1" aria-controls="svc-panel-1" aria-selected="true" data-svc="1">
+          <span class="no">01</span><span><b>수질·폐수 관리</b><small>WATER &amp; WASTEWATER</small></span>
+          <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+        <button class="svc-tab" role="tab" id="svc-tab-2" aria-controls="svc-panel-2" aria-selected="false" data-svc="2" tabindex="-1">
+          <span class="no">02</span><span><b>대기·악취 저감</b><small>AIR &amp; ODOR</small></span>
+          <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+        <button class="svc-tab" role="tab" id="svc-tab-3" aria-controls="svc-panel-3" aria-selected="false" data-svc="3" tabindex="-1">
+          <span class="no">03</span><span><b>실내공기질 관리</b><small>INDOOR AIR QUALITY</small></span>
+          <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+        <button class="svc-tab" role="tab" id="svc-tab-4" aria-controls="svc-panel-4" aria-selected="false" data-svc="4" tabindex="-1">
+          <span class="no">04</span><span><b>환경 컨설팅·인허가</b><small>CONSULTING &amp; PERMIT</small></span>
+          <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+        <button class="svc-tab" role="tab" id="svc-tab-5" aria-controls="svc-panel-5" aria-selected="false" data-svc="5" tabindex="-1">
+          <span class="no">05</span><span><b>정밀점검·긴급대응</b><small>INSPECTION &amp; 24H</small></span>
+          <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+      </div>
+
+      <div class="svc-panels rv d1">
+        <article class="svc-panel" id="svc-panel-1" role="tabpanel" aria-labelledby="svc-tab-1" data-panel="1">
+          <figure><img src="img/case-water.jpg" alt="푸른 하늘 아래 원형 침전지가 있는 친환경 수처리 시설" loading="lazy"><figcaption>01 · 수질·폐수</figcaption></figure>
+          <div class="svc-body">
+            <h3>수질·폐수 관리</h3>
+            <p>방류수 기준부터 처리 비용까지. 폐수·하수 처리시설을 안정적으로 운영하고 수질을 데이터로 관리합니다.</p>
+            <ul class="svc-list">
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>폐수·하수 처리시설 운영 대행</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>수질자동측정기기(TMS) 유지관리</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>방류수 수질 기준·총량 규제 대응</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>약품·슬러지 처리비 절감 컨설팅</li>
+            </ul>
+            <button class="btn btn-solid js-ask" data-svc-name="수질·폐수 관리" type="button">이 서비스로 문의하기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </article>
+
+        <article class="svc-panel" id="svc-panel-2" role="tabpanel" aria-labelledby="svc-tab-2" data-panel="2" hidden>
+          <figure><img src="img/case-air.jpg" alt="맑은 하늘 아래 스테인리스 탈취 설비가 설치된 산업 현장" loading="lazy"><figcaption>02 · 대기·악취</figcaption></figure>
+          <div class="svc-body">
+            <h3>대기·악취 저감</h3>
+            <p>악취 민원의 원인은 배관 하나, 환기 한 곳에서 시작되기도 합니다. 발생원을 추적해 방지시설을 진단하고 개선합니다.</p>
+            <ul class="svc-list">
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>대기오염방지시설 성능 진단·개선</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>악취 발생원 추적·저감 컨설팅</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>굴뚝 TMS 설치·위탁 운영</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>민원 대응 데이터 리포트</li>
+            </ul>
+            <button class="btn btn-solid js-ask" data-svc-name="대기·악취 저감" type="button">이 서비스로 문의하기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </article>
+
+        <article class="svc-panel" id="svc-panel-3" role="tabpanel" aria-labelledby="svc-tab-3" data-panel="3" hidden>
+          <figure><img src="img/case-indoor.jpg" alt="교실에서 휴대용 측정기로 실내공기질을 측정하는 기술자" loading="lazy"><figcaption>03 · 실내공기질</figcaption></figure>
+          <div class="svc-body">
+            <h3>실내공기질 관리</h3>
+            <p>학교, 병원, 어린이집, 업무시설. 사람이 오래 머무는 공간의 공기질을 측정하고 개선까지 연결합니다.</p>
+            <ul class="svc-list">
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>다중이용시설 실내공기질 측정·검사</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>공기정화·환기 설비 개선</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>학교·어린이집·요양시설관리</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>개선 전후 비교 리포트</li>
+            </ul>
+            <button class="btn btn-solid js-ask" data-svc-name="실내공기질 관리" type="button">이 서비스로 문의하기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </article>
+
+        <article class="svc-panel" id="svc-panel-4" role="tabpanel" aria-labelledby="svc-tab-4" data-panel="4" hidden>
+          <figure><img src="img/case-consult.jpg" alt="회의실에서 환경 경영 보고서를 설명하는 컨설턴트" loading="lazy"><figcaption>04 · 컨설팅·인허가</figcaption></figure>
+          <div class="svc-body">
+            <h3>환경 컨설팅·인허가</h3>
+            <p>바뀌는 환경 법규를 사업장 언어로 풀어드립니다. 인허가 대응부터 탄소중립 로드맵까지 함께 설계합니다.</p>
+            <ul class="svc-list">
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>환경 인허가·영향평가 대응</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>화학물질 관리·유해화학물질 검사</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>ISO 14001·탄소중립 로드맵</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>정기 법규 모니터링·사전 점검</li>
+            </ul>
+            <button class="btn btn-solid js-ask" data-svc-name="환경 컨설팅·인허가" type="button">이 서비스로 문의하기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </article>
+
+        <article class="svc-panel" id="svc-panel-5" role="tabpanel" aria-labelledby="svc-tab-5" data-panel="5" hidden>
+          <figure><img src="img/about.jpg" alt="현장에서 설비 상태를 확인하는 환경 엔지니어 두 명" loading="lazy"><figcaption>05 · 정밀점검·긴급대응</figcaption></figure>
+          <div class="svc-body">
+            <h3>정밀점검·긴급대응</h3>
+            <p>고장이 난 뒤보다, 나기 전에. 정기 정밀점검으로 설비 수명을 늘리고, 긴급 상황에는 24시간 안에 현장에 도착합니다.</p>
+            <ul class="svc-list">
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>24시간 긴급 출동·복구 지원</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>정기 정밀점검·예방 정비</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>예비품·소모품 관리 대행</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>현장 점검 이력 리포트</li>
+            </ul>
+            <button class="btn btn-solid js-ask" data-svc-name="정밀점검·긴급대응" type="button">이 서비스로 문의하기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- process -->
+    <div class="process" id="process" style="background:transparent;padding:80px 0 0">
+      <div class="sec-head rv" style="margin-bottom:26px">
+        <div>
+          <p class="lab">PROCESS · 진행 절차</p>
+          <h2 style="font-size:clamp(26px,3vw,40px)">상담부터 사후관리까지, <em>5단계</em></h2>
+        </div>
+        <p class="lead" style="font-size:15.5px">모든 단계는 담당 엔지니어 한 명이 끝까지 이어서 맡습니다.</p>
+      </div>
+      <div class="proc rv d1">
+        <div class="step hot"><span class="sn">01</span><b>상담·현장 진단</b><p>전화·온라인 상담 후 현장을 방문해 문제를 직접 확인합니다.</p><small>무료 · 1~2일</small></div>
+        <div class="step"><span class="sn">02</span><b>원인 분석·설계</b><p>측정 데이터를 근거로 개선안과 예상 비용을 제안합니다.</p><small>3~5일</small></div>
+        <div class="step"><span class="sn">03</span><b>시공·운영 대행</b><p>설비 개선과 시설 운영을 계획대로 실행하고 기록합니다.</p><small>2~8주</small></div>
+        <div class="step"><span class="sn">04</span><b>모니터링</b><p>정기 측정과 리포트로 기준 충족 여부를 계속 확인합니다.</p><small>월간</small></div>
+        <div class="step"><span class="sn">05</span><b>사후관리</b><p>긴급 대응과 정밀점검으로 안정적인 가동을 유지합니다.</p><small>365일</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ CASES ═════════ -->
+<section class="cases-sec" id="cases">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="lab">CASE STUDY · 성공 사례</p>
+        <h2>숫자로 증명한 <em>현장</em></h2>
+      </div>
+      <p class="lead">현장별 과제와 해결 과정, 그리고 개선 결과를 수치로 정리했습니다.</p>
+    </div>
+    <div class="chips rv" id="caseFilter" role="group" aria-label="성공 사례 분야 필터">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">전체</button>
+      <button class="chip" type="button" data-f="water" aria-pressed="false">수질·폐수</button>
+      <button class="chip" type="button" data-f="air" aria-pressed="false">대기·악취</button>
+      <button class="chip" type="button" data-f="indoor" aria-pressed="false">실내공기질</button>
+      <button class="chip" type="button" data-f="consult" aria-pressed="false">컨설팅</button>
+    </div>
+    <div class="cases" id="caseGrid">
+      <article class="case rv" data-c="water">
+        <div class="case-img"><img src="img/case-water.jpg" alt="하수처리시설의 원형 침전지 전경" loading="lazy"><span class="case-cat">수질·폐수</span></div>
+        <div class="case-body"><h3>공공 하수처리시설 운영 대행</h3><p class="cli">충남 A시 · 일 12,000톤 규모</p>
+          <div class="case-stat"><b>방류수 T-P 38% 감소</b><span>6개월 운영 후 · 기준 대비 안정</span></div></div>
+      </article>
+      <article class="case rv d1" data-c="air">
+        <div class="case-img"><img src="img/case-air.jpg" alt="악취 저감 설비가 설치된 공장 외경" loading="lazy"><span class="case-cat">대기·악취</span></div>
+        <div class="case-body"><h3>자동차 부품 공장 악취 저감</h3><p class="cli">경기 B시 · 부품 제조 공장</p>
+          <div class="case-stat"><b>악취 민원 92% 감소</b><span>발생원 추적 후 3개월</span></div></div>
+      </article>
+      <article class="case rv d2" data-c="indoor">
+        <div class="case-img"><img src="img/case-indoor.jpg" alt="교실에서 실내공기질을 측정하는 모습" loading="lazy"><span class="case-cat">실내공기질</span></div>
+        <div class="case-body"><h3>초등학교 12개교 실내공기질 개선</h3><p class="cli">경기 C교육지원청 관내 12교</p>
+          <div class="case-stat"><b>PM2.5 평균 41% 개선</b><span>환기 설비 개선 후 재측정</span></div></div>
+      </article>
+      <article class="case rv" data-c="water">
+        <div class="case-img"><img src="img/info-water.jpg" alt="수질 시료를 분석하는 실험실" loading="lazy"><span class="case-cat">수질·폐수</span></div>
+        <div class="case-body"><h3>식품 가공 공장 폐수 처리 개선</h3><p class="cli">충북 D 식품 제조 공장</p>
+          <div class="case-stat"><b>처리 약품비 23% 절감</b><span>공정별 폐수 분리 후 1년</span></div></div>
+      </article>
+      <article class="case rv d1" data-c="air">
+        <div class="case-img"><img src="img/case-air.jpg" alt="산업단지 대기 방지시설" loading="lazy"><span class="case-cat">대기·악취</span></div>
+        <div class="case-body"><h3>산업단지 악취 모니터링 체계 구축</h3><p class="cli">전남 E 산업단지 · 42개 사업장</p>
+          <div class="case-stat"><b>6개월간 악취 민원 0건</b><span>실시간 모니터링 도입 후</span></div></div>
+      </article>
+      <article class="case rv d2" data-c="consult">
+        <div class="case-img"><img src="img/case-consult.jpg" alt="환경 경영 보고서를 설명하는 회의 장면" loading="lazy"><span class="case-cat">컨설팅</span></div>
+        <div class="case-body"><h3>환경 인허가·ISO 14001 통합 대응</h3><p class="cli">경기 F 제조기업</p>
+          <div class="case-stat"><b>인허가 4건 · 인증 1건 완료</b><span>연간 법규 점검까지 단일 창구</span></div></div>
+      </article>
+    </div>
+    <p class="exnote rv">* 위 사례·고객·수치는 시안용 예시 데이터입니다. 실제 사업 실적·인증 자료로 교체해 드립니다.</p>
+  </div>
+</section>
+
+<!-- ═════════ INSIGHT ═════════ -->
+<section class="insight" id="insight">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="lab">ENVIRONMENT INSIGHT · 환경 정보</p>
+        <h2>알아두면 쓸모 있는<br><em>환경 정보</em></h2>
+      </div>
+      <p class="lead">달라지는 규제와 현장에서 자주 겪는 문제를 담당 엔지니어가 쉽게 풀어드립니다.</p>
+    </div>
+    <div class="ins-grid">
+      <button class="art-feat rv" type="button" data-art="a1" aria-haspopup="dialog">
+        <span class="aimg"><img src="img/info-water.jpg" alt="비커에 담긴 수질 시료와 측정기" loading="lazy"></span>
+        <span class="abody">
+          <span class="art-meta"><span class="art-cat">규제</span><span>2026.12.18</span></span>
+          <h3>2027년부터 달라지는 사업장 환경 규제 5가지</h3>
+          <p>방류수 기준 강화, 화학물질 관리 범위 확대, 탄소·에너지 보고 의무까지. 내년 상반기 전에 사업장이 먼저 챙겨야 할 항목만 골랐습니다.</p>
+          <span class="more">자세히 보기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </span>
+      </button>
+      <div class="art-list">
+        <button class="art-row rv d1" type="button" data-art="a2" aria-haspopup="dialog">
+          <span><span class="art-meta"><span class="art-cat">기술</span><span>2026.12.05</span></span><h3>방류수 T-P, 약품만 더 넣으면 해결되지 않는 이유</h3></span>
+          <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+        <button class="art-row rv d2" type="button" data-art="a3" aria-haspopup="dialog">
+          <span><span class="art-meta"><span class="art-cat">현장</span><span>2026.11.21</span></span><h3>악취 민원, 원인 추적이 먼저입니다 — 3단계 진단법</h3></span>
+          <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+        <button class="art-row rv d3" type="button" data-art="a4" aria-haspopup="dialog">
+          <span><span class="art-meta"><span class="art-cat">안내</span><span>2026.11.07</span></span><h3>실내공기질 오염도 검사, 대상 시설과 주기 정리</h3></span>
+          <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+        <div class="art-cta rv d3">
+          <div><b>우리 사업장은 어떤 규제 대상일까요?</b><span>사업장별 체크리스트를 무료로 정리해 드립니다.</span></div>
+          <a class="btn btn-sm" href="#contact">질문하기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- article modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-hidden="true">
+  <div class="modal-back" data-close></div>
+  <div class="modal-box">
+    <button class="modal-close" type="button" aria-label="닫기" data-close><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="art-meta" id="mMeta"></div>
+    <h3 id="mTitle"></h3>
+    <div class="modal-body" id="mBody"></div>
+    <div class="modal-foot"><span id="mFoot">환경 정보 · 에코웨이 기술팀</span><button class="btn btn-sm btn-ink" type="button" data-close>닫기</button></div>
+  </div>
+</div>
+
+<!-- ═════════ AREA ═════════ -->
+<section class="area" id="area">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="lab">SERVICE AREA · 서비스 지역</p>
+        <h2>전국 <em>6개 권역</em>,<br>가까운 거점이 달려갑니다</h2>
+      </div>
+      <p class="lead">지역을 선택하거나 지역명을 검색해 방문 가능 여부와 도착 예정 시간을 확인하세요.</p>
+    </div>
+    <div class="area-grid">
+      <div class="map-card rv" id="mapCard">
+        <img src="img/map-korea.jpg" alt="대한민국 지도와 서비스 거점 위치" loading="lazy">
+        <span class="map-legend"><i aria-hidden="true"></i>서비스 거점</span>
+        <button class="pin" type="button" data-region="metro" style="left:38.6%;top:17%" aria-pressed="true"><span class="dot"></span><span class="pl">수도권</span></button>
+        <button class="pin" type="button" data-region="gangwon" style="left:53.6%;top:11%" aria-pressed="false"><span class="dot"></span><span class="pl">강원</span></button>
+        <button class="pin" type="button" data-region="chungcheong" style="left:46.7%;top:40%" aria-pressed="false"><span class="dot"></span><span class="pl">충청</span></button>
+        <button class="pin left" type="button" data-region="yeongnam" style="left:71%;top:49%" aria-pressed="false"><span class="dot"></span><span class="pl">영남</span></button>
+        <button class="pin" type="button" data-region="honam" style="left:36.1%;top:62.3%" aria-pressed="false"><span class="dot"></span><span class="pl">호남</span></button>
+        <button class="pin" type="button" data-region="jeju" style="left:30%;top:91.6%" aria-pressed="false"><span class="dot"></span><span class="pl">제주</span></button>
+        <span class="map-attr">지도 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</span>
+      </div>
+      <div class="area-side">
+        <form class="area-search rv d1" id="areaForm" role="search" autocomplete="off">
+          <label for="areaInput">지역명 검색</label>
+          <input id="areaInput" type="text" placeholder="지역명을 검색하세요 (예: 수원, 부산, 청주)" aria-describedby="areaResult">
+          <button class="btn btn-ink" type="submit">검색</button>
+        </form>
+        <div class="area-result rv d1" id="areaResult" aria-live="polite">예: <b>수원</b>, <b>부산</b>, <b>청주</b> — 지역명을 입력하거나 아래 권역을 선택하세요.</div>
+        <div class="regions rv d2" id="regions" role="group" aria-label="권역 선택"></div>
+        <div class="region-detail rv d2" id="regionDetail" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ CONTACT ═════════ -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <p class="lab">CONTACT · 문의하기</p>
+      <h2>무료 현장 진단을<br><em>신청</em>하세요</h2>
+      <p class="lead">지금 겪고 있는 문제를 간단히 적어 주시면, 담당 엔지니어가 확인 후 영업일 기준 1일 이내에 연락드립니다. 상담과 첫 방문 진단은 무료입니다.</p>
+      <div class="cinfo">
+        <div class="cinfo-row"><span class="ci"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span><div><b>대표전화 <a href="tel:0212345678">02-1234-5678</a></b><span>평일 09:00–18:00 · 긴급 대응 24시간 (예시)</span></div></div>
+        <div class="cinfo-row"><span class="ci"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><b><a href="mailto:hello@ecoway.co.kr">hello@ecoway.co.kr</a></b><span>제안·견적·기술 자료 요청 (예시 주소)</span></div></div>
+        <div class="cinfo-row"><span class="ci"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><b>본사</b><span>서울특별시 강남구 테헤란로 000, 00빌딩 0층 (예시)</span></div></div>
+      </div>
+      <div class="csteps">
+        <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>접수 후 1일 이내 회신</span>
+        <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>상담·첫 방문 진단 무료</span>
+        <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>자료는 상담 목적으로만 사용</span>
+      </div>
+    </div>
+
+    <div class="form-card rv d1">
+      <div id="formWrap">
+        <h3>상담 신청서</h3>
+        <p class="fc-sub">* 표시는 필수 입력 항목입니다.</p>
+        <form id="cform" novalidate>
+          <div class="fgrid">
+            <div class="field" data-f="field"><label for="f-field">문의 분야 <i>*</i></label>
+              <select id="f-field" name="field" required>
+                <option value="">선택해 주세요</option>
+                <option>수질·폐수 관리</option>
+                <option>대기·악취 저감</option>
+                <option>실내공기질 관리</option>
+                <option>환경 컨설팅·인허가</option>
+                <option>정밀점검·긴급대응</option>
+                <option>기타 문의</option>
+              </select><span class="err">문의 분야를 선택해 주세요.</span></div>
+            <div class="field" data-f="region"><label for="f-region">지역</label>
+              <select id="f-region" name="region">
+                <option value="">선택 (선택 사항)</option>
+                <option>수도권</option><option>강원</option><option>충청</option><option>영남</option><option>호남</option><option>제주</option><option>기타 지역</option>
+              </select><span class="err"></span></div>
+            <div class="field" data-f="company"><label for="f-company">기업·기관명 <i>*</i></label>
+              <input id="f-company" name="company" type="text" placeholder="예: (주)에코테크" required><span class="err">기업·기관명을 입력해 주세요.</span></div>
+            <div class="field" data-f="name"><label for="f-name">담당자명 <i>*</i></label>
+              <input id="f-name" name="name" type="text" placeholder="예: 홍길동" required><span class="err">담당자명을 입력해 주세요.</span></div>
+            <div class="field" data-f="tel"><label for="f-tel">연락처 <i>*</i></label>
+              <input id="f-tel" name="tel" type="tel" inputmode="tel" placeholder="예: 010-0000-0000" required><span class="err">연락처를 정확히 입력해 주세요. (예: 010-0000-0000)</span></div>
+            <div class="field" data-f="email"><label for="f-email">이메일</label>
+              <input id="f-email" name="email" type="email" placeholder="예: name@company.co.kr"><span class="err">이메일 형식을 확인해 주세요.</span></div>
+            <div class="field full" data-f="msg"><label for="f-msg">문의 내용 <i>*</i></label>
+              <textarea id="f-msg" name="msg" placeholder="현장 상황, 설비 규모, 원하시는 일정 등을 자유롭게 적어 주세요." required></textarea><span class="err">문의 내용을 입력해 주세요.</span></div>
+            <div class="agree" data-f="agree"><input id="f-agree" name="agree" type="checkbox" required><label for="f-agree">개인정보 수집·이용에 동의합니다. (상담 목적, 상담 완료 후 6개월 보관)</label><span class="err" style="display:none">개인정보 수집·이용 동의가 필요합니다.</span></div>
+          </div>
+          <div class="fsubmit">
+            <button class="btn btn-solid" type="submit">상담 신청하기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <small>시안용 폼입니다. 실제 전송은 되지 않습니다.</small>
+          </div>
+        </form>
+      </div>
+      <div class="cdone" id="cDone" hidden>
+        <span class="ok"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg></span>
+        <h4>상담 신청이 접수되었습니다</h4>
+        <p>담당 엔지니어가 확인 후 <b>영업일 기준 1일 이내</b>에 입력하신 연락처로 연락드립니다.</p>
+        <span class="no" id="cNo">접수번호 EW-20261220-0001</span>
+        <div><button class="btn btn-line btn-sm" type="button" id="cAgain">새 문의 작성</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═════════ FOOTER ═════════ -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <a class="logo" href="#top" aria-label="에코웨이 홈으로">
+          <svg class="logo-mark" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#0F4433"/><path d="M22 9c7.5 3.2 12 8.6 12 15a12 12 0 0 1-24 0c0-6.4 4.5-11.8 12-15Z" fill="#CBEF6B"/><path d="M22 17v13M22 24c-3.2 0-5.2-2-6-5M22 27c3.2 0 5.2-2 6-5" stroke="#0F4433" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+          <span class="logo-txt"><b>ECOWAY</b><small>환경 전문 서비스</small></span>
+        </a>
+        <p>깨끗한 물, 맑은 공기, 그 내일을 현장에서. 수질·대기·실내공기질·환경 컨설팅 전문 서비스 기업.</p>
+      </div>
+      <div><h5>SITEMAP</h5><ul><li><a href="#about">회사 소개</a></li><li><a href="#services">주요 사업 분야</a></li><li><a href="#cases">성공 사례</a></li><li><a href="#insight">환경 정보</a></li><li><a href="#area">서비스 지역</a></li><li><a href="#contact">문의하기</a></li></ul></div>
+      <div><h5>CONTACT</h5><ul><li>대표전화 02-1234-5678</li><li>hello@ecoway.co.kr</li><li>평일 09:00–18:00</li><li>긴급 대응 24시간</li></ul></div>
+      <div><h5>COMPANY</h5><ul><li>본사 서울 강남구 테헤란로 000</li><li>사업자등록번호 000-00-00000</li><li>대표 홍길동</li><li>지도 © OpenStreetMap contributors</li></ul></div>
+    </div>
+    <div class="ft-bot">
+      <span>© 2026 ECOWAY. All rights reserved.</span>
+      <span class="legal">본 페이지는 아임웹 전문가 MAKTOOB LAB이 제안용으로 제작한 시안입니다. ‘에코웨이’는 가칭이며, 실적·인증·사례·연락처·주소는 모두 예시입니다.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- floating -->
+<button class="topbtn" id="topBtn" type="button" aria-label="맨 위로"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="mbar" aria-label="빠른 상담">
+  <a class="btn btn-line" href="tel:0212345678">전화 상담</a>
+  <a class="btn btn-solid" href="#contact">무료 진단 신청</a>
+</div>
+
+<script>
+(function(){
+  document.documentElement.classList.remove('no-js');
+  var $=function(s,el){return (el||document).querySelector(s)};
+  var $$=function(s,el){return Array.prototype.slice.call((el||document).querySelectorAll(s))};
+  var reduced=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ── header / progress / top button ── */
+  var hd=$('#hd'), prog=$('#prog'), topBtn=$('#topBtn');
+  function onScroll(){
+    var y=window.pageYOffset||document.documentElement.scrollTop;
+    hd.classList.toggle('scrolled', y>8);
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    prog.style.width=(h>0?Math.min(100,y/h*100):0)+'%';
+    topBtn.classList.toggle('on', y>700);
+    spy(y);
+  }
+  topBtn.addEventListener('click',function(){ window.scrollTo({top:0,behavior:reduced?'auto':'smooth'}); });
+
+  /* ── scroll spy ── */
+  var spyLinks=$$('#nav a[data-spy]');
+  function spy(y){
+    var cur='';
+    for(var i=0;i<spyLinks.length;i++){
+      var sec=document.getElementById(spyLinks[i].getAttribute('data-spy'));
+      if(sec && sec.offsetTop - 140 <= y) cur=spyLinks[i].getAttribute('data-spy');
+    }
+    spyLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('data-spy')===cur); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* ── mobile menu ── */
+  var burger=$('#burger'), mmenu=$('#mmenu');
+  function setMenu(on){
+    mmenu.classList.toggle('on', on); burger.classList.toggle('on', on);
+    burger.setAttribute('aria-expanded', on?'true':'false');
+    mmenu.setAttribute('aria-hidden', on?'false':'true');
+    burger.setAttribute('aria-label', on?'메뉴 닫기':'메뉴 열기');
+    document.body.classList.toggle('lock', on);
+  }
+  burger.addEventListener('click', function(){ setMenu(!mmenu.classList.contains('on')); });
+  $$('#mmenu a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+  /* ── reveal on scroll ── */
+  var rv=$$('.rv');
+  if('IntersectionObserver' in window && !reduced){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:0.12, rootMargin:'0px 0px -6% 0px'});
+    rv.forEach(function(el){ io.observe(el); });
+  } else { rv.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* ── count up ── */
+  var counters=$$('[data-count]');
+  function fmt(n,dec){ return dec>0 ? n.toFixed(dec) : Math.round(n).toLocaleString('en-US'); }
+  function runCount(el){
+    var to=parseFloat(el.getAttribute('data-count')), dec=parseInt(el.getAttribute('data-dec')||'0',10);
+    if(reduced){ el.textContent=fmt(to,dec); return; }
+    var t0=null, dur=1300;
+    function tick(ts){ if(!t0) t0=ts; var p=Math.min(1,(ts-t0)/dur); var e=1-Math.pow(1-p,3); el.textContent=fmt(to*e,dec); if(p<1) requestAnimationFrame(tick); }
+    requestAnimationFrame(tick);
+  }
+  if('IntersectionObserver' in window){
+    var co=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ runCount(e.target); co.unobserve(e.target); } }); }, {threshold:0.6});
+    counters.forEach(function(el){ co.observe(el); });
+  }
+
+  /* ── service tabs ── */
+  var tabs=$$('.svc-tab'), panels=$$('.svc-panel');
+  function activateTab(id, focus){
+    tabs.forEach(function(t){ var on=t.getAttribute('data-svc')===String(id); t.setAttribute('aria-selected', on?'true':'false'); t.setAttribute('tabindex', on?'0':'-1'); if(on&&focus) t.focus(); });
+    panels.forEach(function(p){ p.hidden = p.getAttribute('data-panel')!==String(id); });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click', function(){ activateTab(t.getAttribute('data-svc')); });
+    t.addEventListener('keydown', function(e){
+      var k=e.key, n=null;
+      if(k==='ArrowDown'||k==='ArrowRight') n=(i+1)%tabs.length;
+      if(k==='ArrowUp'||k==='ArrowLeft') n=(i-1+tabs.length)%tabs.length;
+      if(k==='Home') n=0; if(k==='End') n=tabs.length-1;
+      if(n!==null){ e.preventDefault(); activateTab(tabs[n].getAttribute('data-svc'), true); }
+    });
+  });
+
+  /* ── case filter ── */
+  var chips=$$('#caseFilter .chip'), cases=$$('#caseGrid .case');
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      var f=c.getAttribute('data-f');
+      chips.forEach(function(x){ x.setAttribute('aria-pressed', x===c?'true':'false'); });
+      cases.forEach(function(k){ k.hidden = !(f==='all' || k.getAttribute('data-c')===f); if(!k.hidden) k.classList.add('in'); });
+    });
+  });
+
+  /* ── insight articles + modal ── */
+  var ART={
+    a1:{cat:'규제',date:'2026.12.18',title:'2027년부터 달라지는 사업장 환경 규제 5가지',
+      body:'<p>내년 환경 정책의 공통된 방향은 “기준은 높아지고, 보고는 잦아진다”입니다. 사업장 담당자가 상반기 전에 미리 확인해야 할 다섯 가지를 정리했습니다.</p><h4>1. 방류수 수질 기준 강화</h4><p>일부 업종의 총인(T-P)·총질소(T-N) 기준이 강화됩니다. 기존 약품 투입량 조절만으로는 한계가 있어, 공정 개선과 함께 봐야 합니다.</p><h4>2. 화학물질 관리 범위 확대</h4><p>취급량 기준이 낮아지면서 중소 사업장도 화학물질 관리 계획과 비상 대응 자료를 갖춰야 하는 경우가 늘어납니다.</p><h4>3. 대기 배출시설 자가측정·기록</h4><p>자가측정 주기가 짧아지고, 기록 보관 기간이 길어집니다. 측정값을 자동으로 쌓아 두는 설비(TMS)가 유리합니다.</p><h4>4. 탄소·에너지 사용량 보고</h4><p>에너지 사용량과 온실가스 배출량을 함께 보고해야 하는 대상이 확대됩니다. 전기·가스 고지서를 모으는 것부터 시작하세요.</p><h4>5. 실내공기질 측정 공개</h4><p>다중이용시설의 측정 결과 공개 항목이 늘어납니다. 연 1회 측정으로 끝내지 말고, 개선 이력까지 함께 관리하는 것이 좋습니다.</p><p>정확한 적용 대상과 시기는 시행령 개정 내용을 기준으로 사업장별로 확인해야 합니다. 에코웨이는 사업장별 점검표로 해당 항목만 뽑아 안내해 드립니다.</p>',
+      foot:'환경 정보 · 에코웨이 기술팀'},
+    a2:{cat:'기술',date:'2026.12.05',title:'방류수 T-P, 약품만 더 넣으면 해결되지 않는 이유',
+      body:'<p>총인(T-P) 수치가 기준을 넘을 때 가장 흔한 대응은 응집제 투입량을 늘리는 것입니다. 하지만 약품을 더 넣으면 슬러지 발생량과 처리 비용도 함께 늘어납니다.</p><p>현장에서 확인해야 할 것은 세 가지입니다.</p><ul><li>유입 부하가 특정 시간대에 몰리는지</li><li>생물학적 처리 구간의 용존산소(DO)와 체류시간이 충분한지</li><li>슬러지의 인이 제대로 빠지고 있는지</li></ul><p>이 중 하나만 잡혀도 약품 사용량을 줄이면서 기준을 맞추는 사례가 많습니다. 에코웨이는 유입·유출 수질을 시간대별로 측정해 원인을 먼저 찾고, 그다음에 설비와 약품 처방을 정합니다.</p><p>같은 기준이라도 공장의 공정과 폐수 성상에 따라 해법이 달라지므로, 현장 데이터 없는 처방은 권하지 않습니다.</p>',
+      foot:'환경 정보 · 에코웨이 기술팀'},
+    a3:{cat:'현장',date:'2026.11.21',title:'악취 민원, 원인 추적이 먼저입니다 — 3단계 진단법',
+      body:'<p>악취 민원이 들어오면 대부분 환기 팬을 키우거나 탈취제를 뿌립니다. 증상만 덮을 뿐, 원인 배관은 그대로 남습니다.</p><h4>1단계 — 냄새의 종류와 시간을 기록한다</h4><p>암모니아성인지, 황 화합물인지에 따라 발생 공정이 다릅니다. 민원이 몰리는 시간대도 함께 적습니다.</p><h4>2단계 — 발생원을 좁힌다</h4><p>후드·배관·집수조 등 후보 지점을 하나씩 측정해 악취 농도가 높은 곳을 찾습니다. 현장에서 1~2일이면 우선순위가 나옵니다.</p><h4>3단계 — 저감 설비를 설계한다</h4><p>원인이 확인되면 포집 후드, 세정탑, 활성탄 등 필요한 설비만 골라 설계합니다.</p><p>이 순서를 지키면 같은 예산으로도 체감 개선 폭이 커집니다.</p>',
+      foot:'환경 정보 · 에코웨이 기술팀'},
+    a4:{cat:'안내',date:'2026.11.07',title:'실내공기질 오염도 검사, 대상 시설과 주기 정리',
+      body:'<p>실내공기질 관리법에 따라 일정 규모 이상의 다중이용시설·신축 공동주택은 정기적으로 오염도를 측정하고 결과를 공개해야 합니다.</p><h4>주요 대상 시설</h4><ul><li>어린이집·유치원·학교 등 어린이 활동 공간</li><li>요양병원·산후조리원 등 의료·복지 시설</li><li>업무시설·지하 역사 등 다중이용시설</li></ul><h4>측정 항목과 주기</h4><p>미세먼지(PM10·PM2.5), 이산화탄소, 폼알데하이드, 휘발성유기화합물, 라돈 등 항목을 시설 유형에 따라 6개월~1년 주기로 측정합니다.</p><p>중요한 것은 측정에서 끝내지 않는 것입니다. 저희는 측정 결과가 기준을 넘은 항목에 대해 환기 설비·필터·오염원 등 개선 방안을 함께 제안합니다.</p>',
+      foot:'환경 정보 · 에코웨이 기술팀'}
+  };
+  var modal=$('#modal'), mTitle=$('#mTitle'), mBody=$('#mBody'), mMeta=$('#mMeta'), mFoot=$('#mFoot'), lastFocus=null;
+  function openArt(id){
+    var a=ART[id]; if(!a) return;
+    lastFocus=document.activeElement;
+    mMeta.innerHTML='<span class="art-cat">'+a.cat+'</span><span>'+a.date+'</span>';
+    mTitle.textContent=a.title; mBody.innerHTML=a.body; mFoot.textContent=a.foot;
+    modal.classList.add('on'); modal.setAttribute('aria-hidden','false'); document.body.classList.add('lock');
+    $('.modal-close', modal).focus();
+  }
+  function closeArt(){ modal.classList.remove('on'); modal.setAttribute('aria-hidden','true'); document.body.classList.remove('lock'); if(lastFocus) lastFocus.focus(); }
+  $$('[data-art]').forEach(function(b){ b.addEventListener('click', function(){ openArt(b.getAttribute('data-art')); }); });
+  $$('[data-close]', modal).forEach(function(b){ b.addEventListener('click', closeArt); });
+  document.addEventListener('keydown', function(e){
+    if(e.key==='Escape'){ if(modal.classList.contains('on')) closeArt(); if(mmenu.classList.contains('on')) setMenu(false); }
+  });
+
+  /* ── service area ── */
+  var REG={
+    metro:{name:'수도권',short:'서울 · 경기 · 인천',centers:'서울 본사 · 수원 남부센터',cities:'서울, 인천, 수원, 성남, 고양, 용인, 평택, 안산, 일산',eta:'24시간 대응 · 평균 2시간 이내',note:'본사 기술팀이 직접 출동하며, 야간·주말에도 당직 엔지니어가 대응합니다.'},
+    gangwon:{name:'강원',short:'춘천 · 원주 · 강릉',centers:'춘천 센터',cities:'춘천, 원주, 강릉, 동해, 속초',eta:'예약 방문 · 48시간 이내',note:'방문 일정을 미리 잡아 진행하며, 긴급 상황은 인근 협력사를 통해 우선 출동합니다.'},
+    chungcheong:{name:'충청',short:'대전 · 청주 · 천안',centers:'대전 센터',cities:'대전, 세종, 청주, 천안, 아산, 충주, 제천',eta:'24시간 대응 · 평균 3시간 이내',note:'산업단지 밀집 지역은 정기 순회 점검 일정을 함께 운영합니다.'},
+    yeongnam:{name:'영남',short:'대구 · 부산 · 울산',centers:'대구 센터 · 부산 센터',cities:'대구, 부산, 울산, 창원, 포항, 구미, 경주, 진주',eta:'24시간 대응 · 평균 3시간 이내',note:'대구·부산 두 거점으로 영남 전역을 나눠 담당합니다.'},
+    honam:{name:'호남',short:'광주 · 전주 · 목포',centers:'광주 센터',cities:'광주, 전주, 목포, 여수, 순천, 군산, 익산',eta:'24시간 대응 · 평균 3시간 이내',note:'여수·광양 산업단지는 별도 정기 점검 코스를 운영합니다.'},
+    jeju:{name:'제주',short:'제주 · 서귀포',centers:'제주 협력센터',cities:'제주, 서귀포',eta:'예약 방문 · 72시간 이내',note:'도서 지역 특성상 방문 일정을 조율해 진행하며, 원격 상담을 먼저 지원합니다.'}
+  };
+  var CITY={}; // 도시 → 권역
+  Object.keys(REG).forEach(function(k){ REG[k].cities.split(',').forEach(function(c){ CITY[c.trim()]=k; }); });
+  CITY['분당']='metro'; CITY['판교']='metro'; CITY['송도']='metro'; CITY['위례']='metro'; CITY['광명']='metro'; CITY['부천']='metro'; CITY['안양']='metro'; CITY['화성']='metro'; CITY['김포']='metro'; CITY['파주']='metro'; CITY['의정부']='metro';
+  CITY['강남']='metro'; CITY['서초']='metro'; CITY['송파']='metro'; CITY['마포']='metro'; CITY['영등포']='metro';
+  CITY['삼척']='gangwon'; CITY['태백']='gangwon'; CITY['홍천']='gangwon';
+  CITY['대천']='chungcheong'; CITY['보령']='chungcheong'; CITY['당진']='chungcheong'; CITY['서산']='chungcheong'; CITY['음성']='chungcheong'; CITY['진천']='chungcheong';
+  CITY['양산']='yeongnam'; CITY['김해']='yeongnam'; CITY['밀양']='yeongnam'; CITY['안동']='yeongnam'; CITY['경산']='yeongnam'; CITY['사천']='yeongnam'; CITY['거제']='yeongnam'; CITY['통영']='yeongnam';
+  CITY['나주']='honam'; CITY['광양']='honam'; CITY['정읍']='honam'; CITY['남원']='honam'; CITY['무안']='honam'; CITY['화순']='honam';
+
+  var regionBtns=$$('#regions .region'), pins=$$('#mapCard .pin');
+  pins.forEach(function(p){ p.addEventListener('click', function(){ selectRegion(p.getAttribute('data-region')); }); });
+  var rDetail=$('#regionDetail'), areaResult=$('#areaResult'), areaInput=$('#areaInput'), currentRegion='metro';
+  function renderRegions(){
+    $('#regions').innerHTML = Object.keys(REG).map(function(k){
+      return '<button class="region" type="button" data-region="'+k+'" aria-pressed="'+(k===currentRegion?'true':'false')+'">'+REG[k].name+'<small>'+REG[k].eta.split(' · ')[1]+'</small></button>';
+    }).join('');
+    regionBtns=$$('#regions .region');
+    regionBtns.forEach(function(b){ b.addEventListener('click', function(){ selectRegion(b.getAttribute('data-region')); }); });
+  }
+  function selectRegion(k, quiet){
+    if(!REG[k]) return;
+    currentRegion=k;
+    pins.forEach(function(p){ p.setAttribute('aria-pressed', p.getAttribute('data-region')===k?'true':'false'); });
+    regionBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-region')===k?'true':'false'); });
+    var r=REG[k];
+    rDetail.innerHTML='<div class="rd-top"><h3>'+r.name+' <span style="font-size:14px;font-weight:600;color:#566B63">'+r.short+'</span></h3><span class="eta">'+r.eta+'</span></div>'+
+      '<dl><dt>거점 센터</dt><dd>'+r.centers+'</dd><dt>방문 지역</dt><dd>'+r.cities+'</dd><dt>운영 안내</dt><dd>'+r.note+'</dd></dl>'+
+      '<button class="btn btn-ink btn-sm js-area-ask" type="button" data-region-name="'+r.name+'">이 지역으로 문의하기 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>'+
+      '<p class="rd-note">* 거점·도착 시간은 시안용 예시입니다.</p>';
+    var ask=rDetail.querySelector('.js-area-ask');
+    if(ask) ask.addEventListener('click', function(){ prefill({region:r.name}); });
+    if(!quiet) areaResult.textContent='「'+r.name+'」 권역을 선택했습니다. '+r.eta+'으로 방문합니다.';
+    areaResult.classList.remove('bad');
+  }
+  renderRegions(); selectRegion('metro', true);
+
+  function doSearch(q){
+    q=(q||'').trim().replace(/\s+/g,' ');
+    if(!q){ areaResult.textContent='지역명을 입력하거나 아래 권역을 선택하세요. 예: 수원, 부산, 청주'; areaResult.classList.remove('bad'); return; }
+    var key=q.replace(/시$|군$|구$/,'');
+    var hit=CITY[q]||CITY[key];
+    if(hit){
+      selectRegion(hit, true);
+      var r=REG[hit];
+      areaResult.innerHTML='<b>'+q+'</b>은(는) <b>'+r.name+'</b> 방문 지역입니다 · '+r.eta+' · 거점: '+r.centers;
+      areaResult.classList.remove('bad');
+    } else {
+      areaResult.innerHTML='「'+q+'」 검색 결과가 없습니다. <b>상담으로 방문 가능 여부를 확인</b>해 드립니다. <a href="#contact" style="color:#0B7A4C;font-weight:700;text-decoration:underline">문의하기 →</a>';
+      areaResult.classList.add('bad');
+    }
+  }
+  $('#areaForm').addEventListener('submit', function(e){ e.preventDefault(); doSearch(areaInput.value); });
+
+  /* ── prefill from service / area buttons ── */
+  function prefill(o){
+    var sel=$('#f-field'), reg=$('#f-region');
+    if(o.field){ var ok=false; Array.prototype.forEach.call(sel.options, function(op){ if(op.text.indexOf(o.field)!==-1 || op.value===o.field){ sel.value=op.value||op.text; ok=true; } }); if(!ok) sel.value=o.field; }
+    if(o.region){ reg.value=o.region; }
+    setFormMode(false);
+    document.getElementById('contact').scrollIntoView({behavior:reduced?'auto':'smooth', block:'start'});
+    setTimeout(function(){ $('#f-company').focus({preventScroll:true}); }, reduced?50:650);
+  }
+  $$('.js-ask').forEach(function(b){ b.addEventListener('click', function(){ prefill({field:b.getAttribute('data-svc-name')}); }); });
+
+  /* ── contact form ── */
+  var form=$('#cform'), formWrap=$('#formWrap'), cDone=$('#cDone');
+  function fieldEl(name){ return form.querySelector('[data-f="'+name+'"]'); }
+  function mark(name, bad){ var el=fieldEl(name); if(el) el.classList.toggle('bad', !!bad); }
+  function validate(){
+    var ok=true;
+    var checks={
+      field: function(){ return !!$('#f-field').value; },
+      company: function(){ return $('#f-company').value.trim().length>0; },
+      name: function(){ return $('#f-name').value.trim().length>0; },
+      tel: function(){ return /^0\d{1,2}-?\d{3,4}-?\d{4}$/.test($('#f-tel').value.trim()); },
+      msg: function(){ return $('#f-msg').value.trim().length>3; }
+    };
+    Object.keys(checks).forEach(function(k){ var good=checks[k](); mark(k, !good); if(!good) ok=false; });
+    var em=$('#f-email').value.trim();
+    var emGood = !em || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em);
+    mark('email', !emGood); if(!emGood) ok=false;
+    var ag=$('#f-agree').checked; mark('agree', !ag);
+    var agErr=fieldEl('agree').querySelector('.err'); if(agErr) agErr.style.display = ag?'none':'block';
+    if(!ag) ok=false;
+    return ok;
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!validate()){
+      var bad=form.querySelector('.field.bad input, .field.bad select, .field.bad textarea');
+      if(bad) bad.focus();
+      return;
+    }
+    var d=new Date(), pad=function(n){return (n<10?'0':'')+n};
+    var no='EW-'+d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'-'+String(Math.floor(1000+Math.random()*9000));
+    $('#cNo').textContent='접수번호 '+no;
+    formWrap.hidden=true; cDone.hidden=false;
+  });
+  form.addEventListener('change', function(e){ if(e.target && e.target.name==='agree'){ mark('agree', !e.target.checked); var er=fieldEl('agree').querySelector('.err'); if(er) er.style.display=e.target.checked?'none':'block'; } });
+  form.addEventListener('input', function(e){
+    var wrap=e.target.closest('[data-f]'); if(!wrap) return;
+    var k=wrap.getAttribute('data-f');
+    if(k==='tel'){ if(/^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(e.target.value.trim())) mark('tel', false); }
+    else if(k==='email'){ var v=e.target.value.trim(); if(!v || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) mark('email', false); }
+    else if(k==='agree'){ mark('agree', !e.target.checked); var er=wrap.querySelector('.err'); if(er) er.style.display=e.target.checked?'none':'block'; }
+    else if(e.target.value.trim()) mark(k, false);
+  });
+  function setFormMode(done){ if(done){ formWrap.hidden=true; cDone.hidden=false; } else { formWrap.hidden=false; cDone.hidden=true; } }
+  $('#cAgain').addEventListener('click', function(){ form.reset(); $$('.field.bad', form).forEach(function(f){ f.classList.remove('bad'); }); mark('agree', false); setFormMode(false); $('#f-field').focus(); });
+})();
+</script>
+</body>
+</html>
