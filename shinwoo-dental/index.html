@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>신우치과병원 | 무안 남악 치과 · 교정·임플란트·보철·소아진료</title>
+<meta name="description" content="1988년 개원, 전남 무안 남악 신우치과병원. 교정·보철·보존·구강악안면외과 전문의 6인이 진료하는 치과병원입니다. 신우메디센터 6~8층, 대표전화 061-277-5252.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F7F71'/%3E%3Cpath d='M16 7c-2.6 0-3.6-1.4-6-1.4C6.6 5.6 5 8.4 5 12c0 4.6 2.6 6.4 3.4 10.4.6 3 .8 4.6 2.2 4.6 1.6 0 1.4-1.6 2-4.6.4-2 1.4-3 3.4-3s3 1 3.4 3c.6 3 .4 4.6 2 4.6 1.4 0 1.6-1.6 2.2-4.6C24.4 18.4 27 16.6 27 12c0-3.6-1.6-6.4-5-6.4-2.4 0-3.4 1.4-6 1.4z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  @font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+  @font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+  @font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+  @font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-ExtraBold.woff2") format("woff2");font-weight:800;font-display:swap}
+
+  :root{
+    --ink:#16283A; --ink2:#33475A; --muted:#687785; --line:#D9E1E6; --line2:#E8EEF1;
+    --white:#FFFFFF; --ivory:#F7F5F0; --sage:#1F7F71; --sage-d:#17665B; --sage-s:#E9F2EF;
+    --navy:#13293C; --accent-soft:#A9DCCF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;
+       font-size:16px;line-height:1.7;letter-spacing:-.015em;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  ul{list-style:none}
+  button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:8px 14px;z-index:200}
+  .skip:focus{left:8px;top:8px}
+
+  /* ---------- header ---------- */
+  .hd{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--line);
+      transition:box-shadow .15s ease}
+  .hd.scrolled{box-shadow:0 1px 6px rgba(18,40,58,.08)}
+  .hd-in{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+  .logo{display:flex;align-items:center;gap:10px;flex:none}
+  .logo svg{width:34px;height:34px;flex:none}
+  .logo-t{line-height:1.15}
+  .logo-t b{display:block;font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+  .logo-t span{display:block;font-size:9.5px;font-weight:600;letter-spacing:.14em;color:var(--muted)}
+  .gnb{display:flex;gap:34px;margin-left:12px}
+  .gnb a{position:relative;font-size:15.5px;font-weight:600;color:var(--ink2);padding:6px 0}
+  .gnb a:hover,.gnb a.on{color:var(--sage)}
+  .gnb a.on::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--sage)}
+  .hd-r{display:flex;align-items:center;gap:18px;flex:none}
+  .hd-tel{font-size:13px;color:var(--muted);line-height:1.25;text-align:right}
+  .hd-tel b{display:block;font-size:15.5px;font-weight:700;color:var(--ink);letter-spacing:0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:44px;padding:0 20px;border-radius:4px;
+       background:var(--sage);color:#fff;font-size:15px;font-weight:700;letter-spacing:-.02em;border:1px solid var(--sage);
+       transition:background .15s ease,border-color .15s ease}
+  .btn:hover{background:var(--sage-d);border-color:var(--sage-d)}
+  .btn.sm{height:40px;padding:0 16px;font-size:14.5px}
+  .btn.lg{height:52px;padding:0 28px;font-size:16.5px}
+  .btn.line{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn.line:hover{background:var(--ivory);border-color:var(--ink)}
+  .burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:4px;padding:10px}
+  .burger span{display:block;height:2px;background:var(--ink);margin:4px 0}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;min-height:560px;background:#16283A;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+  .hero::after{content:"";position:absolute;inset:0;
+      background:linear-gradient(90deg,rgba(13,29,44,.86) 0%,rgba(13,29,44,.62) 46%,rgba(13,29,44,.18) 100%);}
+  .hero-in{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:96px 24px 70px;min-height:560px;
+           display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
+  .hero-line{font-size:14.5px;font-weight:600;color:rgba(255,255,255,.82);letter-spacing:0;margin-bottom:16px}
+  .hero-line i{display:inline-block;width:26px;height:1px;background:rgba(255,255,255,.6);vertical-align:middle;margin-right:10px}
+  .hero h1{font-size:50px;line-height:1.28;font-weight:800;letter-spacing:-.035em;word-break:keep-all}
+  .hero h1 em{font-style:normal;color:var(--accent-soft)}
+  .hero p{margin-top:18px;max-width:580px;font-size:17.5px;line-height:1.75;color:rgba(255,255,255,.88)}
+  .hero-cta{display:flex;align-items:center;gap:24px;margin-top:28px}
+  .hero .btn{background:#2A8D7D;border-color:#2A8D7D}
+  .hero .btn:hover{background:#1F7668;border-color:#1F7668}
+  .hero-tel{color:#fff;font-size:15.5px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:3px;letter-spacing:0}
+  .hero-tel b{font-weight:800}
+
+  /* ---------- quick bar ---------- */
+  .qbar{background:#fff;border-bottom:1px solid var(--line)}
+  .qbar ul{display:grid;grid-template-columns:repeat(4,1fr)}
+  .qbar li{padding:20px 22px;border-left:1px solid var(--line2)}
+  .qbar li:first-child{border-left:0;padding-left:0}
+  .qbar .lb{display:block;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.02em;margin-bottom:4px}
+  .qbar .vl{display:block;font-size:15.5px;font-weight:700;line-height:1.5;color:var(--ink);letter-spacing:-.02em}
+  .qbar .vl small{display:block;font-size:13px;font-weight:500;color:var(--muted);margin-top:2px}
+
+  /* ---------- section base ---------- */
+  section{scroll-margin-top:76px}
+  .sec{padding:84px 0}
+  .sec.ivory{background:var(--ivory)}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);
+            padding-bottom:16px;margin-bottom:36px}
+  .sec-head h2{font-size:30px;font-weight:800;letter-spacing:-.035em;line-height:1.2}
+  .sec-head .note{font-size:14px;color:var(--muted);font-weight:500;letter-spacing:-.01em;text-align:right}
+  .sub-h{font-size:20px;font-weight:700;letter-spacing:-.025em;color:var(--ink);margin-bottom:14px;
+         display:flex;align-items:baseline;gap:10px}
+  .sub-h small{font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:52px;align-items:start}
+  .about-fig{margin:0}
+  .about-fig img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+  .cap{font-size:12px;color:#93A0AB;margin-top:8px;letter-spacing:0}
+  .about-txt h3{font-size:25px;font-weight:700;line-height:1.45;letter-spacing:-.03em}
+  .about-txt p{margin-top:14px;font-size:15.5px;line-height:1.85;color:var(--ink2)}
+  .sign{margin-top:16px;font-size:15px;font-weight:600;color:var(--ink)}
+  .sign small{font-weight:500;color:var(--muted);margin-right:8px}
+  .facts{margin-top:26px;border-top:1.5px solid var(--ink)}
+  .facts div{display:flex;align-items:baseline;gap:14px;padding:10px 2px;border-bottom:1px solid var(--line2)}
+  .facts dt{flex:none;width:84px;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:0}
+  .facts dd{font-size:15px;font-weight:600;color:var(--ink);line-height:1.55}
+  .facts dd small{font-weight:500;color:var(--muted);font-size:13.5px;margin-left:6px}
+  .care-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:60px;padding-top:52px;border-top:1px solid var(--line)}
+  .care-fig{margin:16px 0 0}
+  .care-fig img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+  .tick li{position:relative;padding:9px 0 9px 14px;border-bottom:1px solid var(--line2);font-size:14.5px;line-height:1.6;color:var(--ink2)}
+  .tick li::before{content:"";position:absolute;left:0;top:17px;width:5px;height:5px;background:var(--sage)}
+  .tick li b{font-weight:700;color:var(--ink);margin-right:6px}
+  .tick li:last-child{border-bottom:0}
+  .micro{margin-top:12px;font-size:12.5px;color:#8E9BA7;line-height:1.6}
+
+  /* ---------- services ---------- */
+  .svc-wrap{display:grid;grid-template-columns:272px 1fr;gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+  .svc-tabs{display:flex;flex-direction:column;border-right:1px solid var(--line);background:#FBFBF9}
+  .svc-tab{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:16px 20px;border-bottom:1px solid var(--line2);
+           position:relative;transition:background .12s ease}
+  .svc-tab:last-child{border-bottom:0}
+  .svc-tab .num{font-size:11.5px;font-weight:700;color:#9AA6B1;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+  .svc-tab .nm{display:block;font-size:16.5px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+  .svc-tab .sub{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:1px}
+  .svc-tab:hover{background:#F2F6F4}
+  .svc-tab[aria-selected="true"]{background:#fff}
+  .svc-tab[aria-selected="true"]::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--sage)}
+  .svc-tab[aria-selected="true"] .num{color:var(--sage)}
+  .svc-tab[aria-selected="true"] .nm{color:var(--sage-d)}
+  .svc-panels{padding:34px 40px 36px;min-height:430px}
+  .svc-panel[hidden]{display:none}
+  .svc-panel h3{font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.3}
+  .svc-panel .lead{margin-top:8px;font-size:15.5px;line-height:1.75;color:var(--ink2);max-width:660px}
+  .svc-panel h4{margin-top:24px;font-size:14px;font-weight:700;color:var(--sage-d);letter-spacing:0}
+  .svc-panel .pts{margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+  .svc-panel .pts li{position:relative;padding:6px 0 6px 13px;font-size:14.5px;line-height:1.6;color:var(--ink2);border-bottom:1px solid var(--line2)}
+  .svc-panel .pts li::before{content:"";position:absolute;left:0;top:14px;width:5px;height:5px;background:var(--sage)}
+  .svc-panel .pts.one{grid-template-columns:1fr}
+  .svc-step{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .svc-step span{font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--line);border-radius:3px;padding:4px 10px;background:#fff}
+  .svc-step i{font-style:normal;color:#9AA6B1;font-size:12px;align-self:center}
+  .svc-doc{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2);line-height:1.6}
+  .svc-doc b{color:var(--ink);font-weight:700}
+  .svc-act{display:flex;align-items:center;gap:18px;margin-top:20px}
+  .svc-act .lnk{font-size:14.5px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px}
+  .svc-fig{margin-top:20px}
+  .svc-fig img{width:100%;max-width:420px;aspect-ratio:4/3;object-fit:cover;border-radius:5px;border:1px solid var(--line)}
+  .svc-body{display:grid;grid-template-columns:1fr;gap:0}
+  .svc-body.has-fig{grid-template-columns:1fr 300px;gap:28px}
+  .svc-body.has-fig .svc-fig{margin-top:6px}
+
+  /* ---------- doctors ---------- */
+  .docs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .doc{border:1px solid var(--line);border-radius:6px;background:#fff;padding:24px 24px 22px;display:flex;flex-direction:column}
+  .doc-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .doc-badge{width:46px;height:46px;flex:none;border-radius:50%;background:var(--sage-s);color:var(--sage-d);
+             display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800}
+  .doc-role{font-size:12.5px;font-weight:700;color:var(--sage-d);letter-spacing:0}
+  .doc-spec{font-size:12.5px;font-weight:500;color:var(--muted);display:block;margin-top:1px}
+  .doc h3{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+  .doc .field{margin-top:5px;font-size:14px;font-weight:600;color:var(--ink2)}
+  .doc ul{margin-top:12px;border-top:1px solid var(--line2);padding-top:10px}
+  .doc li{position:relative;padding:3.5px 0 3.5px 11px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+  .doc li::before{content:"";position:absolute;left:0;top:12px;width:4px;height:4px;background:#B7C4CC}
+  .doc li:first-child{color:var(--ink2);font-weight:600}
+
+  /* ---------- location ---------- */
+  .loc-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:start}
+  .map-fig{margin:0;position:relative}
+  .map-fig img{width:100%;border-radius:6px;border:1px solid var(--line)}
+  .map-attr{font-size:11px;color:#93A0AB;margin-top:6px}
+  .addr{margin-top:20px;font-size:21px;font-weight:700;letter-spacing:-.025em;line-height:1.45}
+  .addr small{display:block;font-size:14px;font-weight:500;color:var(--muted);margin-top:4px;letter-spacing:0}
+  .loc-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .hours-tb{width:100%;border-collapse:collapse;border-top:1.5px solid var(--ink)}
+  .hours-tb th{width:104px;text-align:left;font-size:14px;font-weight:600;color:var(--muted);padding:10px 0;border-bottom:1px solid var(--line2);vertical-align:top}
+  .hours-tb td{font-size:15px;font-weight:600;color:var(--ink);padding:10px 0;border-bottom:1px solid var(--line2);letter-spacing:-.01em}
+  .hours-tb td em{font-style:normal;color:var(--sage-d);font-weight:700}
+  .hours-note{font-size:12.5px;color:#8E9BA7;margin-top:8px;line-height:1.6}
+  .dir-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px;padding-top:40px;border-top:1px solid var(--line)}
+  .dir-grid h4{font-size:16px;font-weight:700;margin-bottom:10px;letter-spacing:-.02em}
+  .dir-grid li{position:relative;padding:4px 0 4px 12px;font-size:13.8px;line-height:1.6;color:var(--ink2)}
+  .dir-grid li::before{content:"";position:absolute;left:0;top:13px;width:4px;height:4px;background:var(--sage)}
+  .dir-grid li b{color:var(--ink);font-weight:700}
+
+  /* ---------- reserve band ---------- */
+  .band{background:var(--sage-s);border-top:1px solid #D6E4DF;border-bottom:1px solid #D6E4DF}
+  .band-in{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:38px 0}
+  .band h2{font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1.35}
+  .band p{font-size:14.5px;color:var(--ink2);margin-top:5px}
+  .band-r{display:flex;align-items:center;gap:18px;flex:none}
+  .band-tel{font-size:15px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px;letter-spacing:0}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--navy);color:rgba(255,255,255,.72)}
+  .foot-in{padding:48px 0 34px}
+  .foot-top{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.15)}
+  .foot-brand{color:#fff;font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+  .foot-brand span{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;color:rgba(255,255,255,.55);margin-top:4px}
+  .foot-info{font-size:13.5px;line-height:1.8;text-align:right}
+  .foot-links{display:flex;flex-wrap:wrap;gap:6px 26px;padding:20px 0 6px;font-size:14px;font-weight:600}
+  .foot-links a{color:rgba(255,255,255,.88)}
+  .foot-links a:hover{text-decoration:underline}
+  .foot-note{font-size:12.5px;line-height:1.7;color:rgba(255,255,255,.52);margin-top:12px;max-width:920px}
+  .copy{font-size:11.5px;letter-spacing:.04em;color:rgba(255,255,255,.4);margin-top:18px}
+
+  /* ---------- floating rail ---------- */
+  .rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:90;background:#fff;border:1px solid var(--line);
+        border-radius:6px;width:86px;overflow:hidden;box-shadow:0 2px 10px rgba(18,40,58,.10)}
+  .rail a,.rail button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;height:70px;
+        font-size:12.5px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--line2);letter-spacing:-.02em;line-height:1.25}
+  .rail a:last-child{border-bottom:0}
+  .rail a:hover,.rail button:hover{background:#F4F8F6;color:var(--sage-d)}
+  .rail svg{width:20px;height:20px}
+  .rail .rv-main{background:var(--sage);color:#fff}
+  .rail .rv-main:hover{background:var(--sage-d);color:#fff}
+
+  /* ---------- modal ---------- */
+  .modal{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(13,29,44,.55)}
+  .modal.on{display:flex}
+  .modal-box{position:relative;width:100%;max-width:440px;background:#fff;border-radius:6px;padding:30px 28px 26px;border:1px solid var(--line)}
+  .modal-x{position:absolute;right:12px;top:12px;width:36px;height:36px;border:1px solid var(--line);border-radius:4px;font-size:20px;line-height:1;color:var(--muted)}
+  .modal-x:hover{background:var(--ivory);color:var(--ink)}
+  .modal-box h3{font-size:21px;font-weight:800;letter-spacing:-.03em}
+  .modal-box p{font-size:14.5px;line-height:1.7;color:var(--ink2);margin-top:10px}
+  .modal-box p.modal-note{font-size:13px;color:var(--muted);margin-top:8px;padding-top:10px;border-top:1px solid var(--line2)}
+  .modal-actions{display:flex;flex-direction:column;gap:8px;margin-top:18px}
+  .modal-actions .btn{width:100%}
+
+  /* ---------- mobile menu ---------- */
+  .mmenu{position:fixed;inset:0;z-index:150;background:#fff;display:none;flex-direction:column}
+  .mmenu.on{display:flex}
+  .mmenu-top{display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 20px;border-bottom:1px solid var(--line)}
+  .mmenu nav{display:flex;flex-direction:column;padding:8px 20px}
+  .mmenu nav a{padding:17px 2px;border-bottom:1px solid var(--line2);font-size:19px;font-weight:700;letter-spacing:-.02em}
+  .mmenu nav a small{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:2px}
+  .mmenu-foot{margin-top:auto;padding:20px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+  .mclose{width:40px;height:40px;border:1px solid var(--line);border-radius:4px;font-size:20px}
+  body.lock{overflow:hidden}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1100px){
+    .gnb{gap:24px}
+    .rail{display:none}
+  }
+  @media (max-width:960px){
+    .gnb,.hd-tel{display:none}
+    .burger{display:block}
+    .hero{min-height:520px}
+    .hero-in{min-height:520px;padding:72px 24px 48px}
+    .hero h1{font-size:38px}
+    .hero p{font-size:16px}
+    .qbar ul{grid-template-columns:1fr 1fr}
+    .qbar li{padding:14px 16px;border-bottom:1px solid var(--line2)}
+    .qbar li:nth-child(odd){border-left:0;padding-left:0}
+    .qbar li:nth-child(3),.qbar li:nth-child(4){border-bottom:0}
+    .about-grid{grid-template-columns:1fr;gap:28px}
+    .care-grid{grid-template-columns:1fr;gap:36px}
+    .svc-wrap{grid-template-columns:1fr}
+    .svc-tabs{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch}
+    .svc-tab{flex:none;width:auto;padding:13px 18px;border-bottom:0;border-right:1px solid var(--line2)}
+    .svc-tab .sub{display:none}
+    .svc-tab[aria-selected="true"]::before{left:0;right:0;top:auto;bottom:0;width:auto;height:3px}
+    .svc-panels{padding:26px 22px 28px;min-height:0}
+    .svc-body.has-fig{grid-template-columns:1fr;gap:0}
+    .svc-fig img{max-width:100%}
+    .docs{grid-template-columns:repeat(2,1fr)}
+    .loc-grid{grid-template-columns:1fr;gap:32px}
+    .dir-grid{grid-template-columns:1fr;gap:24px}
+    .band-in{flex-direction:column;align-items:flex-start;gap:18px;padding:30px 0}
+    .foot-top{flex-direction:column}
+    .foot-info{text-align:left}
+  }
+  @media (max-width:600px){
+    .sec{padding:56px 0}
+    .hd-in{height:62px;gap:8px}
+    .logo{gap:8px}
+    .logo svg{width:30px;height:30px}
+    .logo-t b{font-size:17.5px}
+    .logo-t span{display:none}
+    .hd-r{gap:8px}
+    .hd .btn.sm{height:38px;padding:0 12px;font-size:13.5px}
+    .burger{width:40px;height:40px;padding:9px}
+    .sec-head{flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:26px;padding-bottom:12px}
+    .sec-head h2{font-size:24px}
+    .sec-head .note{text-align:left;font-size:13px}
+    .hero{min-height:520px}
+    .hero-in{min-height:520px;padding:64px 20px 40px}
+    .hero h1{font-size:30px;line-height:1.32}
+    .hero-line{font-size:13px}
+    .hero p{font-size:15px;margin-top:14px}
+    .hero-cta{gap:16px;margin-top:22px;flex-wrap:wrap}
+    .hero .btn.lg{height:48px;padding:0 22px;font-size:15.5px}
+    .hero-tel{font-size:14px}
+    .about-txt h3{font-size:21px}
+    .svc-panel h3{font-size:22px}
+    .svc-panel .pts{grid-template-columns:1fr}
+    .docs{grid-template-columns:1fr}
+    .addr{font-size:18px}
+    .band h2{font-size:20px}
+    .band-r{flex-wrap:wrap;gap:14px}
+    .wrap{padding:0 20px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="#top" aria-label="신우치과병원 홈">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="6" fill="#1F7F71"/><path d="M17 7.4c-2.8 0-3.8-1.5-6.4-1.5-3.7 0-5.4 3-5.4 6.8 0 4.9 2.8 6.8 3.6 11 .6 3.2.9 4.9 2.4 4.9 1.7 0 1.5-1.7 2.1-4.9.4-2.1 1.5-3.2 3.7-3.2s3.2 1.1 3.7 3.2c.6 3.2.4 4.9 2.1 4.9 1.5 0 1.7-1.7 2.4-4.9.8-4.2 3.6-6.1 3.6-11 0-3.8-1.7-6.8-5.4-6.8-2.6 0-3.6 1.5-6.4 1.5z" fill="#fff"/></svg>
+      <span class="logo-t"><b>신우치과병원</b><span>SHINWOO DENTAL HOSPITAL</span></span>
+    </a>
+    <nav class="gnb" aria-label="주 메뉴">
+      <a href="#about" data-nav="about">병원 소개</a>
+      <a href="#services" data-nav="services">진료 안내</a>
+      <a href="#doctors" data-nav="doctors">의료진 소개</a>
+      <a href="#location" data-nav="location">오시는 길</a>
+    </nav>
+    <div class="hd-r">
+      <a class="hd-tel" href="tel:0612775252"><span>대표전화</span><b>061-277-5252</b></a>
+      <button class="btn sm js-reserve" type="button">네이버 예약</button>
+      <button class="burger" type="button" id="burger" aria-label="메뉴 열기" aria-controls="mmenu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <div class="mmenu-top">
+    <span class="logo"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="6" fill="#1F7F71"/><path d="M17 7.4c-2.8 0-3.8-1.5-6.4-1.5-3.7 0-5.4 3-5.4 6.8 0 4.9 2.8 6.8 3.6 11 .6 3.2.9 4.9 2.4 4.9 1.7 0 1.5-1.7 2.1-4.9.4-2.1 1.5-3.2 3.7-3.2s3.2 1.1 3.7 3.2c.6 3.2.4 4.9 2.1 4.9 1.5 0 1.7-1.7 2.4-4.9.8-4.2 3.6-6.1 3.6-11 0-3.8-1.7-6.8-5.4-6.8-2.6 0-3.6 1.5-6.4 1.5z" fill="#fff"/></svg><span class="logo-t"><b>신우치과병원</b></span></span>
+    <button class="mclose" type="button" id="mclose" aria-label="메뉴 닫기">×</button>
+  </div>
+  <nav aria-label="모바일 메뉴">
+    <a href="#about">병원 소개<small>1988년 개원 · 전문의 6인</small></a>
+    <a href="#services">진료 안내<small>교정 · 임플란트 · 심미 · 보철 · 일반 · 치주 · 소아</small></a>
+    <a href="#doctors">의료진 소개<small>교정·보철·보존·구강악안면외과 전문의</small></a>
+    <a href="#location">오시는 길<small>남악3로 50 신우메디센터 6~8층</small></a>
+  </nav>
+  <div class="mmenu-foot">
+    <button class="btn lg js-reserve" type="button">네이버 예약</button>
+    <a class="btn line" href="tel:0612775252">전화 061-277-5252</a>
+  </div>
+</div>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" id="hero" aria-label="병원 소개 배너">
+    <img class="hero-bg" src="img/hero.jpg" alt="밝은 진료실에서 환자와 이야기하는 의료진 (시안용 이미지)" fetchpriority="high">
+    <div class="hero-in">
+      <p class="hero-line"><i></i>1988년 개원 · 전남 무안 남악</p>
+      <h1>고객의 <em>건강한 미소</em>만을<br>생각하는 치과병원</h1>
+      <p>어린이 치료부터 교정·임플란트·보철·신경치료까지. 각 분야 전문의 6인이 남악 신우메디센터 6~8층에서 진료합니다.</p>
+      <div class="hero-cta">
+        <button class="btn lg js-reserve" type="button">네이버 예약</button>
+        <a class="hero-tel" href="tel:0612775252">대표전화 <b>061-277-5252</b></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK BAR -->
+  <div class="qbar" aria-label="진료 요약 정보">
+    <ul class="wrap">
+      <li><span class="lb">진료시간</span><span class="vl">평일 09:00–18:00 · 토 09:00–13:00<small>화요일 야간진료 20:30까지 · 점심 12:30–14:00</small></span></li>
+      <li><span class="lb">대표전화</span><span class="vl">061-277-5252<small>팩스 061-279-2817</small></span></li>
+      <li><span class="lb">오시는 길</span><span class="vl">남악3로 50 신우메디센터 6~8층<small>전남 무안군 삼향읍</small></span></li>
+      <li><span class="lb">주차</span><span class="vl">지하주차장·주차타워 약 90대<small>주차비 무료</small></span></li>
+    </ul>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>병원 소개</h2>
+        <p class="note">1988년 개원 · 남악 신도시</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-fig">
+          <img src="img/about.jpg" alt="접수 데스크와 대기실 (시안용 이미지)" loading="lazy">
+          <figcaption class="cap">시안용 이미지 · 실제 병원 내부 사진으로 교체됩니다</figcaption>
+        </figure>
+        <div class="about-txt">
+          <h3>1988년 첫 개원 이래,<br>지역의 구강 건강과 함께해 왔습니다.</h3>
+          <p>신우치과병원은 1988년 개원 이후 꾸준히 성장하며 지역사회 구강건강의 중심 역할을 담당하고 있습니다. 어린이 치료에서부터 교정치료, 임플란트, 보철치료, 신경치료, 잇몸치료, 사랑니 발치까지 각 분야 전문의가 함께 진료합니다.</p>
+          <p>최고의 시설과 깨끗한 환경에서 편안하게 진료받으실 수 있도록, 진료 한 건 한 건에 정성을 다하겠습니다.</p>
+          <p class="sign"><small>신우치과병원</small> 대표원장 송창복</p>
+          <dl class="facts">
+            <div><dt>개원</dt><dd>1988년</dd></div>
+            <div><dt>의료진</dt><dd>전문의 6인 <small>교정 · 보철 · 보존 · 구강악안면외과</small></dd></div>
+            <div><dt>진료 분야</dt><dd>치아교정 · 임플란트 · 심미 · 보철 · 일반 · 치주 · 소아</dd></div>
+            <div><dt>위치</dt><dd>신우메디센터 6~8층 <small>남악3로 50</small></dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="care-grid">
+        <div>
+          <h3 class="sub-h">감염 관리·소독 <small>한 명의 환자, 한 벌의 기구</small></h3>
+          <ul class="tick">
+            <li><b>자외선 소독기</b>개별 포장한 기구는 자외선 소독기에 보관합니다.</li>
+            <li><b>초음파 세척기</b>진료에 사용한 기구는 1차 세척 후 초음파 세척으로 미세 오염물질을 제거합니다.</li>
+            <li><b>고압증기 멸균기(Autoclave)</b>CE 인증 한신메디칼 멸균기로 고온·고압 멸균 후 개별 포장해 사용합니다.</li>
+            <li><b>핸드피스 소독기</b>환자마다 새로 소독한 핸드피스를 사용하며 내부까지 멸균 세척합니다.</li>
+            <li><b>정수 시스템</b>구강 내 분사수와 헹굼수 모두 다단계 정수 시스템을 거친 물을 사용합니다.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub-h">진단·치료 장비 <small>정확한 진단을 위한 장비</small></h3>
+          <figure class="care-fig">
+            <img src="img/equip.jpg" alt="치과용 3D CT(컴퓨터 단층촬영) 장비 (시안용 이미지)" loading="lazy">
+            <figcaption class="cap">시안용 이미지 · 실제 장비 사진으로 교체됩니다</figcaption>
+          </figure>
+          <ul class="tick" style="margin-top:14px">
+            <li><b>3D CT(CBCT)</b>파노라마·세팔로·단층 촬영과 3차원 입체영상으로 임플란트·사랑니 발치를 계획합니다.</li>
+            <li><b>미세현미경 GLOBAL G6</b>최대 25배 확대로 신경치료·치근단 절제술 등 정밀 치료에 사용합니다.</li>
+            <li><b>디지털 구강스캐너 Trios3</b>인상재 없이 3차원 구강 이미지를 채득합니다.</li>
+            <li><b>Q-ray cam · 디지털 X-ray</b>QLF 기술로 우식·플라그를 진단하고 촬영 즉시 결과를 확인합니다.</li>
+            <li><b>초음파 수술기 Piezosurgery</b>골과 연조직 손상을 최소화하는 정밀 절단 장비입니다.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec ivory" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>진료 안내</h2>
+        <p class="note">7개 진료과목 · 분야별 전문의 진료</p>
+      </div>
+
+      <div class="svc-wrap">
+        <div class="svc-tabs" role="tablist" aria-label="진료과목">
+          <button class="svc-tab" role="tab" id="svc-tab-1" aria-controls="svc-panel-1" aria-selected="true" tabindex="0" data-i="1">
+            <span class="num">01</span><span><span class="nm">치아교정</span><span class="sub">교정과 전문의</span></span>
+          </button>
+          <button class="svc-tab" role="tab" id="svc-tab-2" aria-controls="svc-panel-2" aria-selected="false" tabindex="-1" data-i="2">
+            <span class="num">02</span><span><span class="nm">임플란트</span><span class="sub">보철과 · 구강악안면외과</span></span>
+          </button>
+          <button class="svc-tab" role="tab" id="svc-tab-3" aria-controls="svc-panel-3" aria-selected="false" tabindex="-1" data-i="3">
+            <span class="num">03</span><span><span class="nm">심미치료</span><span class="sub">레진 · 라미네이트 · 세라믹</span></span>
+          </button>
+          <button class="svc-tab" role="tab" id="svc-tab-4" aria-controls="svc-panel-4" aria-selected="false" tabindex="-1" data-i="4">
+            <span class="num">04</span><span><span class="nm">보철치료</span><span class="sub">보철과 전문의</span></span>
+          </button>
+          <button class="svc-tab" role="tab" id="svc-tab-5" aria-controls="svc-panel-5" aria-selected="false" tabindex="-1" data-i="5">
+            <span class="num">05</span><span><span class="nm">일반진료</span><span class="sub">충치 · 신경치료 · 사랑니</span></span>
+          </button>
+          <button class="svc-tab" role="tab" id="svc-tab-6" aria-controls="svc-panel-6" aria-selected="false" tabindex="-1" data-i="6">
+            <span class="num">06</span><span><span class="nm">치주치료</span><span class="sub">잇몸 · 스케일링</span></span>
+          </button>
+          <button class="svc-tab" role="tab" id="svc-tab-7" aria-controls="svc-panel-7" aria-selected="false" tabindex="-1" data-i="7">
+            <span class="num">07</span><span><span class="nm">소아진료</span><span class="sub">아이 눈높이 진료 시스템</span></span>
+          </button>
+        </div>
+
+        <div class="svc-panels">
+          <!-- 1 -->
+          <article class="svc-panel" id="svc-panel-1" role="tabpanel" aria-labelledby="svc-tab-1">
+            <h3>치아교정</h3>
+            <p class="lead">치열과 맞물림을 바로잡아 씹는 힘과 발음을 회복하고, 오래 유지되는 미소를 만듭니다. 교정과 전문의가 정밀 검사부터 유지 관리까지 함께합니다.</p>
+            <h4>주요 치료</h4>
+            <ul class="pts">
+              <li>고정식·투명 교정 장치를 이용한 치열·교합 교정</li>
+              <li>성장기 아동의 치열 발육 확인 및 조기 교정</li>
+              <li>인비절라인(투명교정) 인증 과정 이수 의료진 진료</li>
+              <li>3~4주 간격 내원으로 진행 상황 점검·조정</li>
+            </ul>
+            <h4>이런 경우 상담하세요</h4>
+            <ul class="pts">
+              <li>앞니가 비틀리거나 치아 사이가 벌어져 있다</li>
+              <li>윗니가 아랫니를 깊게 덮거나 반대교합이다</li>
+              <li>유치가 너무 일찍 빠지거나 영구치 결손·과잉치가 있다</li>
+              <li>양치가 어려워 충치·잇몸병이 자주 생긴다</li>
+            </ul>
+            <h4>치료 과정</h4>
+            <div class="svc-step"><span>상담·정밀 검사</span><i>›</i><span>진단·치료계획</span><i>›</i><span>장치 장착</span><i>›</i><span>3~4주 간격 조정</span><i>›</i><span>유지장치·정기 점검</span></div>
+            <p class="svc-doc">담당 <b>송창복 대표원장</b> · 치과교정과 전문의 · 세계치과교정연맹(WFO) Fellow</p>
+            <div class="svc-act"><button class="btn js-reserve" type="button">네이버 예약</button><a class="lnk" href="tel:0612775252">전화 상담 061-277-5252</a></div>
+          </article>
+
+          <!-- 2 -->
+          <article class="svc-panel" id="svc-panel-2" role="tabpanel" aria-labelledby="svc-tab-2" hidden>
+            <h3>임플란트</h3>
+            <p class="lead">치아가 없는 잇몸뼈에 인공치근을 식립하고 그 위에 인공치아를 연결해, 원래 자연치와 가장 가까운 기능을 회복하는 치료입니다.</p>
+            <h4>주요 치료</h4>
+            <ul class="pts">
+              <li>3D CT(CBCT)로 뼈와 신경 위치를 확인하는 식립 계획</li>
+              <li>구강악안면외과·보철과 전문의 협진 — 식립부터 최종 보철까지</li>
+              <li>초음파 수술기(Piezosurgery)를 이용한 정밀 시술</li>
+              <li>자가혈 PRF 재생술 · Osstell 안정성 수치 평가</li>
+            </ul>
+            <h4>이런 경우 상담하세요</h4>
+            <ul class="pts">
+              <li>치아를 잃어 씹는 힘이 떨어지거나 틀니가 불편하다</li>
+              <li>오래된 보철물·브리지 주위가 시리거나 아프다</li>
+              <li>뼈이식이 필요할 수 있는 결손 부위를 상담하고 싶다</li>
+              <li>치과가 두려워 수면·진정 진료 가능 여부가 궁금하다</li>
+            </ul>
+            <h4>시술 과정</h4>
+            <div class="svc-step"><span>진단·CT 촬영</span><i>›</i><span>인공치근 식립</span><i>›</i><span>골융합 확인</span><i>›</i><span>최종 보철 수복</span></div>
+            <p class="svc-doc">담당 <b>김종욱·부수붕 원장</b>(치과보철과 전문의) · <b>임형섭 원장</b>(구강악안면외과 전문의)</p>
+            <div class="svc-act"><button class="btn js-reserve" type="button">네이버 예약</button><a class="lnk" href="tel:0612775252">전화 상담 061-277-5252</a></div>
+          </article>
+
+          <!-- 3 -->
+          <article class="svc-panel" id="svc-panel-3" role="tabpanel" aria-labelledby="svc-tab-3" hidden>
+            <h3>심미치료</h3>
+            <p class="lead">치아를 최대한 보존하면서 앞니의 모양과 색을 자연스럽게 맞춥니다. 눈에 띄는 부분이라 삭제량과 재질을 함께 상담해 결정합니다.</p>
+            <h4>주요 치료</h4>
+            <ul class="pts">
+              <li><b>레진</b> — 앞니 사이 벌어짐을 거의 삭제하지 않고 메우는 치료</li>
+              <li><b>라미네이트</b> — 치아를 0.3~0.7mm 얇게 삭제 후 세라믹 판을 부착</li>
+              <li><b>올세라믹 크라운</b> — 치아 전체를 세라믹으로 감싸 자연치 색을 재현</li>
+              <li>재질별 장단점과 예상 기간을 설명드린 뒤 진행합니다</li>
+            </ul>
+            <h4>이런 경우 상담하세요</h4>
+            <ul class="pts">
+              <li>앞니 사이가 벌어져 보여 웃을 때 신경 쓰인다</li>
+              <li>치아 색·모양·작은 결손을 자연스럽게 개선하고 싶다</li>
+              <li>기존 레진이 변색됐거나 깨져 교체가 필요하다</li>
+              <li>앞니 치료 전 삭제량을 상담받고 싶다</li>
+            </ul>
+            <p class="svc-doc">담당 <b>치과보철과 · 치과보존과 전문의</b></p>
+            <div class="svc-act"><button class="btn js-reserve" type="button">네이버 예약</button><a class="lnk" href="tel:0612775252">전화 상담 061-277-5252</a></div>
+          </article>
+
+          <!-- 4 -->
+          <article class="svc-panel" id="svc-panel-4" role="tabpanel" aria-labelledby="svc-tab-4" hidden>
+            <h3>보철치료</h3>
+            <p class="lead">손상이 심한 치아를 씌우는 크라운부터 빠진 치아를 대신하는 브리지·틀니까지, 보철과 전문의가 남아 있는 치아 상태에 맞춰 계획합니다.</p>
+            <h4>주요 치료</h4>
+            <ul class="pts">
+              <li><b>크라운</b> — 골드 · PFM(도재-금속) · 지르코니아 · 메탈</li>
+              <li><b>브리지(Cr&amp;Br)</b> — 인접 치아를 이용해 빠진 치아를 수복</li>
+              <li><b>틀니</b> — 부분 틀니 · 완전 틀니</li>
+              <li>디지털 구강스캐너(Trios3)로 정밀하게 인상 채득</li>
+            </ul>
+            <h4>이런 경우 상담하세요</h4>
+            <ul class="pts">
+              <li>신경치료한 치아나 깨진 치아를 보호해야 한다</li>
+              <li>오래된 크라운·틀니가 헐거워졌거나 불편하다</li>
+              <li>재질(골드·지르코니아 등)별 차이를 알고 싶다</li>
+              <li>부분적으로 빠진 치아를 어떻게 채울지 상담받고 싶다</li>
+            </ul>
+            <h4>치료 과정</h4>
+            <div class="svc-step"><span>진단</span><i>›</i><span>치아 삭제·인상</span><i>›</i><span>보철물 제작</span><i>›</i><span>장착·교합 조정</span></div>
+            <p class="svc-doc">담당 <b>부수붕 원장 · 김종욱 원장</b> · 치과보철과 전문의</p>
+            <div class="svc-act"><button class="btn js-reserve" type="button">네이버 예약</button><a class="lnk" href="tel:0612775252">전화 상담 061-277-5252</a></div>
+          </article>
+
+          <!-- 5 -->
+          <article class="svc-panel" id="svc-panel-5" role="tabpanel" aria-labelledby="svc-tab-5" hidden>
+            <h3>일반진료</h3>
+            <p class="lead">충치 치료부터 신경치료, 사랑니 발치까지 일상적인 치과 진료를 꼼꼼하게 살펴봅니다. 꼭 필요한 치료를 정확하게 설명드립니다.</p>
+            <h4>주요 치료</h4>
+            <ul class="pts">
+              <li><b>충치 치료</b> — 아말감 · 레진 · 인레이(범위가 넓은 충치)</li>
+              <li><b>신경치료 · 재신경치료</b> — 미세현미경(최대 25배) 활용</li>
+              <li><b>사랑니 발치</b> — 3D CT로 신경 위치를 확인 후 시행</li>
+              <li>Q-ray cam으로 육안으로 보이지 않는 우식·플라그를 진단</li>
+            </ul>
+            <h4>이런 경우 상담하세요</h4>
+            <ul class="pts">
+              <li>찬 음식이나 단 음식이 시리고 아프다</li>
+              <li>치아에 검은 점이나 구멍이 보인다</li>
+              <li>신경치료한 치아가 다시 아프다</li>
+              <li>사랑니·매복치가 아프거나 발치를 고민 중이다</li>
+            </ul>
+            <p class="svc-doc">담당 <b>송영상·김희호 원장</b>(치과보존과 전문의) · <b>임형섭 원장</b>(구강악안면외과 전문의)</p>
+            <div class="svc-act"><button class="btn js-reserve" type="button">네이버 예약</button><a class="lnk" href="tel:0612775252">전화 상담 061-277-5252</a></div>
+          </article>
+
+          <!-- 6 -->
+          <article class="svc-panel" id="svc-panel-6" role="tabpanel" aria-labelledby="svc-tab-6" hidden>
+            <h3>치주치료</h3>
+            <p class="lead">치주치료의 핵심은 치아 주위의 치면세균막과 치석을 제거하는 것입니다. 스케일링과 잇몸 속 염증 치료로 치아를 지킵니다.</p>
+            <h4>주요 치료</h4>
+            <ul class="pts">
+              <li><b>스케일링</b> — 초음파 스케일러와 수기구로 치면세균막·치석 제거</li>
+              <li><b>치근활택</b> — 치아 뿌리 표면의 치석을 제거하고 매끄럽게</li>
+              <li><b>치주소파</b> — 잇몸 주위 염증 조직을 제거하고 치주낭을 없앰</li>
+              <li>에어스케일러(KaVo SONICflex)로 통증과 조직 손상을 줄입니다</li>
+            </ul>
+            <h4>이런 경우 상담하세요</h4>
+            <ul class="pts">
+              <li>양치할 때 잇몸에서 피가 난다</li>
+              <li>입 냄새가 오래가거나 잇몸이 붓고 아프다</li>
+              <li>치아가 흔들리거나 잇몸이 내려가 보인다</li>
+              <li>정기적인 스케일링 주기를 상담받고 싶다</li>
+            </ul>
+            <p class="svc-doc">담당 <b>치과보존과 전문의</b></p>
+            <div class="svc-act"><button class="btn js-reserve" type="button">네이버 예약</button><a class="lnk" href="tel:0612775252">전화 상담 061-277-5252</a></div>
+          </article>
+
+          <!-- 7 -->
+          <article class="svc-panel" id="svc-panel-7" role="tabpanel" aria-labelledby="svc-tab-7" hidden>
+            <div class="svc-body has-fig">
+              <div>
+                <h3>소아진료</h3>
+                <p class="lead">아이가 치과를 무서운 곳으로 기억하지 않도록, 첫 내원 전 연습부터 구강검진·설명·치료·정기검진까지 단계별로 안내합니다.</p>
+                <h4>주요 치료</h4>
+                <ul class="pts one">
+                  <li><b>충치치료 · 예방치료</b> — 충치 치료와 치아 홈메우기 등 예방 진료</li>
+                  <li><b>공간유지장치</b> — 유치가 일찍 빠졌을 때 영구치 자리를 지켜 줍니다</li>
+                  <li><b>소아외과치료 · 흡입진정</b> — 어린이 진정(웃음가스)과 환자 모니터링</li>
+                  <li><b>천장 TV</b> — 기구 소리와 낯선 환경에 적응하도록 돕습니다</li>
+                </ul>
+                <h4>진료 시스템</h4>
+                <div class="svc-step"><span>첫 내원 전 연습</span><i>›</i><span>구강검진</span><i>›</i><span>설명·상담</span><i>›</i><span>치료</span><i>›</i><span>정기검진</span></div>
+                <p class="svc-doc">담당 <b>소아치과 진료팀</b> · 임형섭 원장(대한소아치과학회 정회원)</p>
+                <div class="svc-act"><button class="btn js-reserve" type="button">네이버 예약</button><a class="lnk" href="tel:0612775252">전화 상담 061-277-5252</a></div>
+              </div>
+              <figure class="svc-fig">
+                <img src="img/kids.jpg" alt="천장 TV가 있는 소아 진료실 (시안용 이미지)" loading="lazy">
+                <figcaption class="cap">시안용 이미지 · 실제 소아진료실 사진으로 교체됩니다</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="sec" id="doctors">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>의료진 소개</h2>
+        <p class="note">교정 · 보철 · 보존 · 구강악안면외과 전문의 6인</p>
+      </div>
+      <div class="docs">
+        <article class="doc">
+          <div class="doc-top"><span class="doc-badge" aria-hidden="true">송</span><span><span class="doc-role">대표원장</span><span class="doc-spec">치과교정과 전문의</span></span></div>
+          <h3>송창복</h3>
+          <p class="field">치아교정 · 투명교정</p>
+          <ul>
+            <li>조선대학교 치의학전문대학원 졸업</li>
+            <li>조선대학교 치과병원 교정과 인턴·레지던트 수료</li>
+            <li>대한치과교정학회 인정의 · 정회원</li>
+            <li>세계치과교정연맹(WFO) Fellow</li>
+            <li>Invisalign certification course 이수</li>
+          </ul>
+        </article>
+        <article class="doc">
+          <div class="doc-top"><span class="doc-badge" aria-hidden="true">부</span><span><span class="doc-role">원장</span><span class="doc-spec">치과보철과 전문의 · 치의학박사</span></span></div>
+          <h3>부수붕</h3>
+          <p class="field">보철치료 · 임플란트 보철</p>
+          <ul>
+            <li>조선대학교 치과대학 졸업</li>
+            <li>조선대학교 치과병원 보철과 인턴·레지던트 수료</li>
+            <li>대한치과보철학회 인정의 · 정회원</li>
+            <li>전 조선대학교 치의학전문대학원 겸임교수</li>
+            <li>전 AIC 임플란트 임상연구센터 임상지도교수</li>
+          </ul>
+        </article>
+        <article class="doc">
+          <div class="doc-top"><span class="doc-badge" aria-hidden="true">송</span><span><span class="doc-role">원장</span><span class="doc-spec">치과보존과 전문의 · 치의학박사</span></span></div>
+          <h3>송영상</h3>
+          <p class="field">신경치료 · 충치치료</p>
+          <ul>
+            <li>전남대학교 치의학전문대학원 졸업</li>
+            <li>전남대학교 치과병원 치과보존과 인턴·레지던트 수료</li>
+            <li>대한치과보존학회 인정의 · 정회원</li>
+            <li>대한치과근관치료학회 정회원</li>
+            <li>전 전남대학교 치의학전문대학원 외래교수</li>
+          </ul>
+        </article>
+        <article class="doc">
+          <div class="doc-top"><span class="doc-badge" aria-hidden="true">임</span><span><span class="doc-role">원장</span><span class="doc-spec">구강악안면외과 전문의 · 치의학박사</span></span></div>
+          <h3>임형섭</h3>
+          <p class="field">사랑니 발치 · 임플란트 식립</p>
+          <ul>
+            <li>조선대학교 치과대학 졸업</li>
+            <li>조선대학교 치과병원 구강악안면외과 인턴·레지던트 수료</li>
+            <li>대한구강악안면외과학회 인정의 · 정회원</li>
+            <li>대한구강악안면임플란트학회 정회원</li>
+            <li>대한치과마취과학회 정회원</li>
+          </ul>
+        </article>
+        <article class="doc">
+          <div class="doc-top"><span class="doc-badge" aria-hidden="true">김</span><span><span class="doc-role">원장</span><span class="doc-spec">치과보철과 전문의 · 치의학박사</span></span></div>
+          <h3>김종욱</h3>
+          <p class="field">보철치료 · 임플란트</p>
+          <ul>
+            <li>조선대학교 치과대학 졸업</li>
+            <li>조선대학교 치과병원 보철과 인턴·레지던트 수료</li>
+            <li>대한치과보철학회 인정의 · 정회원</li>
+            <li>EAO(유럽골유착학회) · AO 정회원</li>
+            <li>대한구강악안면임플란트학회 정회원</li>
+          </ul>
+        </article>
+        <article class="doc">
+          <div class="doc-top"><span class="doc-badge" aria-hidden="true">김</span><span><span class="doc-role">원장</span><span class="doc-spec">치과보존과 전문의 · 치의학박사</span></span></div>
+          <h3>김희호</h3>
+          <p class="field">현미경 신경치료 · 보존치료</p>
+          <ul>
+            <li>조선대학교 치과대학 졸업</li>
+            <li>조선대학교 치과병원 보존과 인턴·레지던트 수료</li>
+            <li>대한치과보존학회 인정의 · 정회원</li>
+            <li>대한현미경치과학회 정회원</li>
+            <li>전 국군양주병원 치과부 보존과장</li>
+          </ul>
+        </article>
+      </div>
+      <p class="micro">※ 약력은 신우치과병원 기존 홈페이지(shinwoodh.kr)에 공개된 내용을 기준으로 정리했습니다. 실제 제작 시 최신 약력과 프로필 사진으로 교체합니다.</p>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="sec ivory" id="location">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>오시는 길</h2>
+        <p class="note">신우메디센터 6~8층 · 남악3로 50</p>
+      </div>
+      <div class="loc-grid">
+        <div>
+          <figure class="map-fig">
+            <img src="img/map.jpg" alt="신우치과병원 위치 약도 (남악3로 50 신우메디센터)" loading="lazy">
+          </figure>
+          <p class="map-attr">지도 데이터 © OpenStreetMap contributors · 약도는 위치 안내용입니다</p>
+          <p class="addr">전남 무안군 삼향읍 남악3로 50<br>신우메디센터 6~8층 <small>우편번호 58567 · 대표전화 061-277-5252 · 팩스 061-279-2817</small></p>
+          <div class="loc-btns">
+            <a class="btn line" href="https://map.naver.com/p/entry/place/34008216" target="_blank" rel="noopener">네이버 지도에서 보기</a>
+            <a class="btn line" href="tel:0612775252">전화하기</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="sub-h">진료시간 <small>평일·토요일 진료, 화요일 야간진료</small></h3>
+          <table class="hours-tb">
+            <caption class="sr-only" style="position:absolute;left:-9999px">진료시간 안내</caption>
+            <tbody>
+              <tr><th scope="row">평일</th><td>09:00 – 18:00</td></tr>
+              <tr><th scope="row">토요일</th><td>09:00 – 13:00</td></tr>
+              <tr><th scope="row">야간진료</th><td><em>화요일 20:30까지</em></td></tr>
+              <tr><th scope="row">점심시간</th><td>12:30 – 14:00</td></tr>
+              <tr><th scope="row">공휴일</th><td>휴진</td></tr>
+            </tbody>
+          </table>
+          <p class="hours-note">※ 진료시간은 병원 사정에 따라 달라질 수 있으니 방문 전 전화로 확인해 주세요.</p>
+          <h3 class="sub-h" style="margin-top:30px">주차 안내 <small>주차비 무료</small></h3>
+          <ul class="tick">
+            <li>지하주차장과 주차타워(동양메닉스, 승강기식)에 <b>약 90대</b> 주차 공간이 있습니다.</li>
+            <li>주차장 입구는 <b>건물 뒤편</b>에 있으며, 주차타워 이용 시 안내요원의 도움을 받으시기 바랍니다.</li>
+            <li>지하주차장이 불편하시면 맞은편 <b>남악복합주민센터 주차장</b>(약 50m)을 이용하실 수 있습니다.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="dir-grid">
+        <div>
+          <h4>버스 이용 시</h4>
+          <ul>
+            <li><b>펠리시티 건너편</b> — 60번 (20분 간격)</li>
+            <li><b>남악복합주민센터 건너편</b> — 800번 (80분 간격)</li>
+            <li><b>주공회룡마을 (건너편)</b> — 1번(10분 간격), 20번(25분 간격), 30-1번(주중 2회), 60번, 800번</li>
+          </ul>
+        </div>
+        <div>
+          <h4>자가용 이용 시</h4>
+          <ul>
+            <li><b>시내 방면</b> — 도청 앞 사거리 농협 하나로마트에서 우회전 후 500m</li>
+            <li><b>광주 방면</b> — 남악 IC → 도청 앞 사거리 농협 하나로마트에서 좌회전 후 500m</li>
+            <li>펠리시티 1차 대각선 건너편 · 신재생에너지 홍보전시관 건너편</li>
+          </ul>
+        </div>
+        <div>
+          <h4>층별 안내</h4>
+          <ul>
+            <li><b>6층</b> — 데스크 · 대기실 · 교정과 · X-ray실 · 진료2과 · 현미경실 · 소아치과</li>
+            <li><b>7층</b> — 데스크 · 대기실 · 휴게실 · 보철과 · 수술실 · X-ray실 · 진료1과</li>
+            <li><b>8층</b> — 6~8층 주소에 포함 (공개된 층별 안내에는 6·7층만 안내)</li>
+          </ul>
+          <p class="micro" style="margin-top:8px">층별 구성은 기존 홈페이지 공개 자료 기준이며, 최종 안내는 병원 확인 후 반영합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE BAND -->
+  <section class="band" aria-label="예약 안내">
+    <div class="wrap band-in">
+      <div>
+        <h2>진료 예약은 네이버 예약으로 간편하게</h2>
+        <p>온라인으로 예약하시면 대기 시간을 줄일 수 있습니다. 전화 예약도 가능합니다.</p>
+      </div>
+      <div class="band-r">
+        <button class="btn lg js-reserve" type="button">네이버 예약</button>
+        <a class="band-tel" href="tel:0612775252">061-277-5252</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="foot-top">
+      <div class="foot-brand">신우치과병원<span>SHINWOO DENTAL HOSPITAL</span></div>
+      <div class="foot-info">사업자등록번호 411-14-53776 · 대표전화 061-277-5252 · 팩스 061-279-2817<br>58567 전남 무안군 삼향읍 남악3로 50 신우메디센터 6~8층</div>
+    </div>
+    <nav class="foot-links" aria-label="하단 메뉴">
+      <a href="#about">병원 소개</a><a href="#services">진료 안내</a><a href="#doctors">의료진 소개</a><a href="#location">오시는 길</a><a href="#top">맨 위로</a>
+    </nav>
+    <p class="foot-note">본 페이지는 MAKTOOB LAB이 아임웹 제작 제안을 위해 만든 시안입니다. 병원 이름·주소·전화번호·진료시간·의료진 약력은 신우치과병원 공개 홈페이지(shinwoodh.kr)에서 확인한 내용을 기준으로 하며, 화면의 사진은 시안용 생성 이미지입니다. 실제 오픈 시 병원이 제공한 사진과 최신 자료로 교체합니다.</p>
+    <p class="copy">© SHINWOO DENTAL HOSPITAL. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<!-- floating rail -->
+<aside class="rail" aria-label="빠른 메뉴">
+  <button type="button" class="rv-main js-reserve" aria-label="네이버 예약">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M8 14h3"/></svg>네이버 예약
+  </button>
+  <a href="tel:0612775252" aria-label="전화 상담">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 1c1 3 3 5 6 6l1-2 5 2v2c0 1-1 2-2 2C9 19 4 13 4 5z"/></svg>전화 상담
+  </a>
+  <a href="#location" aria-label="오시는 길">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>오시는 길
+  </a>
+</aside>
+
+<!-- reserve modal -->
+<div class="modal" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="rmTitle" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-x" type="button" aria-label="닫기" data-close>×</button>
+    <h3 id="rmTitle">네이버 예약</h3>
+    <p>실제 오픈 시 이 버튼은 <b>신우치과병원 네이버 예약 페이지</b>로 바로 연결됩니다.</p>
+    <p class="modal-note">현재는 제안용 시안으로, 예약 주소가 연결되기 전입니다. 아래에서 병원 위치와 전화번호를 확인하실 수 있습니다.</p>
+    <div class="modal-actions">
+      <a class="btn" href="https://map.naver.com/p/entry/place/34008216" target="_blank" rel="noopener">네이버 지도에서 병원 보기</a>
+      <a class="btn line" href="tel:0612775252">전화 예약 061-277-5252</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* header scroll state */
+  var hd = document.getElementById('hd');
+  function onScroll(){ hd.classList.toggle('scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* mobile menu */
+  var burger = document.getElementById('burger');
+  var mmenu = document.getElementById('mmenu');
+  var mclose = document.getElementById('mclose');
+  function openMenu(){ mmenu.classList.add('on'); mmenu.setAttribute('aria-hidden','false'); document.body.classList.add('lock'); burger.setAttribute('aria-expanded','true'); }
+  function closeMenu(){ mmenu.classList.remove('on'); mmenu.setAttribute('aria-hidden','true'); document.body.classList.remove('lock'); burger.setAttribute('aria-expanded','false'); }
+  burger.addEventListener('click', openMenu);
+  mclose.addEventListener('click', closeMenu);
+  mmenu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+
+  /* reserve modal */
+  var modal = document.getElementById('reserveModal');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('on'); modal.setAttribute('aria-hidden','false'); document.body.classList.add('lock');
+    var b = modal.querySelector('.modal-x'); if (b) b.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('on'); modal.setAttribute('aria-hidden','true'); document.body.classList.remove('lock');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.querySelectorAll('.js-reserve').forEach(function(el){ el.addEventListener('click', openModal); });
+  modal.addEventListener('click', function(e){
+    if (e.target === modal || e.target.closest('[data-close]')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') {
+      if (modal.classList.contains('on')) closeModal();
+      if (mmenu.classList.contains('on')) closeMenu();
+    }
+  });
+
+  /* service tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.svc-tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.svc-panel'));
+  function selectTab(i, focus){
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-i') === String(i);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      if (on && focus) t.focus();
+    });
+    panels.forEach(function(p){
+      if (p.id === 'svc-panel-' + i) p.hidden = false; else p.hidden = true;
+    });
+  }
+  tabs.forEach(function(t, idx){
+    t.addEventListener('click', function(){ selectTab(t.getAttribute('data-i')); });
+    t.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowDown' || e.key === 'ArrowRight') { e.preventDefault(); var n = tabs[(idx+1)%tabs.length]; selectTab(n.getAttribute('data-i'), true); }
+      if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') { e.preventDefault(); var p = tabs[(idx-1+tabs.length)%tabs.length]; selectTab(p.getAttribute('data-i'), true); }
+      if (e.key === 'Home') { e.preventDefault(); selectTab(tabs[0].getAttribute('data-i'), true); }
+      if (e.key === 'End') { e.preventDefault(); selectTab(tabs[tabs.length-1].getAttribute('data-i'), true); }
+    });
+  });
+
+  /* active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.gnb a[data-nav]'));
+  var secIds = ['about','services','doctors','location'];
+  var secEls = secIds.map(function(id){ return document.getElementById(id); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          navLinks.forEach(function(a){ a.classList.toggle('on', a.getAttribute('data-nav') === en.target.id); });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    secEls.forEach(function(el){ if (el) io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
