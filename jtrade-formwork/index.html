@@ -257,7 +257,7 @@ select.inp{
 .preview-note{display:block;width:fit-content;max-width:100%;margin:14px auto 0;padding:8px 12px;background:#FDF1EC;border:1px solid var(--accent);color:#9C3507;font-size:13px;font-weight:700;line-height:1.4;}
 .jcar-reset{margin-top:18px;height:46px;font-size:14.5px;}
 
-/* ---------- 01 process ---------- */
+/* ---------- 02 process ---------- */
 .sec-process{background:var(--white);}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));}
 .step{border-top:1px solid var(--ink);padding:24px 26px 6px 26px;min-width:0;display:flex;flex-direction:column;}
@@ -275,7 +275,7 @@ select.inp{
 .step-notes li{display:inline-flex;align-items:center;gap:10px;}
 .step-notes li::before{content:"";width:14px;height:1px;background:var(--accent);flex:none;}
 
-/* ---------- 02 reviews ---------- */
+/* ---------- 03 reviews ---------- */
 .sec-reviews{background:var(--bg);}
 .review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;}
 .review-card{background:var(--white);border:1px solid var(--line);padding:28px 28px 22px;display:flex;flex-direction:column;min-width:0;}
@@ -293,7 +293,7 @@ select.inp{
 .link-arrow{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:3px;white-space:nowrap;}
 .link-arrow:hover{color:var(--accent);border-color:var(--accent);}
 
-/* ---------- 03 compare / principles / caution ---------- */
+/* ---------- 04 compare / principles / caution ---------- */
 .sec-compare{background:var(--white);}
 .cmp-table{width:100%;border-collapse:collapse;table-layout:fixed;border:1px solid var(--line);}
 .cmp-table thead th{padding:17px 24px;text-align:left;font-size:16px;vertical-align:middle;line-height:1.3;}
@@ -329,12 +329,14 @@ select.inp{
 .caution p{margin-top:8px;font-size:14.5px;line-height:1.8;color:var(--ink-2);}
 .caution p b{color:var(--ink);font-weight:700;}
 
-/* ---------- 04 photos ---------- */
-.sec-photos{background:var(--bg);}
-.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px;row-gap:34px;}
+/* ---------- 01 photos (first section right under hero) ---------- */
+.sec-photos{background:var(--bg);padding:78px 0 96px;}
+.sec-photos .wrap{width:min(100% - 48px,1360px);}
+.sec-photos .sec-head{margin-bottom:34px;padding-bottom:22px;}
+.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:20px;row-gap:26px;}
 .photo{margin:0;display:flex;flex-direction:column;min-width:0;}
 .photo-media{overflow:hidden;background:#DFDDD6;}
-.photo-media img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(100%) contrast(1.05);transition:transform .5s ease;}
+.photo-media img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(100%) contrast(1.06);transition:transform .5s ease;}
 .photo:hover .photo-media img{transform:scale(1.02);}
 .photo figcaption{margin-top:12px;display:flex;align-items:baseline;gap:10px;font-size:13.5px;font-weight:600;color:var(--ink-2);letter-spacing:-.01em;line-height:1.45;}
 .ph-no{font-family:var(--font-head);font-weight:700;font-size:12px;letter-spacing:.08em;color:var(--accent);flex:none;}
@@ -378,7 +380,7 @@ select.inp{
   .step:nth-child(odd){border-right:1px solid var(--line);}
   .step:nth-child(even){padding-right:0;}
   .principle-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px;}
-  .photo-grid{column-gap:20px;row-gap:28px;}
+  .photo-grid{column-gap:20px;row-gap:26px;}
 }
 @media (max-width:960px){
   .hero-in{padding:44px 0 56px;min-height:0;display:block;}
@@ -399,6 +401,9 @@ select.inp{
   .sec-head{padding-bottom:16px;margin-bottom:28px;gap:8px 16px;}
   .sec-head h2{margin-top:10px;}
   .sec-note{text-align:left;font-size:13px;}
+  .sec-photos{padding:44px 0 56px;}
+  .sec-photos .wrap{width:min(100% - 24px,1360px);}
+  .sec-photos .sec-head{margin-bottom:18px;padding-bottom:14px;}
 
   .topbar{font-size:11.5px;}
   .topbar .wrap{height:32px;gap:8px;}
@@ -493,8 +498,8 @@ select.inp{
   .caution h3{font-size:16.5px;}
   .caution p{font-size:13.5px;line-height:1.72;}
 
-  .photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:22px;}
-  .photo figcaption{font-size:12.5px;gap:7px;margin-top:9px;}
+  .photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px;row-gap:16px;}
+  .photo figcaption{font-size:12.5px;gap:7px;margin-top:8px;}
   .ph-no{font-size:11px;}
 
   .site-footer{padding:56px 0 0;}
@@ -524,7 +529,6 @@ select.inp{
   .head-cta{display:none;}
   .head-call{margin-right:0;}
   .hero-title{font-size:28px;}
-  .photo-grid{grid-template-columns:1fr;}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto;}
@@ -557,10 +561,10 @@ select.inp{
     </a>
     <nav class="main-nav" aria-label="주요 섹션">
       <a href="#quote">견적 신청</a>
+      <a href="#photos">현장 사진</a>
       <a href="#process">진행 절차</a>
       <a href="#reviews">실제 후기</a>
       <a href="#compare">폐차 비교</a>
-      <a href="#photos">현장 사진</a>
     </nav>
     <a class="head-call" href="tel:15446819" aria-label="전화 상담 1544-6819">
       <span class="hc-k">전화 상담</span>
@@ -682,7 +686,47 @@ select.inp{
     </div>
   </section>
 
-  <!-- ===== 01 매입 진행 절차 ===== -->
+  <!-- ===== 01 실제 매입·수출 현장 ===== -->
+  <section class="section sec-photos" id="photos" aria-labelledby="photos-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">FIELD</span>
+          <h2 id="photos-title">실제 매입·수출 현장</h2>
+        </div>
+        <p class="sec-note">차량 · 상담 · 계약 · 탁송 · 선적 · 항만</p>
+      </div>
+
+      <div class="photo-grid">
+        <figure class="photo">
+          <div class="photo-media"><img src="img/hero-vehicle.jpg" width="1329" height="889" alt="수출 대기 중인 중고차가 줄지어 서 있는 야적장"></div>
+          <figcaption><span class="ph-no" aria-hidden="true">01</span>수출 대기 차량 야적장</figcaption>
+        </figure>
+        <figure class="photo">
+          <div class="photo-media"><img src="img/consult.jpg" width="1280" height="720" alt="상담 데스크에서 중고차수출 상담을 진행하는 모습" style="object-position:center 40%"></div>
+          <figcaption><span class="ph-no" aria-hidden="true">02</span>방문 상담 데스크</figcaption>
+        </figure>
+        <figure class="photo">
+          <div class="photo-media"><img src="img/sign.jpg" width="408" height="720" alt="계약 서류를 건네고 서명을 받는 모습" style="object-position:center 32%"></div>
+          <figcaption><span class="ph-no" aria-hidden="true">03</span>현장 계약 체결</figcaption>
+        </figure>
+        <figure class="photo">
+          <div class="photo-media"><img src="img/tow.jpg" width="408" height="720" alt="차량 탁송 트럭 앞에서 열쇠와 말소 완료 서류를 주고받는 모습" style="object-position:center 35%"></div>
+          <figcaption><span class="ph-no" aria-hidden="true">04</span>탁송 · 말소 서류 전달</figcaption>
+        </figure>
+        <figure class="photo">
+          <div class="photo-media"><img src="img/ship-loading.jpg" width="1466" height="977" alt="컨테이너 선적 크레인과 선박에 차량을 선적하는 항만"></div>
+          <figcaption><span class="ph-no" aria-hidden="true">05</span>컨테이너 선적</figcaption>
+        </figure>
+        <figure class="photo">
+          <div class="photo-media"><img src="img/ship-departure.jpg" width="1606" height="1071" alt="항만 크레인과 선박 옆에 대기 중인 수출 차량"></div>
+          <figcaption><span class="ph-no" aria-hidden="true">06</span>항만 출항 대기 차량</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 02 매입 진행 절차 ===== -->
   <section class="section sec-process" id="process" aria-labelledby="process-title">
     <div class="wrap">
       <div class="sec-head">
@@ -728,7 +772,7 @@ select.inp{
     </div>
   </section>
 
-  <!-- ===== 02 실제 고객 후기 ===== -->
+  <!-- ===== 03 실제 고객 후기 ===== -->
   <section class="section sec-reviews" id="reviews" aria-labelledby="reviews-title">
     <div class="wrap">
       <div class="sec-head">
@@ -784,7 +828,7 @@ select.inp{
     </div>
   </section>
 
-  <!-- ===== 03 일반 폐차 vs 제이무역 수출 ===== -->
+  <!-- ===== 04 일반 폐차 vs 제이무역 수출 ===== -->
   <section class="section sec-compare" id="compare" aria-labelledby="compare-title">
     <div class="wrap">
       <div class="sec-head">
@@ -871,46 +915,6 @@ select.inp{
           <h3>중고차수출 과장 광고에 속지 마십시오.</h3>
           <p>일부 무허가 중고차수출 업체들이 비정상적으로 높은 견적을 제시한 후 현장에서 터무니없는 감가를 요구하거나, 차량 인도 후 대금 지급을 미루는 사례가 발생하고 있습니다. <b>제이무역은 정식 사업자 등록 업체(사업자등록번호 315-28-02068)로, 현장 감가 최소화 원칙과 선입금 후인도 원칙을 엄격히 준수합니다.</b></p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== 04 실제 매입·수출 현장 ===== -->
-  <section class="section sec-photos" id="photos" aria-labelledby="photos-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <span class="eyebrow">FIELD</span>
-          <h2 id="photos-title">실제 매입·수출 현장</h2>
-        </div>
-        <p class="sec-note">차량 · 상담 · 계약 · 탁송 · 선적 · 항만</p>
-      </div>
-
-      <div class="photo-grid">
-        <figure class="photo">
-          <div class="photo-media"><img src="img/hero-vehicle.jpg" width="1329" height="889" alt="수출 대기 중인 중고차가 줄지어 서 있는 야적장" loading="lazy"></div>
-          <figcaption><span class="ph-no" aria-hidden="true">01</span>수출 대기 차량 야적장</figcaption>
-        </figure>
-        <figure class="photo">
-          <div class="photo-media"><img src="img/consult.jpg" width="1280" height="720" alt="상담 데스크에서 중고차수출 상담을 진행하는 모습" loading="lazy" style="object-position:center 40%"></div>
-          <figcaption><span class="ph-no" aria-hidden="true">02</span>방문 상담 데스크</figcaption>
-        </figure>
-        <figure class="photo">
-          <div class="photo-media"><img src="img/sign.jpg" width="408" height="720" alt="계약 서류를 건네고 서명을 받는 모습" loading="lazy" style="object-position:center 32%"></div>
-          <figcaption><span class="ph-no" aria-hidden="true">03</span>현장 계약 체결</figcaption>
-        </figure>
-        <figure class="photo">
-          <div class="photo-media"><img src="img/tow.jpg" width="408" height="720" alt="차량 탁송 트럭 앞에서 열쇠와 말소 완료 서류를 주고받는 모습" loading="lazy" style="object-position:center 35%"></div>
-          <figcaption><span class="ph-no" aria-hidden="true">04</span>탁송 · 말소 서류 전달</figcaption>
-        </figure>
-        <figure class="photo">
-          <div class="photo-media"><img src="img/ship-loading.jpg" width="1466" height="977" alt="컨테이너 선적 크레인과 선박에 차량을 선적하는 항만" loading="lazy"></div>
-          <figcaption><span class="ph-no" aria-hidden="true">05</span>컨테이너 선적</figcaption>
-        </figure>
-        <figure class="photo">
-          <div class="photo-media"><img src="img/ship-departure.jpg" width="1606" height="1071" alt="항만 크레인과 선박 옆에 대기 중인 수출 차량" loading="lazy"></div>
-          <figcaption><span class="ph-no" aria-hidden="true">06</span>항만 출항 대기 차량</figcaption>
-        </figure>
       </div>
     </div>
   </section>
