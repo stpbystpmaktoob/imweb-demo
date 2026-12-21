@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>장성원부대찌개뼈해장국 | 테이크아웃 전문점 · 전수창업 안내</title>
+<meta name="description" content="7년, 오직 맛으로 입소문을 탄 장성원부대찌개뼈해장국 테이크아웃전문점. 브랜드 소개·메뉴 소개·전수창업 정보·고객 후기·창업 상담 문의.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B3261E'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='800' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E장%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-ExtraBold.woff2") format("woff2");font-weight:800;font-display:swap}
+
+:root{
+  --bg:#FBF6EE; --card:#FFFFFF; --cream:#F4E9DA; --cream2:#EADBC5;
+  --ink:#2A1E1A; --ink2:#5A463B; --muted:#8C7A6D;
+  --line:#E8DCCA; --line2:#D8C6AE;
+  --brick:#B3261E; --brick2:#931B15; --burgundy:#651B18; --redsoft:#FBE9E5;
+  --gold:#A66B32; --star:#E19B1A;
+  --r:16px; --wrap:1240px; --gut:clamp(16px,3vw,32px); --hdr:76px;
+  --shadow:0 10px 28px rgba(43,33,24,.09);
+  --ease:cubic-bezier(.22,.8,.3,1);
+  --font:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + 14px)}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+p,li,span,td,th,div,h1,h2,h3,b,figcaption,label{word-break:keep-all}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:var(--gut)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* ── 상단 바 ── */
+.topbar{background:var(--burgundy);color:#F7E9DD;font-size:13px;letter-spacing:-.005em}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:38px;padding-block:6px}
+.topbar .tb-l{display:flex;align-items:center;gap:8px;font-weight:600}
+.topbar .tb-dot{width:7px;height:7px;border-radius:50%;background:#F0C27A;flex:none}
+.topbar .tb-r{font-weight:500;color:#E9CFC4;white-space:nowrap}
+
+/* ── 헤더 ── */
+.hdr{position:sticky;top:0;z-index:60;background:rgba(251,246,238,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transition:box-shadow .2s}
+.hdr.sc{box-shadow:0 4px 18px rgba(43,33,24,.07)}
+.hdr-in{display:flex;align-items:center;gap:28px;height:var(--hdr)}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo .mk{width:40px;height:40px;border-radius:10px;background:var(--brick);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;letter-spacing:-.04em}
+.logo .tx{display:flex;flex-direction:column;line-height:1.15}
+.logo .tx b{font-size:19px;font-weight:800;letter-spacing:-.045em}
+.logo .tx span{font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:-.01em;margin-top:2px}
+.gnb{display:flex;align-items:center;gap:26px;margin-left:6px}
+.gnb a{font-size:15.5px;font-weight:700;color:var(--ink2);white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+.gnb a:hover,.gnb a.on{color:var(--brick);border-color:var(--brick)}
+.hdr-act{margin-left:auto;display:flex;align-items:center;gap:10px}
+.hdr-tel{font-size:14px;font-weight:700;color:var(--ink2);white-space:nowrap;margin-right:4px}
+.hdr-tel small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:0}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line2);border-radius:10px;background:#fff;align-items:center;justify-content:center;cursor:pointer}
+.burger svg{width:22px;height:22px;stroke:var(--ink);stroke-width:2;stroke-linecap:round;fill:none}
+
+/* 모바일 메뉴 */
+.mmenu{position:fixed;inset:0;background:var(--bg);z-index:90;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .28s var(--ease);visibility:hidden}
+.mmenu.open{transform:none;visibility:visible}
+.mmenu-top{display:flex;align-items:center;justify-content:space-between;height:64px;padding-inline:var(--gut);border-bottom:1px solid var(--line)}
+.mmenu-close{width:44px;height:44px;border:1px solid var(--line2);border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.mmenu-close svg{width:20px;height:20px;stroke:var(--ink);stroke-width:2;stroke-linecap:round;fill:none}
+.mmenu nav{display:flex;flex-direction:column;padding:10px var(--gut) 0}
+.mmenu nav a{display:flex;align-items:baseline;justify-content:space-between;padding:18px 2px;border-bottom:1px solid var(--line);font-size:21px;font-weight:800;letter-spacing:-.03em}
+.mmenu nav a i{font-style:normal;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.06em}
+.mmenu-foot{padding:22px var(--gut) 30px;margin-top:auto;display:flex;flex-direction:column;gap:10px}
+.mmenu-foot p{font-size:13px;color:var(--muted)}
+
+/* ── 버튼 ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 24px;border-radius:12px;font-size:16px;font-weight:700;letter-spacing:-.01em;border:1px solid transparent;cursor:pointer;transition:background .15s ease,border-color .15s ease,transform .15s var(--ease);white-space:nowrap}
+.btn-primary{background:var(--brick);color:#fff}
+.btn-primary:hover{background:var(--brick2);transform:translateY(-1px)}
+.btn-line{background:#fff;color:var(--ink);border-color:var(--line2)}
+.btn-line:hover{border-color:var(--ink);transform:translateY(-1px)}
+.btn-sm{height:44px;padding:0 18px;font-size:14.5px;border-radius:10px}
+.btn .ar{font-weight:800;letter-spacing:0}
+
+/* ── 히어로 ── */
+.hero{padding:30px 0 0}
+.hero-grid{display:grid;grid-template-columns:.94fr 1.06fr;gap:clamp(24px,3.4vw,48px);align-items:center}
+.eyebrow{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:var(--brick);letter-spacing:-.01em}
+.eyebrow::before{content:"";width:18px;height:2px;background:var(--brick);flex:none}
+.hero-copy h1{font-size:clamp(32px,3.55vw,50px);font-weight:800;line-height:1.22;letter-spacing:-.045em;margin:16px 0 18px}
+.hero-copy h1 .em{color:var(--brick)}
+.hero-lead{font-size:16.5px;line-height:1.72;color:var(--ink2);max-width:500px}
+.checks{list-style:none;margin:22px 0 26px;display:flex;flex-direction:column;gap:9px}
+.checks li{display:flex;align-items:flex-start;gap:9px;font-size:15.5px;font-weight:600;color:var(--ink);letter-spacing:-.015em}
+.checks svg{width:19px;height:19px;flex:none;margin-top:3px}
+.hero-btns{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.hero-note{margin-top:14px;font-size:13px;color:var(--muted);line-height:1.55}
+.hero-note b{color:var(--ink2);font-weight:700}
+
+.hero-shots{display:grid;grid-template-columns:1.3fr .7fr;grid-template-rows:1fr 1fr;gap:14px;height:clamp(420px,41vw,560px)}
+.ph{position:relative;border-radius:16px;overflow:hidden;background:var(--cream2);border:1px solid var(--line)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.ph:hover img{transform:scale(1.03)}
+.ph-main{grid-row:1 / 3}
+.ph figcaption{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(42,30,26,.78);color:#FBF3EA;font-size:12.5px;font-weight:600;line-height:1.25;padding:6px 10px;border-radius:8px;letter-spacing:-.005em;backdrop-filter:blur(2px)}
+.ph-main figcaption{left:16px;bottom:16px;font-size:13.5px;padding:8px 12px}
+
+/* 신뢰 스트립 */
+.trust{margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.trust div{padding:16px 22px;border-right:1px solid var(--line)}
+.trust div:last-child{border-right:0}
+.trust b{display:block;font-size:16px;font-weight:800;letter-spacing:-.025em;color:var(--ink);margin-bottom:2px}
+.trust b i{font-style:normal;color:var(--brick);margin-right:7px}
+.trust span{font-size:13.5px;color:var(--muted);letter-spacing:-.005em}
+
+/* ── 공용 섹션 ── */
+.sec{padding:clamp(56px,6vw,88px) 0}
+.sec-head{max-width:720px;margin-bottom:32px}
+.sec-head h2{font-size:clamp(26px,2.8vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1.25;margin:12px 0 10px}
+.sec-head p{font-size:15.5px;color:var(--ink2);line-height:1.7}
+.eyebrow + h2{margin-top:12px}
+
+/* ── 브랜드 소개 ── */
+.brand-grid{display:grid;grid-template-columns:1fr 1.06fr;gap:clamp(28px,4vw,56px);align-items:center}
+.brand-ph{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--cream2);aspect-ratio:4/3;position:relative}
+.brand-ph img{width:100%;height:100%;object-fit:cover}
+.brand-cap{margin-top:10px;font-size:12.5px;color:var(--muted);letter-spacing:-.005em}
+.brand-body h2{font-size:clamp(26px,2.8vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1.25;margin:12px 0 16px}
+.brand-body p{font-size:15.5px;line-height:1.78;color:var(--ink2);margin-bottom:12px}
+.quote{border-left:3px solid var(--brick);padding:4px 0 4px 16px;margin:18px 0 22px;font-size:17px;font-weight:700;line-height:1.6;color:var(--ink);letter-spacing:-.02em}
+.quote small{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:6px}
+.pledges{list-style:none;border-top:1px solid var(--line)}
+.pledges li{display:grid;grid-template-columns:44px 90px 1fr;gap:10px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+.pledges .no{font-size:12.5px;font-weight:800;color:var(--brick);letter-spacing:.04em}
+.pledges b{font-size:15px;font-weight:800;letter-spacing:-.02em}
+.pledges span{font-size:14px;color:var(--ink2)}
+
+/* ── 메뉴 ── */
+.menu-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:20px}
+.menu-head .sec-head{margin-bottom:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:#fff;font-size:14px;font-weight:700;color:var(--ink2);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.mcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.mcard[hidden]{display:none}
+.mcard .im{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--cream2)}
+.mcard .im img{width:100%;height:100%;object-fit:cover;transition:transform .45s var(--ease)}
+.mcard:hover .im img{transform:scale(1.04)}
+.badge{position:absolute;left:10px;top:10px;background:var(--brick);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:4px 8px;line-height:1.2}
+.badge.dark{background:var(--ink)}
+.mcard .bd{padding:15px 16px 18px;display:flex;flex-direction:column;flex:1}
+.mcard h3{font-size:16.5px;font-weight:800;letter-spacing:-.03em;line-height:1.35}
+.mcard .spec{font-size:13px;color:var(--muted);margin:4px 0 8px}
+.mcard .desc{font-size:14px;line-height:1.6;color:var(--ink2);flex:1}
+.mcard .pr{margin-top:14px;font-size:19px;font-weight:800;color:var(--brick);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.mcard .pr small{font-size:12px;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:0}
+
+.addons{margin-top:26px;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:18px 22px;display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center}
+.addons b{font-size:15px;font-weight:800;letter-spacing:-.02em}
+.addons b small{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:2px}
+.addon-list{display:flex;flex-wrap:wrap;gap:8px 22px}
+.addon-list span{font-size:14px;color:var(--ink2);white-space:nowrap}
+.addon-list span b{font-weight:700;color:var(--ink);margin-left:5px;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted);line-height:1.6;margin-top:12px}
+.note b{color:var(--ink2);font-weight:700}
+
+/* ── 전수창업 ── */
+.band-cream{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fr-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,4vw,52px);align-items:start}
+.steps{list-style:none;margin-top:6px}
+.steps li{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line2)}
+.steps li:last-child{border-bottom:1px solid var(--line2)}
+.steps .no{width:34px;height:34px;border-radius:9px;background:var(--brick);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+.steps b{display:block;font-size:16px;font-weight:800;letter-spacing:-.025em;line-height:1.35}
+.steps span{font-size:14px;color:var(--ink2);line-height:1.55}
+.fr-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 26px 24px}
+.fr-card h3{font-size:19px;font-weight:800;letter-spacing:-.03em;margin-bottom:4px}
+.fr-card .sub{font-size:13px;color:var(--muted);margin-bottom:14px}
+.dl{border-top:1px solid var(--line)}
+.dl div{display:grid;grid-template-columns:112px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.dl dt{color:var(--muted);font-weight:500}
+.dl dd{color:var(--ink);font-weight:600}
+.fr-card .btn{width:100%;margin-top:18px}
+.faq{margin-top:34px;border-top:1px solid var(--line2)}
+.faq details{border-bottom:1px solid var(--line2)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 2px;font-size:15.5px;font-weight:700;letter-spacing:-.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .q{font-size:12.5px;font-weight:800;color:var(--brick);letter-spacing:.04em;flex:none}
+.faq summary .pm{margin-left:auto;width:22px;height:22px;flex:none;position:relative}
+.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:3px;top:10px;width:16px;height:2px;background:var(--ink);transition:transform .2s}
+.faq summary .pm::after{transform:rotate(90deg)}
+.faq details[open] summary .pm::after{transform:rotate(0)}
+.faq .a{padding:0 2px 16px 36px;font-size:14.5px;line-height:1.7;color:var(--ink2)}
+
+/* ── 후기 ── */
+.rev-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:20px;align-items:stretch}
+.rev-feat{background:var(--ink);color:#FBF3EA;border-radius:16px;padding:30px 30px 28px;display:flex;flex-direction:column}
+.rev-feat .stars{display:flex;gap:3px;margin-bottom:16px}
+.rev-feat blockquote{font-size:clamp(20px,1.9vw,25px);font-weight:700;line-height:1.55;letter-spacing:-.03em;flex:1}
+.rev-feat .who{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:13.5px;color:#D7C3B4}
+.rev-feat .who b{color:#fff;font-weight:700}
+.rev-feat .who .dot{width:4px;height:4px;border-radius:50%;background:#9C8574}
+.rev-small{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.rev-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 17px;display:flex;flex-direction:column;gap:8px}
+.rev-card .stars{display:flex;gap:2px}
+.rev-card p{font-size:14px;line-height:1.62;color:var(--ink);font-weight:500;flex:1}
+.rev-card .who{font-size:12.5px;color:var(--muted)}
+.star{width:15px;height:15px;fill:var(--star)}
+.rev-feat .star{width:18px;height:18px}
+.rev-note{display:block;margin-top:14px;font-size:13px;color:var(--muted);letter-spacing:-.005em}
+.rev-note b{color:var(--ink2);font-weight:700}
+
+/* ── 문의하기 ── */
+.sec-contact{padding-top:0}
+.contact-panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,40px);display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,4vw,52px)}
+.form-col h2,.map-col h2{font-size:clamp(24px,2.4vw,32px);font-weight:800;letter-spacing:-.04em;line-height:1.28;margin:12px 0 6px}
+.form-col .lead,.map-col .lead{font-size:14.5px;color:var(--ink2);margin-bottom:20px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px 14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1 / -1}
+.field label{font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.field label .req{color:var(--brick);margin-left:2px}
+.field input[type=text],.field input[type=tel],.field input[type=email],.field select,.field textarea{width:100%;height:48px;border:1px solid var(--line2);border-radius:10px;background:#FFFDF9;padding:0 14px;font-size:15px;font-family:inherit;color:var(--ink);letter-spacing:-.01em;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none;appearance:none}
+.field textarea{height:112px;padding:12px 14px;resize:vertical;line-height:1.55}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%235A463B' stroke-width='2.4'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.field input::placeholder,.field textarea::placeholder{color:#B4A698}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brick);box-shadow:0 0 0 3px rgba(179,38,30,.15)}
+.field.err input,.field.err select,.field.err textarea{border-color:var(--brick);background:#FFF6F4}
+.field .em{font-size:12px;color:var(--brick);display:none;line-height:1.4}
+.field.err .em{display:block}
+.agree{display:flex;align-items:flex-start;gap:9px;font-size:13px;line-height:1.55;color:var(--ink2);cursor:pointer}
+.agree input{width:18px;height:18px;margin-top:2px;accent-color:var(--brick);flex:none}
+.agree b{color:var(--ink);font-weight:700}
+.agree.err{color:var(--brick)}
+.form-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px}
+.form-foot .btn{flex:1;min-width:220px}
+.form-msg{font-size:13px;color:var(--brick);font-weight:600;min-height:18px;margin-top:8px}
+.fdone{display:none;background:var(--redsoft);border:1px solid #F1C7BF;border-radius:14px;padding:24px;margin-top:8px}
+.fdone.on{display:block}
+.fdone b{display:block;font-size:18px;font-weight:800;letter-spacing:-.03em;margin-bottom:6px}
+.fdone p{font-size:14px;color:var(--ink2);line-height:1.65}
+.fdone .code{display:inline-block;margin-top:10px;font-size:14px;font-weight:800;color:var(--brick);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+
+.map-col{border-left:1px solid var(--line);padding-left:clamp(20px,3vw,48px)}
+.mapbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#F4EBDD;line-height:0}
+.mapbox svg{width:100%;height:auto;display:block}
+.storeinfo{margin-top:18px;border-top:1px solid var(--line)}
+.storeinfo div{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.storeinfo dt{color:var(--muted);font-weight:500}
+.storeinfo dd{color:var(--ink);font-weight:600;line-height:1.5}
+
+/* ── 푸터 ── */
+footer{background:var(--ink);color:#D9C9BC;padding:48px 0 30px;font-size:13.5px}
+.ft-top{display:flex;justify-content:space-between;align-items:flex-start;gap:28px;flex-wrap:wrap;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.12)}
+.ft-brand{display:flex;align-items:center;gap:10px}
+.ft-brand .mk{width:40px;height:40px;border-radius:10px;background:var(--brick);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800}
+.ft-brand b{display:block;font-size:18px;font-weight:800;color:#fff;letter-spacing:-.04em;line-height:1.2}
+.ft-brand span{font-size:12px;color:#A88F7D}
+.ft-nav{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.ft-nav a:hover{color:#fff}
+.ft-info{margin-top:20px;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:12.5px;color:#A88F7D;line-height:1.6}
+.ft-legal{margin-top:14px;font-size:12px;color:#8F7867;line-height:1.65}
+.ft-copy{margin-top:18px;font-size:12px;color:#8F7867}
+
+/* ── 반응형 ── */
+@media (max-width:1080px){
+  .gnb{gap:18px}
+  .gnb a{font-size:14.5px}
+  .hdr-tel{display:none}
+}
+@media (max-width:960px){
+  :root{--hdr:66px}
+  .gnb{display:none}
+  .burger{display:flex}
+  .hdr-act .btn{display:none}
+  .hero{padding-top:18px}
+  .hero-grid{grid-template-columns:1fr;gap:22px}
+  .hero-shots{height:clamp(300px,56vw,440px)}
+  .brand-grid,.fr-grid,.rev-grid,.contact-panel{grid-template-columns:1fr}
+  .map-col{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:24px}
+  .mgrid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .trust{grid-template-columns:1fr;border-radius:14px}
+  .trust div{border-right:0;border-bottom:1px solid var(--line);padding:13px 18px}
+  .trust div:last-child{border-bottom:0}
+}
+@media (max-width:640px){
+  body{font-size:15px}
+  .topbar .tb-r{display:none}
+  .hero-shots{gap:10px;height:310px;grid-template-columns:1.28fr .72fr}
+  .ph figcaption{left:8px;bottom:8px;font-size:11px;padding:4px 7px;border-radius:6px}
+  .ph-main figcaption{left:10px;bottom:10px;font-size:12px;padding:6px 9px}
+  .hero-copy h1{font-size:31px;margin:12px 0 14px}
+  .hero-lead{font-size:15px}
+  .checks li{font-size:14.5px}
+  .hero-btns .btn{flex:1;min-width:140px;padding:0 14px;font-size:15px}
+  .trust b{font-size:15px}
+  .sec-head h2,.brand-body h2{font-size:26px}
+  .mgrid{grid-template-columns:1fr 1fr;gap:12px}
+  .mcard{border-radius:14px}
+  .mcard .bd{padding:12px 12px 14px}
+  .mcard h3{font-size:14.5px}
+  .mcard .spec{font-size:11.5px}
+  .mcard .desc{font-size:12.5px}
+  .mcard .pr{font-size:16px}
+  .badge{left:8px;top:8px;font-size:11px;padding:3px 6px}
+  .addons{grid-template-columns:1fr;gap:10px;padding:16px}
+  .addon-list{gap:6px 16px}
+  .steps li{grid-template-columns:34px 1fr;gap:12px}
+  .fr-card{padding:20px 18px}
+  .rev-small{grid-template-columns:1fr}
+  .rev-feat{padding:22px 20px}
+  .fgrid{grid-template-columns:1fr}
+  .contact-panel{padding:20px 16px;border-radius:16px}
+  .form-foot .btn{width:100%}
+  .ft-nav{gap:14px}
+  .pledges li{grid-template-columns:36px 74px 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto !important;transition:none !important;animation:none !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#brand">본문 바로가기</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-l"><span class="tb-dot"></span>7년, 오직 맛으로 입소문 — 장성원부대찌개뼈해장국 테이크아웃전문점 · 전수창업 상담</div>
+    <div class="tb-r">TEL 000-0000-0000 (시안 예시)</div>
+  </div>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#top" aria-label="장성원부대찌개뼈해장국 홈으로">
+      <span class="mk">장</span>
+      <span class="tx"><b>장성원부대찌개</b><span>부대찌개 · 뼈해장국 테이크아웃전문점</span></span>
+    </a>
+    <nav class="gnb" aria-label="주요 메뉴">
+      <a href="#brand">브랜드 소개</a>
+      <a href="#menu">메뉴 소개</a>
+      <a href="#franchise">창업 정보</a>
+      <a href="#reviews">고객 후기</a>
+      <a href="#contact">문의하기</a>
+    </nav>
+    <div class="hdr-act">
+      <span class="hdr-tel">000-0000-0000<small>시안 예시 번호</small></span>
+      <a class="btn btn-sm btn-primary" href="#contact">창업 상담</a>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mmenu">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <div class="mmenu-top">
+    <a class="logo" href="#top">
+      <span class="mk">장</span>
+      <span class="tx"><b>장성원부대찌개</b><span>부대찌개 · 뼈해장국 테이크아웃전문점</span></span>
+    </a>
+    <button class="mmenu-close" id="mmClose" type="button" aria-label="메뉴 닫기">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav aria-label="모바일 메뉴">
+    <a href="#brand">브랜드 소개<i>01</i></a>
+    <a href="#menu">메뉴 소개<i>02</i></a>
+    <a href="#franchise">창업 정보<i>03</i></a>
+    <a href="#reviews">고객 후기<i>04</i></a>
+    <a href="#contact">문의하기<i>05</i></a>
+  </nav>
+  <div class="mmenu-foot">
+    <a class="btn btn-primary" href="#contact">창업 상담 신청</a>
+    <p>7년, 오직 맛으로 입소문을 탄 집 — 장성원부대찌개뼈해장국</p>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ─────────── 히어로 ─────────── -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow">7년, 오직 맛으로 입소문을 탄 집</div>
+      <h1>창업을 위한 창업이 아닌,<br><span class="em">경제적 자유</span>를 위한<br>한 그릇의 시작</h1>
+      <p class="hero-lead">장성원부대찌개뼈해장국 테이크아웃전문점이 7년 동안 쌓아온 맛과 운영 노하우를, 이제 전수창업으로 그대로 전합니다.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#B3261E"/><path d="M5.8 10.2l2.7 2.7 5.7-5.8" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>부대찌개 · 뼈해장국, 두 축의 테이크아웃 전문 메뉴</li>
+        <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#B3261E"/><path d="M5.8 10.2l2.7 2.7 5.7-5.8" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>7년 동안 손님 입소문이 검증한 맛</li>
+        <li><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#B3261E"/><path d="M5.8 10.2l2.7 2.7 5.7-5.8" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>상담부터 개점까지 함께하는 전수창업 안내</li>
+      </ul>
+      <div class="hero-btns">
+        <a class="btn btn-primary" href="#contact">창업 상담 신청 <span class="ar">→</span></a>
+        <a class="btn btn-line" href="#menu">메뉴 보기</a>
+      </div>
+      <p class="hero-note"><b>전수창업 문의</b>는 페이지 하단 ‘창업 상담 신청’ 폼에서 받습니다.</p>
+    </div>
+
+    <div class="hero-shots" aria-label="대표 메뉴 사진">
+      <figure class="ph ph-main">
+        <img src="img/hero-budae.jpg" alt="햄·소시지·김치·두부·라면사리가 듬뿍 들어간 장성원 부대찌개" fetchpriority="high">
+        <figcaption>대표 메뉴 · 장성원 부대찌개</figcaption>
+      </figure>
+      <figure class="ph">
+        <img src="img/hero-haejang.jpg" alt="등뼈와 시래기가 넉넉한 뼈해장국">
+        <figcaption>뼈해장국</figcaption>
+      </figure>
+      <figure class="ph">
+        <img src="img/hero-takeout.jpg" alt="깔끔하게 포장된 테이크아웃 용기와 종이 가방">
+        <figcaption>테이크아웃 포장</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="trust">
+      <div><b><i>7년</i>운영 노하우</b><span>장성원부대찌개뼈해장국이 쌓아온 시간</span></div>
+      <div><b><i>입소문</i>오직 맛으로</b><span>광고가 아니라 재방문으로 자리 잡은 집</span></div>
+      <div><b><i>포장</i>테이크아웃 전문점</b><span>가져가도 맛이 유지되는 조리·포장 노하우</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── 브랜드 소개 ─────────── -->
+<section class="sec" id="brand">
+  <div class="wrap brand-grid">
+    <div>
+      <div class="brand-ph">
+        <img src="img/story-kitchen.jpg" alt="큰 솥에 부대찌개 국물을 끓이고 있는 주방 (시안용 생성 이미지)">
+      </div>
+      <p class="brand-cap">주방에서 국물을 끓이는 현장 — 시안용 생성 이미지 (실제 매장 사진으로 교체합니다)</p>
+    </div>
+    <div class="brand-body">
+      <div class="eyebrow">BRAND STORY</div>
+      <h2>간판보다 국물이<br>먼저 알려진 집</h2>
+      <p>장성원부대찌개뼈해장국은 오직 맛으로 입소문을 타 운영되어 온 테이크아웃전문점입니다. 화려한 광고보다, 한 번 다녀간 손님이 다시 찾아오는 힘으로 지금까지 왔습니다.</p>
+      <p>이제 7년 동안 쌓아온 장성원만의 노하우를 전수창업으로 나눕니다. 간절한 마음으로 시작하시는 분들이 창업을 위한 창업이 아닌, 경제적 자유를 얻기 위한 창업을 할 수 있도록 돕고자 합니다.</p>
+      <div class="quote">“창업을 위한 창업이 아닌, 경제적 자유를 얻기 위한 창업을 안내합니다.”<small>— 장성원부대찌개뼈해장국</small></div>
+      <ul class="pledges">
+        <li><span class="no">01</span><b>맛</b><span>부대찌개·뼈해장국 두 축을 지키는 기본 레시피</span></li>
+        <li><span class="no">02</span><b>테이크아웃</b><span>포장·배달에도 맛이 유지되는 조리·포장 노하우</span></li>
+        <li><span class="no">03</span><b>전수</b><span>7년 운영 경험을 그대로 전하는 전수창업</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── 메뉴 소개 ─────────── -->
+<section class="sec" id="menu" style="padding-top:0">
+  <div class="wrap">
+    <div class="menu-head">
+      <div class="sec-head">
+        <div class="eyebrow">MENU</div>
+        <h2>오늘 한 그릇, 내일도 생각나는 메뉴</h2>
+        <p>부대찌개와 뼈해장국을 중심으로, 집에서도 가게의 맛을 그대로 즐길 수 있도록 포장에 맞게 담습니다.</p>
+      </div>
+      <div class="chips" role="group" aria-label="메뉴 분류">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">전체 4</button>
+        <button class="chip" type="button" data-filter="budae" aria-pressed="false">부대찌개</button>
+        <button class="chip" type="button" data-filter="haejang" aria-pressed="false">뼈해장국</button>
+        <button class="chip" type="button" data-filter="set" aria-pressed="false">포장·세트</button>
+      </div>
+    </div>
+
+    <div class="mgrid" id="mgrid">
+      <article class="mcard" data-cat="budae">
+        <div class="im"><img src="img/hero-budae.jpg" alt="장성원 부대찌개"><span class="badge">대표</span></div>
+        <div class="bd">
+          <h3>장성원 부대찌개</h3>
+          <div class="spec">2~3인분 · 1.2kg · 포장 가능</div>
+          <p class="desc">햄·소시지·김치·두부를 듬뿍 올린 빨간 국물에 라면사리까지. 가게의 대표 메뉴입니다.</p>
+          <div class="pr">12,000원<small>시안 예시</small></div>
+        </div>
+      </article>
+      <article class="mcard" data-cat="haejang">
+        <div class="im"><img src="img/hero-haejang.jpg" alt="뼈해장국"><span class="badge dark">해장</span></div>
+        <div class="bd">
+          <h3>뼈해장국</h3>
+          <div class="spec">1인분 · 900g · 포장 가능</div>
+          <p class="desc">등뼈를 오래 끓여낸 진한 국물에 시래기와 들깨를 더한 든든한 한 그릇입니다.</p>
+          <div class="pr">10,000원<small>시안 예시</small></div>
+        </div>
+      </article>
+      <article class="mcard" data-cat="budae">
+        <div class="im"><img src="img/menu-chadol.jpg" alt="차돌 부대찌개"></div>
+        <div class="bd">
+          <h3>차돌 부대찌개</h3>
+          <div class="spec">2~3인분 · 1.2kg · 포장 가능</div>
+          <p class="desc">얇게 썬 차돌박이를 올려 고소함을 더한 부대찌개. 고기와 국물을 함께 즐깁니다.</p>
+          <div class="pr">14,000원<small>시안 예시</small></div>
+        </div>
+      </article>
+      <article class="mcard" data-cat="set">
+        <div class="im"><img src="img/hero-takeout.jpg" alt="테이크아웃 포장 세트"><span class="badge dark">포장</span></div>
+        <div class="bd">
+          <h3>테이크아웃 포장 세트</h3>
+          <div class="spec">2인 세트 · 부대찌개 1팩 + 공기밥 2</div>
+          <p class="desc">국물·사리·반찬을 깔끔하게 담아 드립니다. 집에서 5분만 끓이면 가게 맛 그대로입니다.</p>
+          <div class="pr">22,000원<small>시안 예시</small></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="addons">
+      <b>사리 · 추가 메뉴<small>시안 예시 가격</small></b>
+      <div class="addon-list">
+        <span>라면사리<b>2,000</b></span>
+        <span>당면사리<b>2,000</b></span>
+        <span>치즈<b>2,000</b></span>
+        <span>떡사리<b>1,500</b></span>
+        <span>계란<b>1,000</b></span>
+        <span>공기밥<b>1,000</b></span>
+      </div>
+    </div>
+    <p class="note"><b>안내 —</b> 메뉴·가격·사진은 시안 예시입니다. 실제 메뉴판·단가·매장 사진으로 교체합니다.</p>
+  </div>
+</section>
+
+<!-- ─────────── 창업 정보 ─────────── -->
+<section class="sec band-cream" id="franchise">
+  <div class="wrap">
+    <div class="fr-grid">
+      <div>
+        <div class="eyebrow">FRANCHISE · 전수창업</div>
+        <h2 style="font-size:clamp(26px,2.8vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1.25;margin:12px 0 10px">7년의 노하우를,<br>그대로 전수합니다</h2>
+        <p style="font-size:15.5px;color:var(--ink2);line-height:1.7;margin-bottom:14px">창업을 위한 창업이 아닌, 경제적 자유를 얻기 위한 창업. 상담부터 개점까지 다섯 단계로 함께합니다.</p>
+        <ol class="steps">
+          <li><span class="no">01</span><div><b>전수창업 상담</b><span>하단 창업 상담 폼으로 희망 지역·시기·궁금한 점을 남겨 주시면 연락드립니다.</span></div></li>
+          <li><span class="no">02</span><div><b>상권 · 점포 상담</b><span>희망 지역의 상권과 점포 조건을 함께 살펴봅니다.</span></div></li>
+          <li><span class="no">03</span><div><b>전수 조건 · 일정 안내</b><span>전수 조건과 교육 일정을 안내하고 준비를 돕습니다.</span></div></li>
+          <li><span class="no">04</span><div><b>조리 · 운영 실습</b><span>부대찌개·뼈해장국 조리와 테이크아웃 운영을 직접 실습합니다.</span></div></li>
+          <li><span class="no">05</span><div><b>개점 준비 · 오픈</b><span>메뉴 구성과 포장·운영 준비를 점검하고 개점을 돕습니다.</span></div></li>
+        </ol>
+      </div>
+
+      <aside class="fr-card" aria-label="전수창업 안내">
+        <h3>전수창업 안내</h3>
+        <p class="sub">제공 항목과 조건을 한눈에 정리했습니다.</p>
+        <dl class="dl">
+          <div><dt>레시피 · 소스</dt><dd>부대찌개·뼈해장국 기본 레시피와 소스</dd></div>
+          <div><dt>조리 매뉴얼</dt><dd>재료 준비부터 조리 순서까지 단계별 안내</dd></div>
+          <div><dt>포장 노하우</dt><dd>테이크아웃 용기·포장·운영 방식</dd></div>
+          <div><dt>메뉴 구성</dt><dd>주메뉴·사리·추가 메뉴 구성 안내</dd></div>
+          <div><dt>상권 상담</dt><dd>희망 지역 상권·점포 조건 함께 점검</dd></div>
+          <div><dt>개점 지원</dt><dd>오픈 전 준비 사항 점검과 운영 안내</dd></div>
+          <div><dt>비용 · 기간</dt><dd>상담 시 안내 (시안 단계에서는 금액 미표기)</dd></div>
+        </dl>
+        <a class="btn btn-primary" href="#contact">창업 상담 신청 <span class="ar">→</span></a>
+        <p class="note" style="margin-top:10px">제공 항목·비용·조건은 상담에서 확정됩니다.</p>
+      </aside>
+    </div>
+
+    <div class="faq">
+      <details>
+        <summary><span class="q">Q1</span>가맹점과 전수창업은 어떻게 다른가요?<span class="pm"></span></summary>
+        <div class="a">가맹(프랜차이즈)이 아닌 전수창업 방식으로, 장성원의 레시피와 운영 노하우를 전수받아 독립된 매장으로 운영합니다. 세부 조건은 상담에서 안내합니다.</div>
+      </details>
+      <details>
+        <summary><span class="q">Q2</span>외식 경험이 없어도 시작할 수 있나요?<span class="pm"></span></summary>
+        <div class="a">조리·운영 실습을 통해 부대찌개·뼈해장국 조리와 테이크아웃 운영을 익히실 수 있습니다. 현재 상황에 맞춰 상담에서 안내합니다.</div>
+      </details>
+      <details>
+        <summary><span class="q">Q3</span>매장 규모와 준비 기간은 어느 정도인가요?<span class="pm"></span></summary>
+        <div class="a">점포 조건과 일정에 따라 달라지므로, 상담에서 희망 지역·시기와 함께 확인한 뒤 안내합니다.</div>
+      </details>
+    </div>
+    <p class="note"><b>안내 —</b> 위 절차와 문답은 시안 구성용 예시이며, 실제 전수창업 안내 문구로 교체합니다.</p>
+  </div>
+</section>
+
+<!-- ─────────── 고객 후기 ─────────── -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">REVIEWS</div>
+      <h2>손님 후기와, 점주의 이야기</h2>
+      <p>매장을 찾아 주신 고객의 후기와, 전수창업으로 함께한 점주의 이야기를 모았습니다.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-feat">
+        <div class="stars" aria-label="별점 5점">
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg>
+        </div>
+        <blockquote>“국물이 칼칼하고 햄·두부가 넉넉해서 가족이랑 먹기 딱 좋았어요. 포장해 가서 집에서 끓여 먹어도 매장 맛 그대로였습니다.”</blockquote>
+        <div class="who"><b>포장 주문 고객</b><span class="dot"></span><span>시안 예시 후기</span></div>
+      </div>
+      <div class="rev-small">
+        <div class="rev-card">
+          <div class="stars" aria-hidden="true"><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg></div>
+          <p>“해장국 뼈가 큼직하고 국물이 진해요. 아침 대용으로 자주 찾게 됩니다.”</p>
+          <div class="who">매장 방문 고객 · 시안 예시</div>
+        </div>
+        <div class="rev-card">
+          <div class="stars" aria-hidden="true"><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg></div>
+          <p>“부대찌개를 집에서 끓여 먹는데 라면사리까지 챙겨 주셔서 편했어요.”</p>
+          <div class="who">포장 주문 고객 · 시안 예시</div>
+        </div>
+        <div class="rev-card">
+          <div class="stars" aria-hidden="true"><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg></div>
+          <p>“상권 상담부터 조리 교육까지 하나씩 챙겨 주셔서 마음이 놓였습니다.”</p>
+          <div class="who">전수창업 점주 · 시안 예시</div>
+        </div>
+        <div class="rev-card">
+          <div class="stars" aria-hidden="true"><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg><svg class="star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5 6.2 20.7l1.2-6.6L2.5 9.5l6.6-.8z"/></svg></div>
+          <p>“포장 그릇이 단단해서 이동 중에 새지 않아요. 손님 응대가 편해졌습니다.”</p>
+          <div class="who">전수창업 점주 · 시안 예시</div>
+        </div>
+      </div>
+    </div>
+    <p class="rev-note"><b>안내 —</b> 위 후기는 시안 구성용 예시이며, 실제 고객 후기·점주 인터뷰로 교체합니다.</p>
+  </div>
+</section>
+
+<!-- ─────────── 문의하기 ─────────── -->
+<section class="sec sec-contact" id="contact">
+  <div class="wrap">
+    <div class="contact-panel">
+      <div class="form-col">
+        <div class="eyebrow">CONTACT · 창업 상담</div>
+        <h2>창업 상담 신청</h2>
+        <p class="lead">아래 내용을 남겨 주시면 확인 후 연락드립니다. 전수창업에 대한 궁금한 점도 편하게 적어 주세요.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="fgrid">
+            <div class="field" data-f="name">
+              <label for="cName">이름 <span class="req">*</span></label>
+              <input type="text" id="cName" name="name" placeholder="홍길동" autocomplete="name">
+              <span class="em">이름을 입력해 주세요.</span>
+            </div>
+            <div class="field" data-f="phone">
+              <label for="cPhone">연락처 <span class="req">*</span></label>
+              <input type="tel" id="cPhone" name="phone" placeholder="010-0000-0000" autocomplete="tel">
+              <span class="em">연락처를 숫자 10~11자리로 입력해 주세요.</span>
+            </div>
+            <div class="field" data-f="email">
+              <label for="cEmail">이메일</label>
+              <input type="email" id="cEmail" name="email" placeholder="you@example.com" autocomplete="email">
+              <span class="em">이메일 형식을 확인해 주세요.</span>
+            </div>
+            <div class="field" data-f="region">
+              <label for="cRegion">희망 지역 <span class="req">*</span></label>
+              <input type="text" id="cRegion" name="region" placeholder="예: 서울 강남구">
+              <span class="em">희망 지역을 입력해 주세요.</span>
+            </div>
+            <div class="field full" data-f="when">
+              <label for="cWhen">창업 예정 시기</label>
+              <select id="cWhen" name="when">
+                <option value="">선택해 주세요</option>
+                <option>6개월 이내</option>
+                <option>1년 이내</option>
+                <option>1년 이후</option>
+                <option>미정</option>
+              </select>
+            </div>
+            <div class="field full" data-f="msg">
+              <label for="cMsg">문의 내용 <span class="req">*</span></label>
+              <textarea id="cMsg" name="message" placeholder="궁금하신 점이나 창업 계획을 편하게 적어 주세요."></textarea>
+              <span class="em">문의 내용을 5자 이상 입력해 주세요.</span>
+            </div>
+            <div class="field full" data-f="agree">
+              <label class="agree" for="cAgree">
+                <input type="checkbox" id="cAgree" name="agree">
+                <span><b>(필수)</b> 개인정보 수집·이용에 동의합니다. 수집 항목: 이름·연락처·이메일·희망 지역 / 이용 목적: 창업 상담 응대</span>
+              </label>
+              <span class="em">개인정보 수집·이용에 동의해 주세요.</span>
+            </div>
+          </div>
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">창업 상담 신청하기</button>
+          </div>
+          <div class="form-msg" id="formMsg" role="alert" aria-live="polite"></div>
+        </form>
+
+        <div class="fdone" id="formDone" role="status">
+          <b>창업 상담 신청이 접수되었습니다. (시안)</b>
+          <p>남겨 주신 연락처로 확인 후 연락드리겠습니다. 실제 오픈 시에는 아임웹 폼과 이메일 알림으로 접수됩니다.</p>
+          <span class="code" id="formCode"></span>
+        </div>
+        <p class="note">시안용 접수 폼입니다 — 실제 오픈 시 아임웹 폼·이메일 알림으로 연결합니다.</p>
+      </div>
+
+      <div class="map-col">
+        <div class="eyebrow">LOCATION · 매장 위치</div>
+        <h2>매장 위치</h2>
+        <p class="lead">본점 위치와 영업 정보를 확인하실 수 있습니다.</p>
+        <div class="mapbox" aria-label="매장 위치 약도 (시안)">
+          <svg viewBox="0 0 520 300" role="img" aria-label="장성원부대찌개뼈해장국 본점 위치 약도 — 시안 예시">
+            <rect width="520" height="300" fill="#F4EBDD"/>
+            <path d="M0 70 H520" stroke="#FFFFFF" stroke-width="16"/>
+            <path d="M0 70 H520" stroke="#E6D3B8" stroke-width="1.5" stroke-dasharray="10 8"/>
+            <path d="M120 0 V300" stroke="#FFFFFF" stroke-width="14"/>
+            <path d="M120 0 V300" stroke="#E6D3B8" stroke-width="1.5" stroke-dasharray="10 8"/>
+            <path d="M360 0 V300" stroke="#FFFFFF" stroke-width="18"/>
+            <path d="M360 0 V300" stroke="#E6D3B8" stroke-width="1.5" stroke-dasharray="10 8"/>
+            <path d="M0 210 H520" stroke="#FFFFFF" stroke-width="12"/>
+            <path d="M240 70 L240 300" stroke="#FFFFFF" stroke-width="9"/>
+            <rect x="380" y="86" width="120" height="100" rx="10" fill="#DCE7CF"/>
+            <rect x="18" y="92" width="82" height="98" rx="10" fill="#E9DAC4"/>
+            <rect x="262" y="20" width="80" height="34" rx="6" fill="#EBDCC8"/>
+            <rect x="18" y="226" width="86" height="56" rx="8" fill="#EBDCC8"/>
+            <rect x="264" y="226" width="78" height="56" rx="8" fill="#EBDCC8"/>
+            <rect x="390" y="226" width="106" height="56" rx="8" fill="#E9DAC4"/>
+            <text x="392" y="140" font-size="12" fill="#7C8F68" font-family="Pretendard,sans-serif">근린공원</text>
+            <text x="128" y="40" font-size="11" fill="#9C8A78" font-family="Pretendard,sans-serif">중앙로</text>
+            <g transform="translate(236 122)">
+              <path d="M14 46 C14 46 32 26 32 16 A18 18 0 1 0 -4 16 C-4 26 14 46 14 46 Z" fill="#B3261E" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="14" cy="16" r="6.5" fill="#FFFFFF"/>
+            </g>
+            <g transform="translate(180 178)">
+              <rect x="0" y="0" width="176" height="36" rx="8" fill="#FFFFFF" stroke="#E2D2BC"/>
+              <text x="12" y="15" font-size="11.5" font-weight="700" fill="#2A1E1A" font-family="Pretendard,sans-serif">장성원부대찌개뼈해장국</text>
+              <text x="12" y="29" font-size="10.5" fill="#8C7A6D" font-family="Pretendard,sans-serif">본점 위치 · 시안 예시</text>
+            </g>
+            <text x="16" y="290" font-size="10" fill="#A3917E" font-family="Pretendard,sans-serif">약도는 시안 예시이며 실제 지도(아임웹 지도 위젯)로 교체합니다.</text>
+          </svg>
+        </div>
+        <dl class="storeinfo">
+          <div><dt>주소</dt><dd>시안 예시 — 실제 매장 주소로 교체</dd></div>
+          <div><dt>영업시간</dt><dd>매일 10:00 – 21:00 (시안 예시)</dd></div>
+          <div><dt>전화</dt><dd>000-0000-0000 (시안 예시)</dd></div>
+          <div><dt>포장·단체</dt><dd>포장 주문 및 단체 예약 문의 (시안 예시)</dd></div>
+        </dl>
+        <p class="note">지도는 실제 오픈 시 아임웹 지도 위젯으로 매장 위치를 연동합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <span class="mk">장</span>
+        <div><b>장성원부대찌개뼈해장국</b><span>부대찌개 · 뼈해장국 테이크아웃전문점 · 전수창업 안내</span></div>
+      </div>
+      <nav class="ft-nav" aria-label="푸터 메뉴">
+        <a href="#brand">브랜드 소개</a>
+        <a href="#menu">메뉴 소개</a>
+        <a href="#franchise">창업 정보</a>
+        <a href="#reviews">고객 후기</a>
+        <a href="#contact">문의하기</a>
+      </nav>
+    </div>
+    <div class="ft-info">
+      <span>상호 장성원부대찌개뼈해장국 (시안 예시)</span>
+      <span>대표 000 (시안 예시)</span>
+      <span>사업자등록번호 000-00-00000 (시안 예시)</span>
+      <span>소재지 시안 예시 — 실제 매장 주소로 교체</span>
+      <span>TEL 000-0000-0000 (시안 예시)</span>
+    </div>
+    <p class="ft-legal">본 페이지는 아임웹 제작 시안입니다. 사진은 시안용 생성 이미지이며, 주소·전화·영업시간·가격·후기·사업자 정보는 예시로 실제 정보가 아닙니다. 실제 오픈 시 장성원부대찌개뼈해장국이 제공한 자료로 교체합니다.</p>
+    <p class="ft-copy">© 2026 장성원부대찌개뼈해장국. 제작 시안 — MAKTOOB LAB.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var hdr=document.getElementById('hdr');
+  window.addEventListener('scroll',function(){ hdr.classList.toggle('sc', window.scrollY>4); },{passive:true});
+
+  /* 모바일 메뉴 */
+  var mm=document.getElementById('mmenu'), burger=document.getElementById('burger'), mmClose=document.getElementById('mmClose');
+  function openMenu(){ mm.classList.add('open'); mm.setAttribute('aria-hidden','false'); burger.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+  function closeMenu(){ mm.classList.remove('open'); mm.setAttribute('aria-hidden','true'); burger.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+  burger.addEventListener('click', function(){ mm.classList.contains('open') ? closeMenu() : openMenu(); });
+  mmClose.addEventListener('click', closeMenu);
+  mm.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && mm.classList.contains('open')) closeMenu(); });
+
+  /* 메뉴 필터 */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('.mcard'));
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed', x===c ? 'true':'false'); });
+      var f=c.getAttribute('data-filter');
+      cards.forEach(function(card){ card.hidden = (f!=='all' && card.getAttribute('data-cat')!==f); });
+    });
+  });
+
+  /* 창업 상담 폼 */
+  var form=document.getElementById('contactForm');
+  var msg=document.getElementById('formMsg');
+  var done=document.getElementById('formDone');
+  var code=document.getElementById('formCode');
+  function field(name){ return form.querySelector('[data-f="'+name+'"]'); }
+  function setErr(name, on){ field(name).classList.toggle('err', !!on); }
+
+  function validate(){
+    var ok=true;
+    var name=form.name.value.trim(), phone=form.phone.value.replace(/[^0-9]/g,''), email=form.email.value.trim(), region=form.region.value.trim(), text=form.message.value.trim(), agree=form.agree.checked;
+    if(name.length<1){ setErr('name',true); ok=false; } else setErr('name',false);
+    if(!/^[0-9]{9,11}$/.test(phone)){ setErr('phone',true); ok=false; } else setErr('phone',false);
+    if(email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ setErr('email',true); ok=false; } else setErr('email',false);
+    if(region.length<1){ setErr('region',true); ok=false; } else setErr('region',false);
+    if(text.length<5){ setErr('msg',true); ok=false; } else setErr('msg',false);
+    if(!agree){ setErr('agree',true); ok=false; } else setErr('agree',false);
+    return ok;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    msg.textContent='';
+    if(!validate()){
+      msg.textContent='입력하지 않았거나 형식이 맞지 않는 항목을 확인해 주세요.';
+      var first=form.querySelector('.field.err input, .field.err textarea, .field.err select');
+      if(first) first.focus();
+      return;
+    }
+    var d=new Date();
+    var p=function(n){ return (n<10?'0':'')+n; };
+    var rnd=('' + Math.floor(1000+Math.random()*9000));
+    code.textContent='접수번호 JS-'+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'-'+rnd;
+    form.style.display='none';
+    done.classList.add('on');
+    done.scrollIntoView({block:'center',behavior:'smooth'});
+  });
+
+  /* 실시간 오류 해제 */
+  form.addEventListener('input', function(e){
+    var f=e.target.closest('.field'); if(f) f.classList.remove('err');
+  });
+  form.addEventListener('change', function(e){
+    var f=e.target.closest('.field'); if(f) f.classList.remove('err');
+  });
+})();
+</script>
+</body>
+</html>
