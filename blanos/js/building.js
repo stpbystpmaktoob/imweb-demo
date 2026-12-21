@@ -1,146 +1,245 @@
 /* ============================================================
-   BLANOS — 3층 쇼룸 건물 인터랙션 (index 전용)
-   · 호버/포커스 : 해당 층 조명 + 안내 패널 전환
-   · 클릭/탭    : 0.56초 줌인·페이드 뒤 해당 페이지로 이동
-   · 모바일 탭  : 층 목록을 누르면 선택(조명+요약), 건물 층을 누르면 입장
+   BLANOS — v5 fullscreen 3-storey building entrance (index only)
+   · scene fit      : 이미지 비율(16:9 데스크톱 / 9:16 모바일)을 덮도록 cover 배치,
+                      실측 슬래브 경계를 화면 px 로 환산해 히트박스·라벨 높이를 맞춤
+   · 데스크톱       : 호버 → 해당 층 조명 + 디밍 + 미니 플로팅 바, 클릭 → 줌인 뒤 입장
+   · 모바일(터치)   : 1탭 → 조명 + 미니 안내(선택), 2탭(또는 들어가기) → 줌인 뒤 입장
    ============================================================ */
 (function () {
   'use strict';
 
-  var root = document.getElementById('hb');
+  var root = document.getElementById('v5Hero');
   if (!root) return;
 
-  var stage = root.querySelector('.hb-stage');
-  if (!stage) return;
+  var scene = document.getElementById('v5Scene');
+  var imgD = root.querySelector('.v5-img-d');
+  var imgM = root.querySelector('.v5-img-m');
+  var zones = Array.prototype.slice.call(root.querySelectorAll('.v5-zone'));
+  var labs = Array.prototype.slice.call(root.querySelectorAll('.v5-lab'));
+  var dims = Array.prototype.slice.call(root.querySelectorAll('.v5-dim'));
+  var glows = Array.prototype.slice.call(root.querySelectorAll('.v5-glow'));
+  var menuBtn = document.getElementById('v5MenuBtn');
+  var menu = document.getElementById('v5Menu');
+  var html = document.documentElement;
 
-  var floors = Array.prototype.slice.call(root.querySelectorAll('.hb-floor'));
-  var tags = Array.prototype.slice.call(root.querySelectorAll('.hb-tag'));
-  var dirBtns = Array.prototype.slice.call(root.querySelectorAll('.hb-dir-btn'));
-  var details = Array.prototype.slice.call(root.querySelectorAll('.hb-detail-item'));
-  var glows = Array.prototype.slice.call(root.querySelectorAll('.hb-glow'));
-  var shades = Array.prototype.slice.call(root.querySelectorAll('.hb-shade'));
-  var goBtns = Array.prototype.slice.call(root.querySelectorAll('.hb-go'));
-  var panel = root.querySelector('.hb-panel');
-  function withinPanel(el) { return !!(panel && el && panel.contains(el)); }
-
-  var FLOORS = { '3': { y: '26%' }, '2': { y: '54.5%' }, '1': { y: '79%' } };
-  var selected = stage.getAttribute('data-active') || '3';
-  var preview = null;
-  var entering = false;
-
+  var mqTall = window.matchMedia ? window.matchMedia('(max-width: 600px) and (orientation: portrait) and (max-aspect-ratio: 5/8)') : null;
   var mqMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
   var mqTouch = window.matchMedia ? window.matchMedia('(hover: none), (pointer: coarse)') : null;
-  function reduced() { return !!(mqMotion && mqMotion.matches); }
+
+  var FLOORS = ['3', '2', '1'];
+  var zcenter = { '3': '28.5%', '2': '54%', '1': '79.3%' };
+  var active = null;
+  var locked = null;      /* touch 기기에서 1탭으로 선택된 층 */
+  var entering = false;
+
   function isTouch() { return !!(mqTouch && mqTouch.matches); }
+  function reduced() { return !!(mqMotion && mqMotion.matches); }
 
-  function paint(floor) {
-    if (!FLOORS[floor]) floor = '3';
-    stage.setAttribute('data-active', floor);
-    stage.classList.add('has-active');
-    stage.style.setProperty('--zy', FLOORS[floor].y);
+  /* ---------- fit : cover the hero with the chosen image, map slabs to px ---------- */
+  function fit() {
+    if (!scene) return;
+    var tall = !!(mqTall && mqTall.matches);
+    html.classList.toggle('tall', tall);
 
-    floors.forEach(function (el) { el.classList.toggle('on', el.getAttribute('data-floor') === floor); });
-    tags.forEach(function (el) { el.classList.toggle('on', el.getAttribute('data-floor') === floor); });
-    glows.forEach(function (el) { el.classList.toggle('on', el.classList.contains('f' + floor)); });
-    shades.forEach(function (el) { el.classList.toggle('on', el.classList.contains('f' + floor)); });
-    dirBtns.forEach(function (el) {
-      var on = el.getAttribute('data-floor') === floor;
-      el.classList.toggle('on', on);
-      if (on) el.setAttribute('aria-current', 'true'); else el.removeAttribute('aria-current');
+    var cw = root.clientWidth;
+    var ch = root.clientHeight;
+    if (!cw || !ch) return;
+
+    var img = tall ? imgM : imgD;
+    if (!img) return;
+    var nw = img.naturalWidth || parseInt(img.getAttribute('width'), 10) || (tall ? 756 : 1344);
+    var nh = img.naturalHeight || parseInt(img.getAttribute('height'), 10) || (tall ? 1344 : 756);
+    var ratio = nw / nh;
+
+    var w, h;
+    if (cw / ch > ratio) { w = cw; h = cw / ratio; }
+    else { h = ch; w = ch * ratio; }
+    var left = (cw - w) / 2;
+    var top = (ch - h) / 2;
+
+    scene.style.width = w + 'px';
+    scene.style.height = h + 'px';
+    scene.style.left = left + 'px';
+    scene.style.top = top + 'px';
+
+    var cs = window.getComputedStyle(root);
+    FLOORS.forEach(function (f) {
+      var tp = parseFloat(cs.getPropertyValue('--f' + f + '-t'));
+      var hp = parseFloat(cs.getPropertyValue('--f' + f + '-h'));
+      if (!isFinite(tp) || !isFinite(hp)) return;
+
+      var zt = top + h * tp / 100;
+      var zb = top + h * (tp + hp) / 100;
+      var vt = Math.max(0, zt);
+      var vb = Math.min(ch, zb);
+      root.style.setProperty('--z' + f + 't', vt.toFixed(2) + 'px');
+      root.style.setProperty('--z' + f + 'h', Math.max(0, vb - vt).toFixed(2) + 'px');
+
+      var cy = (zt + zb) / 2;
+      cy = Math.max(70, Math.min(ch - 36, cy));
+      root.style.setProperty('--c' + f, cy.toFixed(1) + 'px');
+
+      zcenter[f] = (tp + hp / 2) + '%';
     });
-    details.forEach(function (el) {
-      if (el.getAttribute('data-floor') === floor) el.removeAttribute('hidden');
-      else el.setAttribute('hidden', '');
-    });
+
+    if (active) root.style.setProperty('--zy', zcenter[active] || '55%');
   }
 
-  function current() { return preview || selected; }
-  function refresh() { paint(current()); }
-  function setPreview(floor) { if (entering || preview === floor) return; preview = floor; refresh(); }
-  function clearPreview(floor) { if (preview === null) return; if (floor && preview !== floor) return; preview = null; refresh(); }
-  function commit(floor) { if (entering) return; preview = null; if (FLOORS[floor]) selected = floor; paint(selected); }
+  /* ---------- paint : light the active floor, dim the rest ---------- */
+  function paint(f) {
+    active = f && zcenter[f] ? f : null;
+    root.classList.toggle('has-active', !!active);
+    if (active) root.setAttribute('data-active', active); else root.removeAttribute('data-active');
 
-  function go(floor, href) {
+    zones.forEach(function (z) { z.classList.toggle('on', z.getAttribute('data-floor') === active); });
+    labs.forEach(function (l) { l.classList.toggle('on', l.getAttribute('data-floor') === active); });
+    dims.forEach(function (d) { d.classList.toggle('on', !!active && d.classList.contains('f' + active)); });
+    glows.forEach(function (g) { g.classList.toggle('on', !!active && g.classList.contains('f' + active)); });
+
+    if (active) root.style.setProperty('--zy', zcenter[active]);
+  }
+
+  /* ---------- enter : zoom into the chosen floor (0.56s) then navigate ---------- */
+  function go(f, href) {
     if (entering || !href) return;
     entering = true;
-    preview = null;
-    paint(floor);
+    locked = null;
+    paint(f);
     if (reduced()) { window.location.href = href; return; }
-    stage.classList.add('is-entering');
-    root.classList.add('is-leaving');
+    root.classList.add('is-entering', 'is-leaving');
     window.setTimeout(function () { window.location.href = href; }, 560);
   }
 
-  function followLink(e, floor, anchor) {
+  function follow(e, f, a) {
     if (entering) { e.preventDefault(); return; }
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button > 0) return;
-    var href = anchor.getAttribute('href');
+    var href = a.getAttribute('href');
     if (!href) return;
     e.preventDefault();
-    go(floor, href);
+    go(f, href);
   }
 
-  /* 건물 층 + 층 라벨 : 호버/포커스 시 미리보기, 클릭/탭 시 입장 */
-  floors.concat(tags).forEach(function (el) {
-    var f = el.getAttribute('data-floor');
-    el.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'touch') setPreview(f); });
-    el.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'touch') clearPreview(f); });
-    el.addEventListener('focus', function () { setPreview(f); });
-    el.addEventListener('blur', function () { clearPreview(f); });
-    el.addEventListener('click', function (e) { followLink(e, f, el); });
+  /* ---------- floor zones (full-width hitboxes on the slabs) ---------- */
+  zones.forEach(function (zone) {
+    var f = zone.getAttribute('data-floor');
+    var hit = zone.querySelector('.v5-hit');
+
+    zone.addEventListener('pointerenter', function (e) {
+      if (e.pointerType === 'touch' || isTouch() || entering) return;
+      paint(f);
+    });
+    zone.addEventListener('pointerleave', function (e) {
+      if (e.pointerType === 'touch' || isTouch() || locked !== null || entering) return;
+      if (active === f) paint(null);
+    });
+    zone.addEventListener('focusin', function () {
+      if (isTouch() || entering) return;
+      paint(f);
+    });
+    zone.addEventListener('focusout', function (e) {
+      if (isTouch() || entering) return;
+      if (e.relatedTarget && zone.contains(e.relatedTarget)) return;
+      if (locked === null && active === f) paint(null);
+    });
+
+    if (hit) {
+      hit.addEventListener('click', function (e) {
+        if (entering) { e.preventDefault(); return; }
+        if (isTouch() && locked !== f) { e.preventDefault(); locked = f; paint(f); return; }
+        follow(e, f, hit);
+      });
+    }
+    Array.prototype.slice.call(zone.querySelectorAll('a[data-enter]')).forEach(function (a) {
+      if (a === hit) return;
+      a.addEventListener('click', function (e) { follow(e, f, a); });
+    });
   });
 
-  /* 층 목록 : 데스크톱은 호버로 조명·안내가 바뀌고 클릭 시 입장, 터치 기기는 선택 후 [들어가기] 버튼으로 입장.
-     호버한 층은 포인터가 패널 밖으로 나가면 선택 상태로 남는다(안내를 보고 버튼을 누르러 가도 유지). */
-  dirBtns.forEach(function (btn) {
-    var f = btn.getAttribute('data-floor');
-    btn.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'touch') setPreview(f); });
-    btn.addEventListener('pointerleave', function (e) {
-      if (e.pointerType === 'touch') return;
-      if (withinPanel(e.relatedTarget)) return;
-      commit(f);
+  /* ---------- quiet floating floor labels ---------- */
+  labs.forEach(function (lab) {
+    var f = lab.getAttribute('data-floor');
+    lab.addEventListener('pointerenter', function (e) {
+      if (e.pointerType === 'touch' || isTouch() || entering) return;
+      paint(f);
     });
-    btn.addEventListener('focus', function () { setPreview(f); });
-    btn.addEventListener('blur', function (e) {
-      if (withinPanel(e.relatedTarget)) return;
-      clearPreview(f);
+    lab.addEventListener('pointerleave', function (e) {
+      if (e.pointerType === 'touch' || isTouch() || locked !== null || entering) return;
+      if (active === f) paint(null);
     });
-    btn.addEventListener('click', function (e) {
-      if (isTouch() && !entering) {
-        e.preventDefault();
-        preview = null;
-        selected = f;
-        paint(f);
-        return;
-      }
-      followLink(e, f, btn);
+    lab.addEventListener('click', function (e) {
+      if (entering) { e.preventDefault(); return; }
+      if (isTouch() && locked !== f) { e.preventDefault(); locked = f; paint(f); return; }
+      follow(e, f, lab);
     });
   });
 
-  if (panel) {
-    panel.addEventListener('pointerleave', function (e) {
-      if (e.pointerType === 'touch') return;
-      if (preview !== null) commit(preview);
+  /* ---------- overlay menu ---------- */
+  function menuOpen() { return !!(menu && !menu.hidden); }
+  function openMenu() {
+    if (!menu || !menuBtn) return;
+    menu.hidden = false;
+    root.classList.add('menu-open');
+    document.body.classList.add('lock');
+    menuBtn.setAttribute('aria-expanded', 'true');
+    menuBtn.setAttribute('aria-label', '메뉴 닫기');
+    window.requestAnimationFrame(function () { menu.classList.add('open'); });
+  }
+  function closeMenu() {
+    if (!menu || !menuBtn || menu.hidden) return;
+    menu.classList.remove('open');
+    root.classList.remove('menu-open');
+    document.body.classList.remove('lock');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', '메뉴 열기');
+    window.setTimeout(function () { if (menu && !menu.classList.contains('open')) menu.hidden = true; }, 320);
+  }
+  if (menuBtn && menu) {
+    menuBtn.addEventListener('click', function () { menuOpen() ? closeMenu() : openMenu(); });
+    Array.prototype.slice.call(menu.querySelectorAll('a')).forEach(function (a) {
+      a.addEventListener('click', function () { closeMenu(); });
     });
   }
-
-  /* 안내 패널의 [들어가기] 버튼 : 줌인 뒤 입장 */
-  goBtns.forEach(function (btn) {
-    var f = btn.getAttribute('data-floor');
-    btn.addEventListener('click', function (e) { followLink(e, f, btn); });
-  });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && preview !== null) { preview = null; refresh(); }
+    if (e.key !== 'Escape') return;
+    if (menuOpen()) { closeMenu(); return; }
+    if (active !== null || locked !== null) { locked = null; paint(null); }
   });
+
+  /* ---------- keep fitted on resize / rotation / image load ---------- */
+  var raf = 0;
+  function onResize() {
+    if (raf) return;
+    raf = window.requestAnimationFrame(function () { raf = 0; fit(); });
+  }
+  window.addEventListener('resize', onResize);
+  window.addEventListener('orientationchange', onResize);
+  window.addEventListener('load', fit);
+  [imgD, imgM].forEach(function (im) {
+    if (!im) return;
+    im.addEventListener('load', fit);
+    if (im.decode) im.decode().then(fit).catch(function () {});
+  });
+  if (mqTall) {
+    if (mqTall.addEventListener) mqTall.addEventListener('change', fit);
+    else if (mqTall.addListener) mqTall.addListener(fit);
+  }
 
   window.addEventListener('pageshow', function (e) {
     if (!e.persisted) return;
-    entering = false; preview = null;
-    stage.classList.remove('is-entering');
-    root.classList.remove('is-leaving');
-    refresh();
+    entering = false;
+    locked = null;
+    root.classList.remove('is-entering', 'is-leaving', 'menu-open');
+    if (menu) { menu.classList.remove('open'); menu.hidden = true; }
+    document.body.classList.remove('lock');
+    if (menuBtn) {
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.setAttribute('aria-label', '메뉴 열기');
+    }
+    fit();
+    paint(null);
   });
 
-  refresh();
+  fit();
+  paint(null);
 })();
