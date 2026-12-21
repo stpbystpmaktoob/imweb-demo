@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하나여행사 부산 | 국내·해외 여행 상품 예약 · 하나투어 상담</title>
+<meta name="description" content="하나여행사 부산 — 부산에서 출발하는 국내 당일여행, 숙박여행, 단체·단독여행, 해외여행 상품을 상담하고 예약하세요. 출발일·탑승지 선택과 결제까지 한 번에.">
+<style>
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/Pretendard-ExtraBold.woff2") format("woff2");font-weight:800;font-display:swap}
+
+:root{
+  --bg:#FBF9F3; --paper:#FFFFFF; --wash:#E9F3F1; --sand:#F3E8D5;
+  --ink:#0F2B35; --ink2:#2B4A54; --muted:#6A828A;
+  --line:#E6E1D5; --line2:#CCD8D3;
+  --accent:#0E7C86; --accent-d:#0A5E66; --accent-soft:#DFF0F0;
+  --r-card:18px; --r-btn:12px; --r-in:10px;
+  --wrap:1280px; --hdr:80px;
+  --shadow:0 14px 34px rgba(15,43,53,.12);
+  --ease:cubic-bezier(.22,.8,.3,1);
+  --font:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);font-size:15px;line-height:1.62;letter-spacing:-.012em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+input,select,textarea{font-family:inherit}
+ul,ol{list-style:none}
+h1,h2,h3,p,li,span,td,th,button,a,label,dt,dd{word-break:keep-all}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:10px 14px;z-index:200}
+.skip:focus{left:8px;top:8px}
+section[id]{scroll-margin-top:96px}
+
+/* ── header ── */
+.hdr{position:sticky;top:0;z-index:60;height:var(--hdr);background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.hdr-in{height:100%;display:flex;align-items:center;gap:26px}
+.logo{display:flex;flex-direction:column;justify-content:center;line-height:1.1;flex:none}
+.logo b{font-size:21px;font-weight:800;letter-spacing:-.045em;color:var(--ink)}
+.logo b span{color:var(--accent)}
+.logo small{font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.01em;margin-top:3px}
+.gnb{display:flex;align-items:center;gap:24px;margin-left:10px}
+.gnb a{font-size:14.5px;font-weight:600;color:var(--ink2);padding:6px 0;position:relative;white-space:nowrap}
+.gnb a:hover,.gnb a.is-on{color:var(--ink)}
+.gnb a.is-on::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--accent)}
+.hdr-right{margin-left:auto;display:flex;align-items:center;gap:12px;flex:none}
+.hdr-tel{text-align:right;line-height:1.2}
+.hdr-tel small{display:block;font-size:10.5px;color:var(--muted);font-weight:600}
+.hdr-tel b{font-size:16px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:48px;padding:0 22px;border-radius:var(--r-btn);border:1px solid transparent;font-size:15px;font-weight:700;letter-spacing:-.01em;transition:background .15s ease,border-color .15s ease,color .15s ease;white-space:nowrap}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:var(--accent-d)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:#0A1F27}
+.btn-line{background:#fff;color:var(--ink);border-color:var(--line2)}
+.btn-line:hover{border-color:var(--ink)}
+.btn-sm{height:42px;padding:0 16px;font-size:14px}
+.btn-full{width:100%}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line2);border-radius:var(--r-btn);background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger i{display:block;width:18px;height:1.6px;background:var(--ink);border-radius:2px;transition:transform .2s ease,opacity .2s ease}
+.burger.on i:nth-child(1){transform:translateY(6.6px) rotate(45deg)}
+.burger.on i:nth-child(2){opacity:0}
+.burger.on i:nth-child(3){transform:translateY(-6.6px) rotate(-45deg)}
+
+.mnav{position:fixed;inset:var(--hdr) 0 0 0;background:var(--ink);color:#fff;z-index:55;padding:22px 22px 34px;overflow-y:auto;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s ease,transform .2s ease,visibility .2s}
+.mnav.open{opacity:1;visibility:visible;transform:none}
+.mnav h4{font-size:11.5px;font-weight:700;color:rgba(255,255,255,.55);letter-spacing:.05em;margin:16px 0 4px}
+.mnav a.mlink-a,.mnav button.mlink{display:flex;width:100%;justify-content:space-between;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.16);padding:14px 2px;font-size:16px;font-weight:700;color:#fff}
+.mnav a.mlink-a::after,.mnav button.mlink::after{content:"→";font-size:13px;color:rgba(255,255,255,.5);font-weight:500}
+.mnav .mnote{margin-top:18px;font-size:12.5px;color:rgba(255,255,255,.55);line-height:1.7}
+.mnav .mcta{display:flex;gap:8px;margin-top:18px}
+.mnav .mcta .btn{flex:1;height:50px;font-size:15px}
+.mnav .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.32)}
+
+/* ── hero carousel ── */
+.hero{position:relative;background:#0B2630;color:#fff;overflow:hidden}
+.slides{position:relative;height:566px}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s;isolation:isolate}
+.slide.is-on{opacity:1;visibility:visible}
+.slide-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.slide::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,32,40,.20) 0%,rgba(8,32,40,.46) 45%,rgba(8,32,40,.86) 100%)}
+.slide-in{height:100%;display:flex;flex-direction:column;justify-content:center;padding-bottom:64px}
+.slide .eyebrow{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:rgba(255,255,255,.88);letter-spacing:.01em;margin-bottom:14px}
+.slide .eyebrow::before{content:"";width:22px;height:2px;background:#8ED7D8}
+.slide h1{font-size:clamp(32px,4vw,54px);font-weight:800;line-height:1.16;letter-spacing:-.045em;max-width:760px;text-shadow:0 2px 22px rgba(0,0,0,.18)}
+.slide .lead{margin-top:16px;font-size:17px;line-height:1.66;font-weight:500;color:rgba(255,255,255,.9);max-width:600px}
+.slide .cta-row{margin-top:26px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.slide .cta-row .btn{height:52px;padding:0 26px;font-size:16px;border-radius:var(--r-btn)}
+.slide .cta-link{font-size:14px;font-weight:600;color:#fff;border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:2px}
+.slide .cta-link:hover{border-color:#fff;color:#D9F3F3}
+.hero-ctrl{position:absolute;left:50%;bottom:82px;transform:translateX(-50%);width:min(var(--wrap),100% - 48px);display:flex;align-items:center;justify-content:space-between;z-index:4}
+.dots{display:flex;gap:8px;align-items:center}
+.dot{width:30px;height:4px;border-radius:2px;border:0;background:rgba(255,255,255,.38);padding:0;transition:background .2s ease}
+.dot.is-on{background:#fff}
+.arrows{display:flex;gap:8px}
+.arrows button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(10,30,38,.28);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px)}
+.arrows button:hover{background:rgba(255,255,255,.2)}
+
+/* ── overlapping category cards ── */
+.cats{position:relative;z-index:5;margin-top:-52px}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden;text-align:left;padding:0;box-shadow:var(--shadow);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.cat:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,43,53,.17)}
+.cat .cimg{position:relative;height:112px;overflow:hidden;background:#dfe8e6}
+.cat .cimg img{width:100%;height:100%;object-fit:cover;transition:transform .45s var(--ease)}
+.cat:hover .cimg img{transform:scale(1.05)}
+.cat .cbody{padding:13px 16px 15px;display:flex;align-items:center;gap:10px}
+.cat .cbody div{flex:1;min-width:0}
+.cat .cbody b{display:block;font-size:16.5px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.cat .cbody span{display:block;font-size:12.5px;color:var(--muted);font-weight:500;margin-top:1px}
+.cat .cbody i{font-style:normal;flex:none;width:32px;height:32px;border-radius:50%;background:var(--accent-soft);color:var(--accent-d);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800}
+
+/* ── sections ── */
+.sec{padding:76px 0}
+.sec.wash{background:var(--wash)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:26px}
+.sec-head h2{font-size:clamp(25px,2.7vw,34px);font-weight:800;letter-spacing:-.04em;line-height:1.24;color:var(--ink)}
+.sec-head p{margin-top:7px;font-size:15px;color:var(--muted);max-width:640px}
+
+/* tabs */
+.tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin-bottom:24px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;background:none;border:0;padding:2px 2px 13px;font-size:15px;font-weight:700;color:var(--muted);position:relative;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.tab span{font-size:12.5px;font-weight:600;color:#93A6AB}
+.tab:hover{color:var(--ink)}
+.tab.is-on{color:var(--ink)}
+.tab.is-on::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2.5px;background:var(--accent);border-radius:2px}
+.tab.is-on span{color:var(--accent-d)}
+
+/* product cards */
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s var(--ease),box-shadow .25s var(--ease);min-width:0}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,43,53,.11)}
+.pcard[hidden]{display:none}
+.pmedia{position:relative;aspect-ratio:16/11;overflow:hidden;background:#e7efee}
+.pmedia img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.pcard:hover .pmedia img{transform:scale(1.05)}
+.ptag{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.95);color:var(--accent-d);font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:7px}
+.pbody{padding:15px 16px 16px;display:flex;flex-direction:column;flex:1}
+.ploc{font-size:12.5px;font-weight:600;color:var(--accent-d)}
+.pbody h3{margin-top:4px;font-size:17px;font-weight:800;letter-spacing:-.035em;line-height:1.35;color:var(--ink);min-height:46px}
+.pmeta{font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:6px}
+.pprice{margin-top:10px;font-size:21px;font-weight:800;letter-spacing:-.035em;color:var(--ink);font-variant-numeric:tabular-nums}
+.pprice small{font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:3px}
+.pbody .btn{margin-top:13px;height:44px;font-size:14px;width:100%;border-radius:10px;background:var(--accent-soft);border:1px solid transparent;color:var(--accent-d)}
+.pbody .btn:hover{background:var(--accent);color:#fff}
+.note{font-size:12.5px;color:var(--muted);line-height:1.65;margin-top:16px}
+.empty-filter{display:none;padding:40px 0;text-align:center;color:var(--muted);font-size:14.5px}
+.empty-filter.on{display:block}
+
+/* booking */
+.bk-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;align-items:start}
+.bk-panel{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);padding:8px 26px 24px}
+.bk-block{padding:18px 0;border-bottom:1px solid var(--line)}
+.bk-block:last-child{border-bottom:0;padding-bottom:4px}
+.bk-label{display:flex;align-items:center;gap:9px;font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:10px}
+.bk-label em{font-style:normal;width:20px;height:20px;border-radius:50%;background:var(--accent-soft);color:var(--accent-d);font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.bk-select{width:100%;height:50px;border:1px solid var(--line2);border-radius:var(--r-in);padding:0 14px;font-size:15px;font-weight:600;color:var(--ink);background:#fff;outline:none}
+.bk-select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(14,124,134,.13)}
+.date-chips{display:flex;flex-wrap:wrap;gap:8px}
+.dchip{height:42px;padding:0 15px;border-radius:10px;border:1px solid var(--line2);background:#fff;font-size:13.5px;font-weight:600;color:var(--ink2);font-variant-numeric:tabular-nums}
+.dchip:hover{border-color:var(--accent)}
+.dchip.is-on{background:var(--ink);border-color:var(--ink);color:#fff}
+.board-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.board{display:flex;flex-direction:column;gap:2px;text-align:left;border:1px solid var(--line2);border-radius:12px;background:#fff;padding:11px 13px;min-width:0}
+.board:hover{border-color:var(--accent)}
+.board b{font-size:14.5px;font-weight:700;color:var(--ink)}
+.board span{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.board.is-on{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.board.is-on b{color:var(--accent-d)}
+.cnt-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cnt{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.cnt b{display:block;font-size:14px;font-weight:700;color:var(--ink)}
+.cnt small{display:block;font-size:12px;color:var(--muted);margin-top:1px}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--line2);border-radius:9px;height:38px;overflow:hidden;flex:none;background:#fff}
+.stepper button{width:34px;height:36px;border:0;background:#fff;font-size:18px;line-height:1;color:var(--ink);font-weight:600}
+.stepper button:hover{background:var(--accent-soft);color:var(--accent-d)}
+.stepper output{width:34px;text-align:center;font-size:14.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;border-left:1px solid var(--line);border-right:1px solid var(--line);height:36px;line-height:36px}
+.pay-row{display:flex;flex-wrap:wrap;gap:8px}
+.pay{display:inline-flex;align-items:center;gap:7px;height:42px;padding:0 14px;border:1px solid var(--line2);border-radius:10px;font-size:13.5px;font-weight:600;color:var(--ink2);cursor:pointer;background:#fff}
+.pay input{accent-color:var(--accent);margin:0}
+.pay.is-on,.pay:has(input:checked){border-color:var(--accent);background:var(--accent-soft);color:var(--accent-d)}
+.bk-hint{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.55}
+
+.bk-sum{background:var(--ink);color:#fff;border-radius:var(--r-card);padding:26px 24px 22px;position:sticky;top:100px}
+.bk-sum .st{font-size:13px;font-weight:700;color:rgba(255,255,255,.62);letter-spacing:.01em;margin-bottom:12px}
+.bk-sum h3{font-size:21px;font-weight:800;letter-spacing:-.035em;line-height:1.3}
+.bk-sum .ssub{font-size:13px;color:rgba(255,255,255,.66);margin-top:4px}
+.bk-sum dl{margin-top:18px;border-top:1px solid rgba(255,255,255,.18)}
+.bk-sum dl > div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:13.5px;color:rgba(255,255,255,.72)}
+.bk-sum dl > div dd{color:#fff;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.bk-sum .total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px}
+.bk-sum .total span{font-size:14px;font-weight:700;color:rgba(255,255,255,.8)}
+.bk-sum .total b{font-size:29px;font-weight:800;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.bk-sum .paynote{font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.62);margin-top:8px}
+.bk-sum .btn{margin-top:16px;height:52px;font-size:16px}
+.bk-sum .fine{margin-top:10px;font-size:11.5px;color:rgba(255,255,255,.5);text-align:center;line-height:1.5}
+
+/* guide */
+.guide-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+.guide-grid li{padding:20px 20px 22px;border-right:1px solid var(--line)}
+.guide-grid li:first-child{padding-left:0}
+.guide-grid li:last-child{border-right:0}
+.guide-grid b{display:block;font-size:12.5px;font-weight:800;color:var(--accent);letter-spacing:.03em}
+.guide-grid strong{display:block;margin-top:7px;font-size:16.5px;font-weight:800;letter-spacing:-.03em}
+.guide-grid p{margin-top:5px;font-size:13.5px;color:var(--muted);line-height:1.62}
+.guide-note{margin-top:18px;font-size:13px;color:var(--muted);line-height:1.7;max-width:900px}
+
+/* faq */
+.faq{max-width:920px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 2px;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:20px;font-weight:400;color:var(--muted);flex:none;transition:transform .2s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 2px 17px;font-size:14px;color:var(--ink2);line-height:1.74;max-width:820px}
+
+/* cta band */
+.cta-band{background:var(--ink);color:#fff;border-radius:22px;padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap}
+.cta-band h2{font-size:clamp(22px,2.3vw,30px);font-weight:800;letter-spacing:-.04em;line-height:1.25}
+.cta-band p{margin-top:7px;font-size:14.5px;color:rgba(255,255,255,.7)}
+.cta-band .btn{flex:none;height:50px}
+
+/* footer */
+.ftr{background:#0C252D;color:rgba(255,255,255,.7);padding:46px 0 30px;font-size:13px;line-height:1.75;margin-top:76px}
+.ftr-top{display:flex;justify-content:space-between;align-items:flex-start;gap:28px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.14)}
+.ftr .flogo{font-size:20px;font-weight:800;color:#fff;letter-spacing:-.04em}
+.ftr .ftag{font-size:12.5px;color:rgba(255,255,255,.6);margin-top:3px}
+.ftr nav{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px}
+.ftr nav a:hover{color:#fff}
+.ftr-info{margin-top:18px;font-size:12.5px;color:rgba(255,255,255,.58);line-height:1.85}
+.ftr-info b{color:rgba(255,255,255,.82);font-weight:600}
+.ftr .legal{margin-top:14px;font-size:11.5px;color:rgba(255,255,255,.42);line-height:1.7}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.modal-bg{position:absolute;inset:0;background:rgba(8,26,33,.62);backdrop-filter:blur(3px)}
+.modal-card{position:relative;background:#fff;border-radius:20px;width:min(520px,100%);max-height:92vh;overflow-y:auto;padding:28px 26px 24px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-card h3{font-size:21px;font-weight:800;letter-spacing:-.035em}
+.modal-card .msub{font-size:13.5px;color:var(--muted);margin-top:6px;line-height:1.6}
+.modal-close{position:absolute;right:14px;top:14px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);background:#fff;font-size:17px;color:var(--ink2)}
+.msum{background:var(--wash);border-radius:12px;padding:14px 16px;margin-top:16px;font-size:13.5px;line-height:1.7;color:var(--ink2)}
+.msum b{color:var(--ink);font-weight:800}
+.mform .field{display:flex;flex-direction:column;margin-top:13px}
+.mform .field label{font-size:13px;font-weight:600;color:var(--ink2);margin-bottom:6px}
+.mform .field label i{font-style:normal;color:var(--accent);margin-left:2px}
+.mform .field input,.mform .field textarea{width:100%;height:46px;border:1px solid var(--line2);border-radius:var(--r-in);padding:0 12px;font-size:14.5px;color:var(--ink);outline:none;background:#fff}
+.mform .field textarea{height:76px;padding:10px 12px;resize:vertical;line-height:1.55}
+.mform .field input:focus,.mform .field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(14,124,134,.13)}
+.mform .field.err input,.mform .field.err textarea{border-color:#B3261E}
+.mform .emsg{display:none;font-size:12px;color:#B3261E;margin-top:4px}
+.mform .field.err .emsg{display:block}
+.mform .agree{display:flex;align-items:flex-start;gap:9px;font-size:13px;color:var(--ink2);line-height:1.5;margin:14px 0 4px}
+.mform .agree input{width:17px;height:17px;margin-top:2px;accent-color:var(--accent);flex:none}
+.mform .agree.err{color:#B3261E}
+.mform .btn{width:100%;height:52px;margin-top:14px}
+.mdone{display:none;text-align:center;padding:8px 0 2px}
+.mdone.on{display:block}
+.mdone .tick{width:46px;height:46px;border-radius:50%;background:var(--accent-soft);color:var(--accent-d);font-size:21px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.mdone h4{font-size:20px;font-weight:800;letter-spacing:-.03em}
+.mdone p{font-size:14px;color:var(--ink2);margin-top:8px;line-height:1.7}
+.mdone .code{display:inline-block;margin-top:12px;padding:8px 13px;background:var(--wash);border-radius:9px;font-size:15px;font-weight:800;color:var(--accent-d);font-variant-numeric:tabular-nums}
+.mdone .btn{margin-top:18px}
+
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,14px);background:var(--ink);color:#fff;font-size:13.5px;font-weight:600;padding:11px 18px;border-radius:10px;z-index:140;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;box-shadow:0 10px 26px rgba(0,0,0,.24);white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1160px){
+  .gnb{display:none}
+  .burger{display:inline-flex}
+  .pgrid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:980px){
+  .bk-grid{grid-template-columns:1fr}
+  .bk-sum{position:static}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .guide-grid{grid-template-columns:repeat(2,1fr)}
+  .guide-grid li:nth-child(2){border-right:0}
+  .guide-grid li:nth-child(3){padding-left:0}
+  .guide-grid li:nth-child(1),.guide-grid li:nth-child(2){border-bottom:1px solid var(--line)}
+  .board-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  :root{--hdr:66px}
+  .wrap{width:calc(100% - 32px)}
+  .logo b{font-size:19px}
+  .logo small{font-size:10px}
+  .hdr-tel{display:none}
+  .sec{padding:54px 0}
+  .slides{height:540px}
+  .slide-in{padding-bottom:90px;justify-content:flex-end;padding-bottom:120px}
+  .slide .lead{font-size:15px}
+  .slide .cta-row{margin-top:20px}
+  .hero-ctrl{bottom:78px}
+  .cats{margin-top:-46px}
+  .cat-grid{gap:10px}
+  .cat .cimg{height:86px}
+  .cat .cbody{padding:10px 12px 12px;gap:8px}
+  .cat .cbody b{font-size:14.5px}
+  .cat .cbody span{font-size:11.5px}
+  .cat .cbody i{width:26px;height:26px;font-size:12px}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:8px}
+  .pgrid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .pbody{padding:12px 12px 13px}
+  .pbody h3{font-size:15px;min-height:41px}
+  .pprice{font-size:18px}
+  .pbody .btn{height:42px;font-size:13px}
+  .tabs{gap:18px}
+  .bk-panel{padding:4px 16px 18px}
+  .board-grid{grid-template-columns:1fr}
+  .cnt-grid{grid-template-columns:1fr}
+  .cta-band{padding:26px 22px}
+  .guide-grid{grid-template-columns:1fr}
+  .guide-grid li{border-right:0;border-bottom:1px solid var(--line);padding:15px 0}
+  .guide-grid li:first-child{padding-left:0}
+  .guide-grid li:last-child{border-bottom:0}
+  .ftr-top{flex-direction:column;gap:14px}
+  .ftr{margin-top:54px}
+  .toast{bottom:20px}
+}
+@media (max-width:400px){
+  .pgrid{gap:10px}
+  .pbody h3{font-size:14px}
+  .ptag{font-size:10.5px;padding:3px 7px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#top" aria-label="하나여행사 부산 홈"><b>하나여행사 <span>부산</span></b><small>하나투어 여행상품 예약 · 상담</small></a>
+    <nav class="gnb" id="gnb" aria-label="주요 메뉴">
+      <a href="#products" data-cat="day">국내 당일여행</a>
+      <a href="#products" data-cat="stay">숙박여행</a>
+      <a href="#products" data-cat="group">단체·단독여행</a>
+      <a href="#products" data-cat="overseas">해외여행</a>
+      <a href="#booking">예약 안내</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="hdr-right">
+      <div class="hdr-tel"><small>전화 상담 (시안 예시)</small><b>000-0000-0000</b></div>
+      <a class="btn btn-accent btn-sm" href="#booking">예약 문의</a>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <h4>여행 카테고리</h4>
+  <button class="mlink" type="button" data-mcat="day">국내 당일여행</button>
+  <button class="mlink" type="button" data-mcat="stay">숙박여행</button>
+  <button class="mlink" type="button" data-mcat="group">단체·단독여행</button>
+  <button class="mlink" type="button" data-mcat="overseas">해외여행</button>
+  <h4>이용 안내</h4>
+  <a class="mlink-a" href="#booking">예약 · 결제 안내</a>
+  <a class="mlink-a" href="#guide">운영 · 관리 안내</a>
+  <a class="mlink-a" href="#faq">자주 묻는 질문</a>
+  <p class="mnote">전화 상담 000-0000-0000 (시안 예시)<br>평일 09:00~18:00 · 주말 예약 문의 가능</p>
+  <div class="mcta">
+    <a class="btn btn-line" href="#products" data-mclose>상품 보기</a>
+    <a class="btn btn-accent" href="#booking" data-mclose>예약 문의</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- HERO CAROUSEL -->
+<section class="hero" id="top" aria-label="하나여행사 부산 여행 소개">
+  <div class="slides" id="slides">
+    <article class="slide is-on" data-cat="all">
+      <img class="slide-bg" src="img/hero-busan.jpg" alt="부산 해운대 해변과 광안대교의 노을" fetchpriority="high">
+      <div class="wrap slide-in">
+        <p class="eyebrow">부산 출발 · 국내·해외 여행</p>
+        <h1>가고 싶은 곳을,<br>예약까지 한 번에</h1>
+        <p class="lead">부산에서 출발하는 당일여행부터 숙박·단체·해외여행까지. 하나투어 상품을 부산에서 상담하고 예약하세요.</p>
+        <div class="cta-row">
+          <a class="btn btn-accent" href="#products">여행 상품 보기</a>
+          <a class="cta-link" href="#booking">출발일·탑승지 선택해 보기 →</a>
+        </div>
+      </div>
+    </article>
+    <article class="slide" data-cat="stay">
+      <img class="slide-bg" src="img/cat-stay.jpg" alt="바다가 보이는 숙소 테라스" loading="lazy">
+      <div class="wrap slide-in">
+        <p class="eyebrow">국내 숙박여행</p>
+        <h1>바다 앞 숙소에서,<br>하루가 길어지는 여행</h1>
+        <p class="lead">통영 디너크루즈, 제주 3박 4일까지. 부산에서 출발하는 숙박 상품을 한눈에 비교하세요.</p>
+        <div class="cta-row">
+          <a class="btn btn-accent" href="#products" data-herocat="stay">숙박여행 보기</a>
+        </div>
+      </div>
+    </article>
+    <article class="slide" data-cat="overseas">
+      <img class="slide-bg" src="img/cat-overseas.jpg" alt="구름 위 비행기 날개" loading="lazy">
+      <div class="wrap slide-in">
+        <p class="eyebrow">해외여행</p>
+        <h1>비행기표부터 일정까지,<br>한 번에 상담</h1>
+        <p class="lead">오사카 2박 3일 등 인기 해외 상품을 부산에서 직접 상담하고 예약합니다.</p>
+        <div class="cta-row">
+          <a class="btn btn-accent" href="#products" data-herocat="overseas">해외여행 보기</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="hero-ctrl">
+    <div class="dots" id="dots" role="tablist" aria-label="히어로 슬라이드 선택"></div>
+    <div class="arrows">
+      <button type="button" id="prevSlide" aria-label="이전 슬라이드">←</button>
+      <button type="button" id="nextSlide" aria-label="다음 슬라이드">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORY CARDS -->
+<section class="cats wrap" aria-label="여행 카테고리">
+  <div class="cat-grid">
+    <button class="cat" type="button" data-cat="day">
+      <span class="cimg"><img src="img/cat-day.jpg" alt="관광 버스와 가을 산길" loading="lazy"></span>
+      <span class="cbody"><div><b>국내 당일여행</b><span>경주 · 부산 · 설악 등 당일 코스</span></div><i>→</i></span>
+    </button>
+    <button class="cat" type="button" data-cat="stay">
+      <span class="cimg"><img src="img/cat-stay.jpg" alt="바다가 보이는 숙소" loading="lazy"></span>
+      <span class="cbody"><div><b>숙박여행</b><span>통영 · 제주 · 여수 1박~3박</span></div><i>→</i></span>
+    </button>
+    <button class="cat" type="button" data-cat="group">
+      <span class="cimg"><img src="img/cat-group.jpg" alt="함께 걷는 여행자들" loading="lazy"></span>
+      <span class="cbody"><div><b>단체·단독여행</b><span>기업 워크숍 · 가족·모임 단독</span></div><i>→</i></span>
+    </button>
+    <button class="cat" type="button" data-cat="overseas">
+      <span class="cimg"><img src="img/cat-overseas.jpg" alt="구름 위 비행기 날개" loading="lazy"></span>
+      <span class="cbody"><div><b>해외여행</b><span>오사카 · 후쿠오카 · 다낭</span></div><i>→</i></span>
+    </button>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="sec" id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>부산 출발 추천 여행 상품</h2>
+        <p>출발일과 탑승지를 고르면 금액이 바로 계산됩니다. 상품을 누르면 예약 화면으로 이어집니다.</p>
+      </div>
+    </div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="여행 카테고리">
+      <button class="tab is-on" type="button" data-cat="all">전체 <span>8</span></button>
+      <button class="tab" type="button" data-cat="day">당일여행 <span>4</span></button>
+      <button class="tab" type="button" data-cat="stay">숙박여행 <span>2</span></button>
+      <button class="tab" type="button" data-cat="group">단체·단독 <span>1</span></button>
+      <button class="tab" type="button" data-cat="overseas">해외여행 <span>1</span></button>
+    </div>
+    <div class="pgrid" id="pGrid">
+      <article class="pcard" data-cat="day" data-pid="gyeongju">
+        <div class="pmedia"><img src="img/p-gyeongju.jpg" alt="경주 첨성대와 한옥" loading="lazy"><span class="ptag">출발확정</span></div>
+        <div class="pbody">
+          <p class="ploc">경북 경주 · 당일</p>
+          <h3>경주 주말 당일투어</h3>
+          <p class="pmeta">매주 일요일 출발 · 부산역/서면/해운대 탑승</p>
+          <p class="pprice">89,000<small>원~ / 1인</small></p>
+          <button class="btn" type="button" data-book="gyeongju">이 상품 예약하기</button>
+        </div>
+      </article>
+      <article class="pcard" data-cat="stay" data-pid="tongyeong">
+        <div class="pmedia"><img src="img/p-tongyeong.jpg" alt="통영 케이블카와 바다" loading="lazy"><span class="ptag">소수정예</span></div>
+        <div class="pbody">
+          <p class="ploc">경남 통영 · 1박 2일</p>
+          <h3>통영 디너크루즈 1박 2일</h3>
+          <p class="pmeta">일요일 출발 · 케이블카·디너크루즈 포함</p>
+          <p class="pprice">199,000<small>원~ / 1인</small></p>
+          <button class="btn" type="button" data-book="tongyeong">이 상품 예약하기</button>
+        </div>
+      </article>
+      <article class="pcard" data-cat="day" data-pid="busan-night">
+        <div class="pmedia"><img src="img/p-busan-night.jpg" alt="광안대교 야경" loading="lazy"><span class="ptag">인기</span></div>
+        <div class="pbody">
+          <p class="ploc">부산 · 당일 야간</p>
+          <h3>부산 야경 버스투어</h3>
+          <p class="pmeta">매주 토요일 출발 · 광안리·해운대 야경</p>
+          <p class="pprice">49,000<small>원~ / 1인</small></p>
+          <button class="btn" type="button" data-book="busan-night">이 상품 예약하기</button>
+        </div>
+      </article>
+      <article class="pcard" data-cat="stay" data-pid="jeju">
+        <div class="pmedia"><img src="img/p-jeju.jpg" alt="제주 성산일출봉과 유채꽃" loading="lazy"><span class="ptag">출발확정</span></div>
+        <div class="pbody">
+          <p class="ploc">제주 · 3박 4일</p>
+          <h3>제주 3박 4일 자유여행</h3>
+          <p class="pmeta">매주 수요일 부산 출발 · 왕복 항공+숙소</p>
+          <p class="pprice">529,000<small>원~ / 1인</small></p>
+          <button class="btn" type="button" data-book="jeju">이 상품 예약하기</button>
+        </div>
+      </article>
+      <article class="pcard" data-cat="overseas" data-pid="osaka">
+        <div class="pmedia"><img src="img/p-osaka.jpg" alt="오사카성과 벚꽃" loading="lazy"><span class="ptag">인기</span></div>
+        <div class="pbody">
+          <p class="ploc">일본 오사카 · 2박 3일</p>
+          <h3>오사카 2박 3일</h3>
+          <p class="pmeta">금요일 김해공항 출발 · 호텔·일정 상담</p>
+          <p class="pprice">699,000<small>원~ / 1인</small></p>
+          <button class="btn" type="button" data-book="osaka">이 상품 예약하기</button>
+        </div>
+      </article>
+      <article class="pcard" data-cat="day" data-pid="haeundae">
+        <div class="pmedia"><img src="img/p-busan-day.jpg" alt="해운대 해변열차" loading="lazy"><span class="ptag">가족 추천</span></div>
+        <div class="pbody">
+          <p class="ploc">부산 해운대 · 당일</p>
+          <h3>해운대 블루라인 스카이캡슐</h3>
+          <p class="pmeta">토·일 출발 · 해변열차·스카이캡슐 탑승</p>
+          <p class="pprice">39,000<small>원~ / 1인</small></p>
+          <button class="btn" type="button" data-book="haeundae">이 상품 예약하기</button>
+        </div>
+      </article>
+      <article class="pcard" data-cat="group" data-pid="workshop">
+        <div class="pmedia"><img src="img/cat-group.jpg" alt="함께 걷는 단체 여행" loading="lazy"><span class="ptag">단체</span></div>
+        <div class="pbody">
+          <p class="ploc">부산·경남 · 1박 2일</p>
+          <h3>기업 워크숍 1박 2일</h3>
+          <p class="pmeta">20인 이상 단독 팀 · 버스·숙소·식사 포함</p>
+          <p class="pprice">159,000<small>원~ / 1인</small></p>
+          <button class="btn" type="button" data-book="workshop">이 상품 예약하기</button>
+        </div>
+      </article>
+      <article class="pcard" data-cat="day" data-pid="busan-city">
+        <div class="pmedia"><img src="img/hero-busan.jpg" alt="해운대와 광안대교 해안" loading="lazy"><span class="ptag">당일</span></div>
+        <div class="pbody">
+          <p class="ploc">부산 · 당일</p>
+          <h3>부산 시티투어 (해운대·광안리)</h3>
+          <p class="pmeta">토·일 출발 · 부산역/서면 탑승</p>
+          <p class="pprice">45,000<small>원~ / 1인</small></p>
+          <button class="btn" type="button" data-book="busan-city">이 상품 예약하기</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty-filter" id="emptyFilter">해당 카테고리의 추천 상품이 없습니다.</p>
+    <p class="note">※ 위 상품·가격·출발일·탑승지·인원은 시안 예시입니다. 실제 취급 상품·요금은 하나투어 상품 등록 시 확정되며, 상품 등록·상세페이지·썸네일·배너는 고객이 직접 진행합니다.</p>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="sec wash" id="booking">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>출발일과 탑승지를 고르면 금액이 바로 계산됩니다</h2>
+        <p>상품을 정하고 일정·탑승지·인원·결제 방법을 선택하면 예약 요약에 합계가 표시됩니다.</p>
+      </div>
+    </div>
+
+    <div class="bk-grid">
+      <div class="bk-panel">
+        <div class="bk-block">
+          <div class="bk-label"><em>1</em>여행 상품 선택</div>
+          <select class="bk-select" id="bProduct" aria-label="여행 상품 선택">
+            <option value="gyeongju">경주 주말 당일투어 (당일 · 89,000원~)</option>
+            <option value="tongyeong">통영 디너크루즈 1박 2일 (1박 2일 · 199,000원~)</option>
+            <option value="busan-night">부산 야경 버스투어 (당일 · 49,000원~)</option>
+            <option value="jeju">제주 3박 4일 자유여행 (3박 4일 · 529,000원~)</option>
+            <option value="osaka">오사카 2박 3일 (2박 3일 · 699,000원~)</option>
+            <option value="haeundae">해운대 블루라인 스카이캡슐 (당일 · 39,000원~)</option>
+            <option value="workshop">기업 워크숍 1박 2일 (단체 · 159,000원~)</option>
+            <option value="busan-city">부산 시티투어 (당일 · 45,000원~)</option>
+          </select>
+        </div>
+        <div class="bk-block">
+          <div class="bk-label"><em>2</em>출발일 선택</div>
+          <div class="date-chips" id="bDates" role="group" aria-label="출발일 선택"></div>
+          <p class="bk-hint" id="bDateHint">출발일을 선택해 주세요.</p>
+        </div>
+        <div class="bk-block">
+          <div class="bk-label"><em>3</em>탑승지 선택</div>
+          <div class="board-grid" id="bBoards" role="group" aria-label="탑승지 선택"></div>
+        </div>
+        <div class="bk-block">
+          <div class="bk-label"><em>4</em>인원 선택</div>
+          <div class="cnt-grid">
+            <div class="cnt">
+              <div><b>성인</b><small>만 12세 이상</small></div>
+              <div class="stepper"><button type="button" id="adultMinus" aria-label="성인 인원 줄이기">−</button><output id="adultOut">1</output><button type="button" id="adultPlus" aria-label="성인 인원 늘리기">+</button></div>
+            </div>
+            <div class="cnt">
+              <div><b>아동</b><small>만 2~11세 · 성인가의 70%</small></div>
+              <div class="stepper"><button type="button" id="childMinus" aria-label="아동 인원 줄이기">−</button><output id="childOut">0</output><button type="button" id="childPlus" aria-label="아동 인원 늘리기">+</button></div>
+            </div>
+          </div>
+          <p class="bk-hint">최대 성인 9명·아동 9명까지 선택할 수 있습니다. (시안 예시)</p>
+        </div>
+        <div class="bk-block">
+          <div class="bk-label"><em>5</em>결제 방법</div>
+          <div class="pay-row" id="bPay">
+            <label class="pay is-on"><input type="radio" name="pay" value="신용카드" checked>신용카드</label>
+            <label class="pay"><input type="radio" name="pay" value="계좌이체">계좌이체</label>
+            <label class="pay"><input type="radio" name="pay" value="가상계좌(무통장)">가상계좌(무통장)</label>
+          </div>
+          <p class="bk-hint">아임웹 기본 결제 설정(PG) 기준입니다. 실제 결제는 예약 확정 안내 후 진행됩니다.</p>
+        </div>
+      </div>
+
+      <aside class="bk-sum" aria-label="예약 요약">
+        <p class="st">예약 요약</p>
+        <h3 id="sumName">경주 주말 당일투어</h3>
+        <p class="ssub" id="sumSub">경북 경주 · 당일</p>
+        <dl>
+          <div><dt>출발일</dt><dd id="sumDate">—</dd></div>
+          <div><dt>탑승지</dt><dd id="sumBoard">—</dd></div>
+          <div><dt>인원</dt><dd id="sumCount">성인 1 · 아동 0</dd></div>
+          <div><dt>결제 방법</dt><dd id="sumPay">신용카드</dd></div>
+        </dl>
+        <div class="total"><span>총 결제 금액</span><b id="sumTotal">0원</b></div>
+        <p class="paynote">예약금 10% · 잔금은 출발 3일 전 결제 (시안 예시). 실제 상품 요금·포함 사항은 예약 상담 시 확정됩니다.</p>
+        <button class="btn btn-accent btn-full" type="button" id="openBook">예약 신청하기</button>
+        <p class="fine">이 시안에서는 실제 결제가 이루어지지 않습니다.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDE -->
+<section class="sec" id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>상품 등록부터 관리까지, 직접 운영할 수 있게 안내합니다</h2>
+        <p>기본 양식에 맞춰 상품을 올리고 출발일·탑승지 옵션을 관리할 수 있도록 기본 세팅과 안내를 함께 드립니다.</p>
+      </div>
+    </div>
+    <ol class="guide-grid">
+      <li><b>STEP 01</b><strong>상품 등록 양식</strong><p>상품명·지역·일정·가격·이미지를 넣으면 바로 상품 페이지가 만들어지는 기본 양식을 세팅합니다.</p></li>
+      <li><b>STEP 02</b><strong>출발일·탑승지 옵션</strong><p>상품마다 출발일과 탑승지(시간·장소), 인원별 요금을 선택할 수 있는 옵션을 구성합니다.</p></li>
+      <li><b>STEP 03</b><strong>결제 설정</strong><p>신용카드·계좌이체·가상계좌 등 아임웹 기본 결제 수단을 설정하고 예약 확정 흐름을 안내합니다.</p></li>
+      <li><b>STEP 04</b><strong>관리자 안내</strong><p>상품 등록·수정·예약 확인 방법을 30분 안내 또는 1장 가이드로 정리해 드립니다.</p></li>
+    </ol>
+    <p class="guide-note">※ 상품 등록, 상세페이지, 썸네일·배너 제작은 고객이 직접 진행하시면 됩니다. 시안 기준으로 <b>샘플 상품 8종</b>이 들어가 있으며, 실제 오픈 시 원하시는 <b>샘플 상품 1~2개</b>를 등록해 드립니다.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec wash" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>자주 묻는 질문</h2>
+        <p>예약 전에 궁금한 점을 먼저 확인해 보세요.</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>출발일과 탑승지는 어떻게 선택하나요?</summary>
+        <p>상품을 고르면 상품별 출발일과 탑승지(부산역·서면역·해운대역 등) 목록이 표시됩니다. 출발일과 탑승지를 선택하고 성인·아동 인원을 정하면 총 금액이 자동으로 계산됩니다.</p>
+      </details>
+      <details>
+        <summary>결제는 언제, 어떻게 하나요?</summary>
+        <p>예약 신청 후 담당자가 상품·일정을 확인해 연락드리고, 확정된 금액으로 결제가 진행됩니다. 신용카드·계좌이체·가상계좌(무통장) 중 선택할 수 있으며, 세부 결제 조건은 예약 확정 시 안내드립니다. (시안 예시)</p>
+      </details>
+      <details>
+        <summary>단체·단독여행도 문의할 수 있나요?</summary>
+        <p>네. 20인 이상 기업 워크숍이나 가족·모임 단독여행은 인원과 일정에 맞춰 버스·숙소·식사를 구성해 드립니다. 예약 화면에서 ‘기업 워크숍’ 상품을 선택하거나 전화로 문의해 주세요.</p>
+      </details>
+      <details>
+        <summary>상품 등록과 배너 제작도 맡길 수 있나요?</summary>
+        <p>기본 구성은 상품 등록 양식과 샘플 상품 1~2개 등록, 관리 방법 안내까지 포함됩니다. 상품 등록·상세페이지·썸네일·배너 제작은 직접 진행하실 수 있게 안내해 드리며, 대행이 필요하시면 범위를 정해 별도로 협의합니다.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="wrap" style="padding-bottom:0">
+  <div class="cta-band">
+    <div>
+      <h2>여행 상품, 부산에서 직접 상담하세요</h2>
+      <p>출발일·탑승지·인원을 고르고 예약 신청을 남기시면 담당자가 확인해 연락드립니다.</p>
+    </div>
+    <a class="btn btn-accent" href="#booking">예약 문의하기</a>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div>
+        <div class="flogo">하나여행사 부산</div>
+        <p class="ftag">하나투어 여행상품 예약 · 상담 · 부산 출발 국내·해외여행</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="#products">추천 여행 상품</a>
+        <a href="#booking">예약 · 결제 안내</a>
+        <a href="#guide">운영 · 관리 안내</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </nav>
+    </div>
+    <div class="ftr-info">
+      <b>상호</b> 하나여행사 부산 (시안 예시) &nbsp;·&nbsp; <b>대표</b> ○○○ &nbsp;·&nbsp; <b>사업자등록번호</b> 000-00-00000 (시안 예시) &nbsp;·&nbsp; <b>예약·상담</b> 000-0000-0000 (시안 예시)<br>
+      <b>소재지</b> 부산광역시 ○○구 ○○로 000 (시안 예시) &nbsp;·&nbsp; <b>이메일</b> busan@example.com (시안 예시) &nbsp;·&nbsp; <b>상담 시간</b> 평일 09:00~18:00
+    </div>
+    <p class="legal">본 페이지는 제안용 라이브 시안입니다. 표기된 상품·가격·출발일·탑승지·사업자 정보·요금은 예시이며, 실제 제작 시 고객이 제공한 하나투어 상품 자료로 교체됩니다. © 2026 하나여행사 부산.</p>
+  </div>
+</footer>
+
+<!-- BOOKING MODAL -->
+<div class="modal" id="bkModal" role="dialog" aria-modal="true" aria-labelledby="bkTitle">
+  <div class="modal-bg" id="bkBg"></div>
+  <div class="modal-card">
+    <button class="modal-close" type="button" id="bkClose" aria-label="닫기">✕</button>
+    <div id="bkStep1">
+      <h3 id="bkTitle">예약 신청</h3>
+      <p class="msub">선택하신 내용을 확인하고 연락처를 남겨주세요. 담당자가 확인 후 연락드립니다.</p>
+      <div class="msum" id="bkMs">—</div>
+      <form class="mform" id="bkForm" novalidate>
+        <div class="field" data-f="name">
+          <label for="bkName">예약자 성함 <i>*</i></label>
+          <input id="bkName" type="text" placeholder="예: 홍길동" autocomplete="name">
+          <span class="emsg">성함을 입력해 주세요.</span>
+        </div>
+        <div class="field" data-f="phone">
+          <label for="bkPhone">연락처 <i>*</i></label>
+          <input id="bkPhone" type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel">
+          <span class="emsg">연락 가능한 전화번호를 입력해 주세요.</span>
+        </div>
+        <div class="field" data-f="email">
+          <label for="bkEmail">이메일 <span style="color:var(--muted);font-weight:500">(선택)</span></label>
+          <input id="bkEmail" type="email" placeholder="name@example.com" autocomplete="email">
+          <span class="emsg">이메일 형식을 확인해 주세요.</span>
+        </div>
+        <div class="field" data-f="msg">
+          <label for="bkMsg">요청사항 <span style="color:var(--muted);font-weight:500">(선택)</span></label>
+          <textarea id="bkMsg" placeholder="예: 유아 동반 / 좌석 요청 / 다른 출발일 문의"></textarea>
+        </div>
+        <label class="agree" id="bkAgreeWrap"><input type="checkbox" id="bkAgree"><span>개인정보 수집·이용에 동의합니다. (예약 상담 목적으로만 사용)</span></label>
+        <button class="btn btn-accent" type="submit">예약 신청 보내기</button>
+      </form>
+    </div>
+    <div class="mdone" id="bkDone" role="status" aria-live="polite">
+      <div class="tick">✓</div>
+      <h4>예약 신청이 접수되었습니다</h4>
+      <p>담당자가 확인 후 영업일 기준 1일 내 연락드립니다. 결제는 예약 확정 안내 후 진행됩니다.</p>
+      <div class="code" id="bkCode">HN-00000000-0000</div>
+      <p id="bkDoneSum" style="font-size:13px;color:var(--muted);margin-top:10px"></p>
+      <button class="btn btn-line" type="button" id="bkEnd">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+  var won = function(n){return n.toLocaleString("ko-KR") + "원";};
+
+  var PRODUCTS = {
+    "gyeongju":{name:"경주 주말 당일투어", sub:"경북 경주 · 당일", adult:89000, child:59000, cat:"day",
+      dates:["2026-12-27 (일)","2027-01-03 (일)","2027-01-10 (일)","2027-01-17 (일)"],
+      boards:["부산역|07:30","서면역|08:00","해운대역|08:40"]},
+    "tongyeong":{name:"통영 디너크루즈 1박 2일", sub:"경남 통영 · 1박 2일", adult:199000, child:139000, cat:"stay",
+      dates:["2026-12-27 (일)","2027-01-03 (일)","2027-01-17 (일)"],
+      boards:["부산역|08:00","서면역|08:30","동래역|09:00"]},
+    "busan-night":{name:"부산 야경 버스투어", sub:"부산 · 당일 야간", adult:49000, child:29000, cat:"day",
+      dates:["2026-12-26 (토)","2027-01-02 (토)","2027-01-09 (토)"],
+      boards:["부산역|18:30","서면역|19:00","광안리|19:40"]},
+    "jeju":{name:"제주 3박 4일 자유여행", sub:"제주 · 3박 4일", adult:529000, child:389000, cat:"stay",
+      dates:["2027-01-06 (수)","2027-01-13 (수)","2027-01-20 (수)"],
+      boards:["김해공항|07:10 (부산 출발)","김해공항|09:30 (부산 출발)"]},
+    "osaka":{name:"오사카 2박 3일", sub:"일본 오사카 · 2박 3일", adult:699000, child:559000, cat:"overseas",
+      dates:["2027-01-08 (금)","2027-01-15 (금)","2027-01-22 (금)"],
+      boards:["김해국제공항|08:00","김해국제공항|13:20"]},
+    "haeundae":{name:"해운대 블루라인 스카이캡슐", sub:"부산 해운대 · 당일", adult:39000, child:25000, cat:"day",
+      dates:["2026-12-26 (토)","2026-12-27 (일)","2027-01-01 (금)"],
+      boards:["해운대역|09:30","미포정거장|10:00","송정역|10:30"]},
+    "workshop":{name:"기업 워크숍 1박 2일", sub:"부산·경남 · 1박 2일 · 20인 이상", adult:159000, child:119000, cat:"group",
+      dates:["2027-01-07 (목)","2027-01-14 (목)","2027-02-04 (목)"],
+      boards:["부산역|08:00","사상역|08:30","센텀시티|09:00"]},
+    "busan-city":{name:"부산 시티투어 (해운대·광안리)", sub:"부산 · 당일", adult:45000, child:30000, cat:"day",
+      dates:["2026-12-26 (토)","2026-12-27 (일)","2027-01-02 (토)","2027-01-03 (일)"],
+      boards:["부산역|09:00","서면역|09:30"]}
+  };
+
+  var state = {pid:"gyeongju", date:"", board:"", adult:1, child:0, pay:"신용카드"};
+  var toastEl = $("#toast"), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg; toastEl.classList.add("on");
+    clearTimeout(toastTimer); toastTimer = setTimeout(function(){ toastEl.classList.remove("on"); }, 2000);
+  }
+
+  /* ── hero carousel ── */
+  var slides = $$("#slides .slide"), dotsWrap = $("#dots"), cur = 0, timer = null;
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  slides.forEach(function(_, i){
+    var d = document.createElement("button");
+    d.type = "button"; d.className = "dot" + (i === 0 ? " is-on" : "");
+    d.setAttribute("role","tab"); d.setAttribute("aria-label", (i+1) + "번째 슬라이드");
+    d.setAttribute("aria-selected", i === 0 ? "true" : "false");
+    d.addEventListener("click", function(){ go(i); restart(); });
+    dotsWrap.appendChild(d);
+  });
+  function go(i){
+    cur = (i + slides.length) % slides.length;
+    slides.forEach(function(s, k){ s.classList.toggle("is-on", k === cur); });
+    $$(".dot", dotsWrap).forEach(function(d, k){
+      d.classList.toggle("is-on", k === cur);
+      d.setAttribute("aria-selected", k === cur ? "true" : "false");
+    });
+  }
+  function restart(){
+    if (reduceMotion) return;
+    clearInterval(timer);
+    timer = setInterval(function(){ go(cur + 1); }, 6000);
+  }
+  $("#prevSlide").addEventListener("click", function(){ go(cur - 1); restart(); });
+  $("#nextSlide").addEventListener("click", function(){ go(cur + 1); restart(); });
+  $(".hero").addEventListener("mouseenter", function(){ clearInterval(timer); });
+  $(".hero").addEventListener("mouseleave", restart);
+  $(".hero").addEventListener("focusin", function(){ clearInterval(timer); });
+  restart();
+
+  /* ── tabs filter ── */
+  var activeCat = "all";
+  function applyFilter(){
+    var shown = 0;
+    $$(".pcard").forEach(function(c){
+      var ok = activeCat === "all" || c.getAttribute("data-cat") === activeCat;
+      c.hidden = !ok; if (ok) shown++;
+    });
+    $("#emptyFilter").classList.toggle("on", shown === 0);
+    $$("#tabs .tab").forEach(function(t){
+      var on = t.getAttribute("data-cat") === activeCat;
+      t.classList.toggle("is-on", on);
+      t.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    $$("#gnb a[data-cat]").forEach(function(a){
+      a.classList.toggle("is-on", a.getAttribute("data-cat") === activeCat);
+    });
+  }
+  function setCat(cat, scroll){
+    activeCat = cat; applyFilter();
+    if (scroll) $("#products").scrollIntoView({behavior:"smooth"});
+  }
+  $("#tabs").addEventListener("click", function(e){
+    var t = e.target.closest(".tab"); if (!t) return; setCat(t.getAttribute("data-cat"), false);
+  });
+  $$("#gnb a[data-cat]").forEach(function(a){
+    a.addEventListener("click", function(){ setCat(a.getAttribute("data-cat"), false); });
+  });
+  $$(".cat").forEach(function(b){
+    b.addEventListener("click", function(){ setCat(b.getAttribute("data-cat"), true); });
+  });
+  $$(".mnav [data-mcat]").forEach(function(b){
+    b.addEventListener("click", function(){ setCat(b.getAttribute("data-mcat"), true); closeMenu(); });
+  });
+  $$("[data-herocat]").forEach(function(a){
+    a.addEventListener("click", function(){ setCat(a.getAttribute("data-herocat"), false); });
+  });
+
+  /* ── booking widget ── */
+  var bDates = $("#bDates"), bBoards = $("#bBoards");
+  function renderDates(){
+    var p = PRODUCTS[state.pid];
+    if (p.dates.indexOf(state.date) === -1) state.date = p.dates[0];
+    bDates.innerHTML = "";
+    p.dates.forEach(function(d){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "dchip" + (d === state.date ? " is-on" : "");
+      b.textContent = d; b.setAttribute("aria-pressed", d === state.date ? "true" : "false");
+      b.addEventListener("click", function(){ state.date = d; renderDates(); renderSummary(); });
+      bDates.appendChild(b);
+    });
+    $("#bDateHint").textContent = "선택한 출발일: " + state.date + " · 출발 확정 여부는 예약 상담 시 안내합니다.";
+  }
+  function renderBoards(){
+    var p = PRODUCTS[state.pid];
+    var labels = p.boards.map(function(b){ return b.replace("|"," · "); });
+    if (labels.indexOf(state.board) === -1) state.board = labels[0];
+    bBoards.innerHTML = "";
+    p.boards.forEach(function(raw, i){
+      var parts = raw.split("|");
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "board" + (labels[i] === state.board ? " is-on" : "");
+      b.setAttribute("aria-pressed", labels[i] === state.board ? "true" : "false");
+      b.innerHTML = "<b>" + parts[0] + "</b><span>탑승 " + parts[1] + "</span>";
+      b.addEventListener("click", function(){ state.board = labels[i]; renderBoards(); renderSummary(); });
+      bBoards.appendChild(b);
+    });
+  }
+  function totals(){
+    var p = PRODUCTS[state.pid];
+    return p.adult * state.adult + Math.round(p.child * state.child);
+  }
+  function renderSummary(){
+    var p = PRODUCTS[state.pid];
+    $("#sumName").textContent = p.name;
+    $("#sumSub").textContent = p.sub;
+    $("#sumDate").textContent = state.date || "—";
+    $("#sumBoard").textContent = state.board || "—";
+    $("#sumCount").textContent = "성인 " + state.adult + " · 아동 " + state.child;
+    $("#sumPay").textContent = state.pay;
+    $("#sumTotal").textContent = won(totals());
+    $("#adultOut").textContent = state.adult;
+    $("#childOut").textContent = state.child;
+  }
+  function selectProduct(pid){
+    if (!PRODUCTS[pid]) return;
+    state.pid = pid; state.date = ""; state.board = "";
+    $("#bProduct").value = pid;
+    renderDates(); renderBoards(); renderSummary();
+  }
+  $("#bProduct").addEventListener("change", function(){ selectProduct(this.value); });
+  $("#adultMinus").addEventListener("click", function(){ state.adult = Math.max(1, state.adult - 1); renderSummary(); });
+  $("#adultPlus").addEventListener("click", function(){ state.adult = Math.min(9, state.adult + 1); renderSummary(); });
+  $("#childMinus").addEventListener("click", function(){ state.child = Math.max(0, state.child - 1); renderSummary(); });
+  $("#childPlus").addEventListener("click", function(){ state.child = Math.min(9, state.child + 1); renderSummary(); });
+  $$("#bPay .pay").forEach(function(l){
+    l.addEventListener("click", function(){
+      $$("#bPay .pay").forEach(function(x){ x.classList.remove("is-on"); });
+      l.classList.add("is-on");
+      state.pay = l.querySelector("input").value;
+      renderSummary();
+    });
+  });
+  $$("[data-book]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      selectProduct(btn.getAttribute("data-book"));
+      $("#booking").scrollIntoView({behavior:"smooth"});
+      toast("‘" + PRODUCTS[state.pid].name + "’ 선택 — 출발일과 탑승지를 골라 주세요.");
+    });
+  });
+
+  /* modal */
+  var modal = $("#bkModal"), done = $("#bkDone"), form = $("#bkForm"), step1 = $("#bkStep1");
+  function openModal(){
+    $("#bkMs").innerHTML =
+      "<b>" + PRODUCTS[state.pid].name + "</b><br>" +
+      "출발일 " + state.date + " · 탑승지 " + state.board + "<br>" +
+      "성인 " + state.adult + " · 아동 " + state.child + " · " + state.pay + " · <b>" + won(totals()) + "</b>";
+    step1.style.display = ""; done.classList.remove("on");
+    form.reset(); $$(".field.err", form).forEach(function(f){ f.classList.remove("err"); });
+    $("#bkAgreeWrap").classList.remove("err");
+    modal.classList.add("on"); document.body.style.overflow = "hidden";
+    setTimeout(function(){ $("#bkName").focus(); }, 60);
+  }
+  function closeModal(){ modal.classList.remove("on"); document.body.style.overflow = ""; }
+  $("#openBook").addEventListener("click", openModal);
+  $("#bkClose").addEventListener("click", closeModal);
+  $("#bkBg").addEventListener("click", closeModal);
+  $("#bkEnd").addEventListener("click", closeModal);
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && modal.classList.contains("on")) closeModal();
+    if (e.key === "Escape" && mnav.classList.contains("open")) closeMenu();
+  });
+  function setErr(f, on){
+    var el = form.querySelector('[data-f="'+f+'"]');
+    if (el) el.classList.toggle("err", !!on);
+  }
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = $("#bkName").value.trim(), phone = $("#bkPhone").value.trim(), email = $("#bkEmail").value.trim();
+    var agree = $("#bkAgree").checked, ok = true;
+    setErr("name", !name); if (!name) ok = false;
+    var phoneOk = /^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(phone);
+    setErr("phone", !phoneOk); if (!phoneOk) ok = false;
+    var emailOk = !email || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    setErr("email", !emailOk); if (!emailOk) ok = false;
+    $("#bkAgreeWrap").classList.toggle("err", !agree);
+    if (!agree) ok = false;
+    if (!ok) return;
+    var d = new Date(), pad = function(n){return (n<10?"0":"")+n;};
+    $("#bkCode").textContent = "HN-" + d.getFullYear() + pad(d.getMonth()+1) + pad(d.getDate()) + "-" + String(Math.floor(1000 + Math.random()*9000));
+    $("#bkDoneSum").textContent = PRODUCTS[state.pid].name + " · " + state.date + " · " + state.board + " · 성인 " + state.adult + "·아동 " + state.child + " · " + won(totals());
+    step1.style.display = "none"; done.classList.add("on");
+  });
+  ["bkName","bkPhone","bkEmail"].forEach(function(id){
+    $("#"+id).addEventListener("input", function(){ var f = $("#"+id).closest(".field"); if (f) f.classList.remove("err"); });
+  });
+  $("#bkAgree").addEventListener("change", function(){ if (this.checked) $("#bkAgreeWrap").classList.remove("err"); });
+
+  /* mobile menu */
+  var mnav = $("#mnav"), burger = $("#burger");
+  function openMenu(){ mnav.classList.add("open"); mnav.setAttribute("aria-hidden","false"); burger.classList.add("on"); burger.setAttribute("aria-expanded","true"); document.body.style.overflow="hidden"; }
+  function closeMenu(){ mnav.classList.remove("open"); mnav.setAttribute("aria-hidden","true"); burger.classList.remove("on"); burger.setAttribute("aria-expanded","false"); document.body.style.overflow=""; }
+  burger.addEventListener("click", function(){ mnav.classList.contains("open") ? closeMenu() : openMenu(); });
+  $$(".mnav a").forEach(function(a){ a.addEventListener("click", closeMenu); });
+
+  var hdr = $("#hdr");
+  window.addEventListener("scroll", function(){
+    hdr.style.boxShadow = window.scrollY > 4 ? "0 1px 3px rgba(15,43,53,.08)" : "none";
+  }, {passive:true});
+
+  /* header is-on follow active tab */
+  applyFilter();
+  selectProduct("gyeongju");
+})();
+</script>
+</body>
+</html>
