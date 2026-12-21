@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>지아이컴퍼니 | 공작기계 수입·판매 — 머시닝센터·5축·EDM·CNC</title>
 <meta name="description" content="해외 정밀 공작기계를 국내 제조 현장에 공급합니다. 머시닝센터, 5축 가공기, 방전·와이어 EDM, CNC 선반의 도입 상담부터 설치·교육·A/S까지.">
-<meta name="theme-color" content="#0E1726">
+<meta name="theme-color" content="#0B111A">
 <meta property="og:title" content="지아이컴퍼니 | 공작기계 수입·판매">
 <meta property="og:description" content="정밀 가공의 기준을 세우는 공작기계 수입·판매 기업. 머시닝센터 · 5축 가공기 · 방전·와이어 EDM · CNC 선반.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' fill='%230E1726'/%3E%3Crect x='0' y='38' width='44' height='6' fill='%23D9381E'/%3E%3Ctext x='22' y='28' font-family='Arial,sans-serif' font-weight='800' font-size='18' fill='%23ffffff' text-anchor='middle'%3EGI%3C/text%3E%3C/svg%3E">
@@ -38,37 +38,37 @@ input,select,textarea{font:inherit;color:inherit}
 [hidden]{display:none!important}
 .wrap{width:min(var(--wrap),calc(100% - 48px));margin:0 auto}
 
-/* ── top bar / header ─────────────────────────── */
-.topbar{background:var(--ink);color:rgba(255,255,255,.68);font-size:12.5px}
+/* ── top bar / header : dark #0B111A masthead ───── */
+.topbar{background:#070C13;color:rgba(255,255,255,.62);font-size:12.5px;border-bottom:1px solid rgba(255,255,255,.08)}
 .topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:36px;gap:16px}
 .tb-l{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.01em}
 .tb-l b{color:#fff;font-weight:700;letter-spacing:.05em}
 .tb-r{display:flex;gap:20px;align-items:center;white-space:nowrap}
 .tb-tel{color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
 
-.site-header{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--line);
-  transition:box-shadow .2s ease}
-.site-header.scrolled{box-shadow:0 1px 0 rgba(14,23,38,.06),0 6px 18px -12px rgba(14,23,38,.18)}
+.site-header{position:sticky;top:0;z-index:60;background:#0B111A;border-bottom:1px solid rgba(255,255,255,.16);
+  transition:border-color .2s ease}
+.site-header.scrolled{border-bottom-color:rgba(255,255,255,.28)}
 .head-in{display:flex;align-items:center;height:var(--head);gap:28px}
 .brand{display:flex;align-items:center;gap:10px;flex:none}
-.brand-mark{display:grid;place-items:center;width:40px;height:40px;background:var(--ink);color:#fff;
+.brand-mark{display:grid;place-items:center;width:40px;height:40px;background:#fff;color:#0B111A;
   font-weight:800;font-size:15px;letter-spacing:.03em;border-bottom:3px solid var(--accent)}
 .brand-txt{display:flex;flex-direction:column;line-height:1.18}
-.brand-name{font-size:15px;font-weight:800;letter-spacing:.08em}
-.brand-sub{font-size:11.5px;color:var(--muted);font-weight:500}
+.brand-name{font-size:15px;font-weight:800;letter-spacing:.08em;color:#fff}
+.brand-sub{font-size:11.5px;color:rgba(255,255,255,.55);font-weight:500}
 .main-nav{display:flex;gap:26px;margin-left:auto}
-.main-nav a{position:relative;font-size:15px;font-weight:600;color:var(--ink-2);padding:6px 0;white-space:nowrap}
-.main-nav a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--accent);
+.main-nav a{position:relative;font-size:15px;font-weight:600;color:rgba(255,255,255,.78);padding:6px 0;white-space:nowrap}
+.main-nav a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--accent-b);
   transform:scaleX(0);transform-origin:left;transition:transform .18s ease}
-.main-nav a:hover{color:var(--ink)}
+.main-nav a:hover{color:#fff}
 .main-nav a:hover::after{transform:scaleX(1)}
 .head-right{display:flex;align-items:center;gap:18px;flex:none}
 .head-tel{display:flex;flex-direction:column;line-height:1.22;text-align:right}
-.head-tel span{font-size:11px;color:var(--muted);font-weight:600}
-.head-tel b{font-size:15.5px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.head-tel span{font-size:11px;color:rgba(255,255,255,.52);font-weight:600}
+.head-tel b{font-size:15.5px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.01em;color:#fff}
 .burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;flex-direction:column;gap:5px}
-.burger span{display:block;width:22px;height:2px;background:var(--ink)}
-.mobile-menu{display:none;position:fixed;inset:0;z-index:80;background:var(--ink);color:#fff;
+.burger span{display:block;width:22px;height:2px;background:#fff}
+.mobile-menu{display:none;position:fixed;inset:0;z-index:80;background:#0B111A;color:#fff;
   padding:86px 24px 32px;overflow-y:auto}
 .mobile-menu.open{display:flex;flex-direction:column}
 .mm-head{position:absolute;top:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;
@@ -89,53 +89,59 @@ input,select,textarea{font:inherit;color:inherit}
 .btn-accent:hover{background:var(--accent-d);border-color:var(--accent-d)}
 .btn-line{background:#fff;color:var(--ink);border-color:var(--line-2)}
 .btn-line:hover{border-color:var(--ink)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#fff;border-color:#fff;color:var(--ink)}
 .btn-block{width:100%}
 .head-cta{height:44px;padding:0 20px;font-size:14.5px}
 .btn-sm{height:42px;padding:0 16px;font-size:14.5px}
 
-/* ── hero : split showroom (45 / 55, no form box) ── */
-.hero{background:var(--white);border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;grid-template-columns:45% 55%;min-height:560px}
-.hero-copy{display:flex;flex-direction:column;justify-content:center;
-  padding:44px 44px 44px max(24px,calc((100vw - var(--wrap)) / 2));
-  background:linear-gradient(100deg,#FFFFFF 0%,#FAFBFC 58%,#F1F4F7 100%)}
-.hero-kicker{font-size:12.5px;font-weight:700;letter-spacing:.16em;color:var(--accent);margin-bottom:18px}
-.hero h1{font-size:clamp(34px,3.35vw,48px);line-height:1.16;letter-spacing:-.045em;font-weight:800;color:var(--ink)}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero-lead{margin-top:20px;max-width:470px;font-size:16.5px;line-height:1.75;color:var(--ink-2);font-weight:400}
-.hero-cta{display:flex;align-items:center;gap:22px;margin-top:30px;flex-wrap:wrap}
-.hero-cta .btn{height:54px;padding:0 28px;font-size:16.5px}
-.hero-tel{font-size:15.5px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);
-  padding-bottom:2px;font-variant-numeric:tabular-nums}
-.hero-tel:hover{color:var(--accent);border-color:var(--accent)}
-.hero-note{margin-top:14px;font-size:12.5px;color:var(--muted)}
-.hero-media{position:relative;min-height:340px;background:#101a2b;overflow:hidden}
-.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 58%}
-.hero-cap{position:absolute;left:0;bottom:0;background:rgba(255,255,255,.93);color:var(--ink-2);
-  font-size:11.5px;font-weight:600;padding:8px 14px;border-top:1px solid var(--line);border-right:1px solid var(--line)}
+/* ── hero : full-bleed dark machine showcase ─── */
+.hero{position:relative;background:#0B111A;color:#fff;overflow:hidden;min-height:560px;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 56%}
+.hero-bg::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(7,12,19,.96) 0%,rgba(7,12,19,.9) 26%,rgba(7,12,19,.64) 48%,rgba(7,12,19,.22) 72%,rgba(7,12,19,.12) 100%),
+            linear-gradient(180deg,rgba(7,12,19,.4) 0%,rgba(7,12,19,0) 26%,rgba(7,12,19,.08) 70%,rgba(7,12,19,.5) 100%)}
+.hero-in{position:relative;z-index:2;padding:64px 0 58px}
+.hero-copy{max-width:640px}
+.hero-kicker{display:flex;align-items:center;gap:13px;font-size:12.5px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.84);margin-bottom:22px}
+.hero-kicker::before{content:"";width:30px;height:2px;background:var(--accent-b);flex:none}
+.hero h1{font-size:clamp(40px,4.6vw,66px);line-height:1.1;letter-spacing:-.045em;font-weight:800;color:#fff}
+.hero-lead{margin-top:24px;max-width:540px;font-size:17px;line-height:1.75;color:rgba(255,255,255,.8);font-weight:400}
+.hero-cta{display:flex;align-items:center;gap:14px;margin-top:34px;flex-wrap:wrap}
+.hero-cta .btn{height:56px;padding:0 30px;font-size:16.5px}
+.hero-note{margin-top:22px;font-size:13px;color:rgba(255,255,255,.6)}
+.hero-note a{color:rgba(255,255,255,.88);font-weight:700;font-variant-numeric:tabular-nums;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:1px;white-space:nowrap}
+.hero-note a:hover{color:#fff;border-color:#fff}
+.hero-cap{position:absolute;right:24px;bottom:14px;z-index:2;font-size:11.5px;color:rgba(255,255,255,.48)}
 
-/* ── showroom (replaces line bar) ────────────── */
-.showroom{background:var(--white);border-bottom:1px solid var(--line);padding:28px 0 60px}
-.show-head{display:flex;justify-content:space-between;align-items:center;gap:18px;
-  border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:18px}
+/* ── showroom : dark large 2+3 equipment showcase ── */
+.showroom{background:#0A1018;color:#fff;border-top:1px solid rgba(255,255,255,.1);padding:44px 0 76px}
+.show-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;
+  border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:15px;margin-bottom:24px}
 .show-ttl{display:flex;align-items:baseline;gap:14px}
-.show-ttl .k{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--accent)}
-.show-ttl h2{font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
-.show-more{font-size:14px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px;white-space:nowrap;transition:color .15s,border-color .15s}
-.show-more:hover{color:var(--accent);border-color:var(--accent)}
-.show-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.show-card{display:flex;flex-direction:column;text-align:left;width:100%;background:#fff;
-  border:1px solid var(--line);transition:border-color .18s ease;overflow:hidden}
-.show-card:hover{border-color:var(--ink)}
-.show-thumb{display:block;aspect-ratio:3/2;overflow:hidden;background:var(--silver-2)}
-.show-thumb img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .4s ease}
-.show-card:hover .show-thumb img{transform:scale(1.045)}
-.show-body{position:relative;display:flex;flex-direction:column;gap:1px;padding:13px 14px 15px}
-.show-num{font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:.06em;font-variant-numeric:tabular-nums}
-.show-name{font-size:17px;font-weight:800;letter-spacing:-.025em;color:var(--ink)}
-.show-sub{font-size:12.5px;color:var(--muted)}
-.show-arrow{position:absolute;right:13px;bottom:15px;font-size:16px;font-weight:700;color:var(--line-2);transition:transform .18s ease,color .18s ease}
-.show-card:hover .show-arrow{transform:translateX(3px);color:var(--accent)}
+.show-ttl .k{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--accent-b)}
+.show-ttl h2{font-size:26px;font-weight:800;letter-spacing:-.03em;color:#fff}
+.show-more{font-size:14px;font-weight:700;color:rgba(255,255,255,.86);border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:2px;white-space:nowrap;transition:color .15s,border-color .15s}
+.show-more:hover{color:#fff;border-color:var(--accent-b)}
+.show-main{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.show-subrow{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.show-card{display:flex;flex-direction:column;text-align:left;width:100%;background:#111A27;
+  border:1px solid rgba(255,255,255,.12);transition:border-color .18s ease,background .18s ease;overflow:hidden}
+.show-card:hover{border-color:rgba(255,255,255,.42);background:#141E2D}
+.show-thumb{display:block;aspect-ratio:16/10;overflow:hidden;background:#0d1520}
+.show-thumb img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .45s ease}
+.show-card:hover .show-thumb img{transform:scale(1.04)}
+.show-body{position:relative;display:flex;flex-direction:column;gap:5px;padding:18px 22px 20px}
+.show-num{font-size:11.5px;font-weight:700;color:var(--accent-b);letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.show-name{font-size:22px;font-weight:800;letter-spacing:-.025em;color:#fff}
+.show-line{font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.64);padding-right:30px}
+.show-arrow{position:absolute;right:20px;bottom:22px;font-size:17px;font-weight:700;color:rgba(255,255,255,.35);transition:transform .18s ease,color .18s ease}
+.show-card:hover .show-arrow{transform:translateX(3px);color:var(--accent-b)}
+.show-subrow .show-name{font-size:18px}
+.show-subrow .show-body{gap:4px;padding:16px 18px 18px}
+.show-subrow .show-line{font-size:13.5px;padding-right:24px}
+.show-subrow .show-arrow{right:16px;bottom:20px}
 
 /* ── section basics ──────────────────────────── */
 .section{padding:var(--section-y) 0}
@@ -330,7 +336,6 @@ select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:im
 @media (max-width:1120px){
   .main-nav{gap:18px}
   .head-tel{display:none}
-  .hero-copy{padding-left:24px;padding-right:34px}
   .prod-grid{grid-template-columns:240px 1fr}
   .panel-body{padding:26px 24px 24px}
   .contact-grid{gap:0}
@@ -347,19 +352,23 @@ select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:im
   .section{padding:60px 0}
   .sec-head{flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:18px;margin-bottom:30px}
   .sec-note{text-align:left;max-width:none}
-  .hero-grid{grid-template-columns:1fr;min-height:0}
-  .hero-copy{padding:40px 20px 34px;background:linear-gradient(180deg,#FFFFFF 0%,#F4F5F7 100%)}
-  .hero-media{min-height:0;height:300px}
-  .hero h1{font-size:clamp(30px,8.2vw,40px)}
-  .hero-lead{font-size:15.5px}
-  .hero-cta{flex-direction:column;align-items:stretch;gap:14px}
-  .hero-cta .btn{width:100%}
-  .hero-tel{align-self:flex-start}
-  .showroom{padding:22px 0 44px}
-  .show-head{flex-direction:column;align-items:flex-start;gap:8px;padding-bottom:12px;margin-bottom:14px}
-  .show-grid{grid-template-columns:repeat(2,1fr);gap:10px}
-  .show-name{font-size:15.5px}
-  .show-sub{font-size:12px}
+  .hero{min-height:0}
+  .hero-in{padding:60px 0 54px}
+  .hero-kicker{font-size:10.5px;letter-spacing:.14em;gap:10px;margin-bottom:18px}
+  .hero h1{font-size:clamp(32px,8.4vw,44px)}
+  .hero-lead{font-size:15.5px;margin-top:18px}
+  .hero-cta{margin-top:28px;gap:12px}
+  .hero-cta .btn{height:52px;padding:0 22px;font-size:15.5px}
+  .hero-bg::after{background:linear-gradient(180deg,rgba(7,12,19,.88) 0%,rgba(7,12,19,.8) 50%,rgba(7,12,19,.92) 100%)}
+  .hero-cap{right:20px;bottom:10px}
+  .showroom{padding:32px 0 52px}
+  .show-head{flex-direction:column;align-items:flex-start;gap:8px;padding-bottom:12px;margin-bottom:16px}
+  .show-ttl{flex-direction:column;align-items:flex-start;gap:4px}
+  .show-ttl h2{font-size:22px}
+  .show-main,.show-subrow{grid-template-columns:1fr;gap:14px}
+  .show-subrow{margin-top:14px}
+  .show-name{font-size:19px}
+  .show-line{font-size:14px}
   .about-grid{grid-template-columns:1fr;gap:26px}
   .about-lead{font-size:17px}
   .prod-grid{grid-template-columns:1fr;gap:16px}
@@ -388,9 +397,8 @@ select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:im
   .ft-bot{flex-direction:column;gap:12px}
 }
 @media (max-width:560px){
-  .hero-media{height:240px}
-  .show-ttl{flex-direction:column;align-items:flex-start;gap:4px}
-  .show-ttl h2{font-size:18px}
+  .hero-cta .btn{flex:1 1 100%;width:100%;font-size:15px}
+  .show-ttl h2{font-size:20px}
   .about-dl .row{grid-template-columns:84px 1fr}
 }
 @media (prefers-reduced-motion:reduce){
@@ -464,12 +472,15 @@ select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:im
 
 <main id="top">
 
-  <!-- HERO : split showroom -->
+  <!-- HERO : full-bleed dark machine showcase -->
   <section class="hero" id="hero" aria-labelledby="hero-title">
-    <div class="hero-grid">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="img/hero.jpg" width="1344" height="756" alt="" fetchpriority="high">
+    </div>
+    <div class="wrap hero-in">
       <div class="hero-copy">
         <p class="hero-kicker">GI COMPANY · PRECISION MACHINE TOOLS</p>
-        <h1 id="hero-title">수입 공작기계의<br><em>도입 기준</em>을 세웁니다</h1>
+        <h1 id="hero-title">수입 공작기계의<br>도입 기준을 세웁니다</h1>
         <p class="hero-lead">
           지아이컴퍼니는 해외 정밀 공작기계를 국내 제조 현장에 공급합니다.
           가공 소재와 치수, 생산량을 기준으로 장비를 선정하고
@@ -477,18 +488,15 @@ select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:im
         </p>
         <div class="hero-cta">
           <a class="btn btn-accent" href="#products">장비 라인업 보기 <span aria-hidden="true">→</span></a>
-          <a class="hero-tel" href="tel:000-0000-0000">TEL 000-0000-0000</a>
+          <a class="btn btn-ghost" href="#contact">도입 문의하기</a>
         </div>
-        <p class="hero-note">평일 09:00–18:00 · 접수 후 영업일 기준 1일 내 회신</p>
-      </div>
-      <div class="hero-media">
-        <img src="img/hero.jpg" width="1344" height="756" alt="5축 머시닝센터 내부에서 진행되는 정밀 가공 장면 (시안용 이미지)" fetchpriority="high">
-        <span class="hero-cap">시안용 이미지 — 실제 장비 사진으로 교체합니다</span>
+        <p class="hero-note">평일 09:00–18:00 · 접수 후 영업일 기준 1일 내 회신 · <a href="tel:000-0000-0000">TEL 000-0000-0000</a></p>
       </div>
     </div>
+    <span class="hero-cap">시안용 이미지 — 실제 장비 사진으로 교체합니다</span>
   </section>
 
-  <!-- SHOWROOM (replaces line bar) -->
+  <!-- SHOWROOM : dark large 2+3 equipment showcase -->
   <section class="showroom" id="showroom" aria-labelledby="showroom-title">
     <div class="wrap">
       <div class="show-head">
@@ -498,13 +506,14 @@ select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:im
         </div>
         <a class="show-more" href="#products">제품 라인업 자세히 보기 <span aria-hidden="true">→</span></a>
       </div>
-      <div class="show-grid">
+
+      <div class="show-main">
         <button class="show-card" type="button" data-tab="0" aria-label="머시닝센터 제품 라인업 보기">
           <span class="show-thumb"><img src="img/prod-mc.jpg" width="1152" height="864" alt="머시닝센터 (시안용 이미지)" loading="lazy"></span>
           <span class="show-body">
             <span class="show-num">01</span>
             <span class="show-name">머시닝센터</span>
-            <span class="show-sub">수직·수평 · ATC</span>
+            <span class="show-line">범용 부품·정밀 금형 — 수직·수평 3축 절삭과 자동 공구 교환</span>
             <span class="show-arrow" aria-hidden="true">→</span>
           </span>
         </button>
@@ -513,16 +522,19 @@ select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:im
           <span class="show-body">
             <span class="show-num">02</span>
             <span class="show-name">5축 가공기</span>
-            <span class="show-sub">복합 형상 · 임펠러</span>
+            <span class="show-line">복합 형상·임펠러 — 한 번의 셋업으로 블레이드와 곡면 가공</span>
             <span class="show-arrow" aria-hidden="true">→</span>
           </span>
         </button>
+      </div>
+
+      <div class="show-subrow">
         <button class="show-card" type="button" data-tab="2" aria-label="방전·와이어 EDM 제품 라인업 보기">
           <span class="show-thumb"><img src="img/prod-edm.jpg" width="1152" height="864" alt="와이어 방전가공기 (시안용 이미지)" loading="lazy"></span>
           <span class="show-body">
             <span class="show-num">03</span>
             <span class="show-name">방전·와이어 EDM</span>
-            <span class="show-sub">금형 · 초정밀</span>
+            <span class="show-line">금형·초정밀 — 경화 소재와 미세 형상의 방전 가공</span>
             <span class="show-arrow" aria-hidden="true">→</span>
           </span>
         </button>
@@ -531,7 +543,7 @@ select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:im
           <span class="show-body">
             <span class="show-num">04</span>
             <span class="show-name">CNC 선반</span>
-            <span class="show-sub">축 가공 · 양산</span>
+            <span class="show-line">축 가공·양산 — 회전 부품의 반복 정밀 가공과 양산 대응</span>
             <span class="show-arrow" aria-hidden="true">→</span>
           </span>
         </button>
@@ -540,7 +552,7 @@ select.inp{appearance:none;-webkit-appearance:none;background-image:url("data:im
           <span class="show-body">
             <span class="show-num">05</span>
             <span class="show-name">자동화·부품</span>
-            <span class="show-sub">로더 · 소모품</span>
+            <span class="show-line">로봇 로더·소모품 — 야간 무인 가동과 라인 자동화 구성</span>
             <span class="show-arrow" aria-hidden="true">→</span>
           </span>
         </button>
