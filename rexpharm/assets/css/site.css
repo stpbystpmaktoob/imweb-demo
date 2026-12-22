@@ -232,9 +232,9 @@ ul,ol{list-style:none}
 
 /* short-laptop hero: keep the first screen intact below 820px height */
 @media (max-height:820px) and (min-width:1025px){
-  .hero{padding-top:104px;padding-bottom:48px}
+  .hero{padding-top:104px;padding-bottom:74px}
   .hero__grid{min-height:0}
-  .hero__stage{height:min(42vw,510px)}
+  .hero__stage{height:min(42vw,478px)}
 }
 
 /* 7. Marquee (cert strip) ------------------------------------------------- */
