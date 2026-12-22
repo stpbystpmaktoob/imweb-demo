@@ -129,7 +129,7 @@
 
   /* ── 5. Scroll-driven updates (single rAF loop) ──────────────────── */
   var parallaxEls = Array.prototype.slice.call(doc.querySelectorAll('[data-parallax]'));
-  var stage = doc.querySelector('.hero__stage');
+  var stage = doc.querySelector('.hero__bg, .hero__stage');
   var stackSections = Array.prototype.slice.call(doc.querySelectorAll('.stack'));
   var ticking = false;
 
