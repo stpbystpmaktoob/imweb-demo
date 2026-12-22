@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제품 정품 확인·등록 | 아조딜</title>
+<meta name="description" content="아조딜 제품 라벨의 LOT/BATCH 번호와 구매 정보를 입력해 정품 여부를 확인하고 등록하세요.">
+<meta name="theme-color" content="#1F7F71">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="sr" href="#main">본문 바로가기</a>
+
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="logo" href="index.html" aria-label="아조딜 홈"><span class="logo-word">Azodyl</span><span class="logo-sub">아조딜</span></a>
+    <nav class="gnb" aria-label="주요 메뉴">
+      <a href="index.html">아조딜</a>
+      <a href="clinics.html">동물병원 찾기</a>
+      <a href="verify.html" aria-current="page">정품 확인·등록</a>
+      <a href="guide.html">복약 가이드</a>
+    </nav>
+    <div class="hd-r">
+      <a class="hd-tel" href="tel:0319678853"><small>베토퀴놀코리아</small><b>031-967-8853</b></a>
+      <a class="btn sm" href="clinics.html">동물병원 찾기</a>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mmenu" id="mmenu" role="dialog" aria-modal="true" aria-label="전체 메뉴">
+  <div class="mmenu-top">
+    <a class="logo" href="index.html"><span class="logo-word">Azodyl</span><span class="logo-sub">아조딜</span></a>
+    <button class="mmenu-x" id="mclose" type="button" aria-label="메뉴 닫기">✕</button>
+  </div>
+  <nav aria-label="모바일 메뉴">
+    <a href="index.html">아조딜</a>
+    <a href="clinics.html">동물병원 찾기</a>
+    <a href="verify.html" aria-current="page">정품 확인·등록</a>
+    <a href="guide.html">복약 가이드</a>
+  </nav>
+  <div class="mmenu-info"><b>베토퀴놀코리아(주)</b>031-967-8853 · webmaster@vetoquinolkorea.com<br>경기도 고양시 일산동구 백마로 195, 엠시티타워 11001-A호</div>
+</div>
+
+<main id="main">
+  <section class="phead">
+    <div class="wrap">
+      <nav class="crumb" aria-label="현재 위치"><a href="index.html">아조딜</a><span>/</span><strong>정품 확인·등록</strong></nav>
+      <h1>제품 정품 확인·등록</h1>
+      <p>제품 라벨에 인쇄된 LOT/BATCH 번호와 구매 정보를 입력하면, 보유 LOT 데이터와 대조해 정품 여부를 확인하고 구매 정보를 등록합니다.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0;padding-bottom:72px">
+    <div class="wrap">
+      <div class="notice"><b>시안 안내</b><span>이 화면은 시안입니다. 실제 조회는 보유 LOT 데이터베이스 연동 후 동작하며, 지금은 아래 예시 LOT 4개만 정품으로 조회됩니다. <b><span class="nw">AZD-26A-1001</span> · <span class="nw">AZD-26A-1002</span> · <span class="nw">AZD-26A-1003</span> · <span class="nw">AZD-26B-2048</span></b></span></div>
+
+      <div class="verify-grid">
+        <form class="formcard" id="verifyForm" novalidate autocomplete="off">
+          <h2>제품 정보 입력</h2>
+          <p class="lead">제품 라벨의 LOT/BATCH 번호와 구매 정보를 입력해 주세요. <span style="color:var(--sage-d);font-weight:700">*</span> 표시는 필수 항목입니다.</p>
+          <div class="formgrid">
+            <div class="fld full" id="f-product">
+              <label class="lab" for="product">제품명<span class="req">*</span></label>
+              <select id="product" name="product">
+                <option value="아조딜 90캡슐/병">아조딜 90캡슐/병</option>
+              </select>
+            </div>
+            <div class="fld full" id="f-lot">
+              <label class="lab" for="lot">LOT / BATCH No.<span class="req">*</span></label>
+              <div class="lot-row">
+                <input id="lot" name="lot" type="text" placeholder="예: AZD-26A-1001" maxlength="24" spellcheck="false" autocapitalize="characters" aria-describedby="h-lot e-lot">
+              </div>
+              <p class="hint" id="h-lot">제품 라벨에 인쇄된 영문·숫자 조합을 하이픈까지 그대로 입력하세요.</p>
+              <p class="err" id="e-lot">LOT/BATCH 번호를 6자 이상 입력해 주세요.</p>
+            </div>
+            <div class="fld" id="f-date">
+              <label class="lab" for="date">구매일자<span class="req">*</span></label>
+              <input id="date" name="date" type="text" inputmode="numeric" placeholder="예: 2026-12-01" maxlength="10" aria-describedby="h-date e-date">
+              <p class="hint" id="h-date">YYYY-MM-DD 형식으로 입력해 주세요.</p>
+              <p class="err" id="e-date">구매일자를 확인해 주세요. (YYYY-MM-DD · 오늘 이후 날짜 불가)</p>
+            </div>
+            <div class="fld" id="f-phone">
+              <label class="lab" for="phone">휴대폰번호<span class="req">*</span></label>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="010-0000-0000" maxlength="13" aria-describedby="h-phone e-phone">
+              <p class="hint" id="h-phone">정품 확인 결과와 등록 안내에만 사용합니다.</p>
+              <p class="err" id="e-phone">휴대폰번호를 정확히 입력해 주세요. (예: 010-1234-5678)</p>
+            </div>
+            <div class="fld full" id="f-method">
+              <label class="lab" for="method">구매방법<span class="req">*</span></label>
+              <select id="method" name="method" aria-describedby="e-method">
+                <option value="">구매방법을 선택하세요</option>
+                <option value="동물병원에서 구매">동물병원에서 구매</option>
+                <option value="동물병원 처방 후 수령">동물병원 처방 후 수령</option>
+                <option value="기타">기타</option>
+              </select>
+              <p class="err" id="e-method">구매방법을 선택해 주세요.</p>
+            </div>
+            <div class="fld full" id="f-agree">
+              <div class="checkrow">
+                <input id="agree" name="agree" type="checkbox" aria-describedby="e-agree">
+                <label for="agree">(필수) 휴대폰번호 등 입력 정보를 정품 확인·등록 목적으로 수집·이용하는 데 동의합니다. <a href="#privacy">개인정보 안내</a></label>
+              </div>
+              <p class="err" id="e-agree">개인정보 수집·이용에 동의해 주세요.</p>
+            </div>
+          </div>
+
+          <div class="example">
+            <div class="t">예시 LOT으로 바로 체험해 보기<span>샘플 정보가 함께 입력됩니다</span></div>
+            <div class="example-btns">
+              <button type="button" class="lotchip" data-lot="AZD-26A-1001" data-mode="ok">AZD-26A-1001<small>정품</small></button>
+              <button type="button" class="lotchip" data-lot="AZD-26A-1002" data-mode="done">AZD-26A-1002<small>등록 완료</small></button>
+              <button type="button" class="lotchip" data-lot="AZD-26A-9999" data-mode="fail">AZD-26A-9999<small>미등록</small></button>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit" id="btnVerify">정품 확인·등록</button>
+            <button class="btn line" type="button" id="btnClear">초기화</button>
+          </div>
+        </form>
+
+        <aside class="resultcard" aria-label="정품 확인 결과">
+          <div class="result-head2">확인 결과 <span>시안 데모</span></div>
+          <div class="result-body" id="resultBody" aria-live="polite"></div>
+          <div class="result-foot">예시 정품 LOT 4개: <span class="nw">AZD-26A-1001</span> · <span class="nw">AZD-26A-1002</span> · <span class="nw">AZD-26A-1003</span> · <span class="nw">AZD-26B-2048</span> (그 외 번호는 미등록으로 표시됩니다)</div>
+        </aside>
+      </div>
+
+      <div class="steps3">
+        <div class="step3"><span class="no">01 · 확인</span><h3>제품 라벨의 LOT/BATCH 확인</h3><p>제품 라벨에 인쇄된 ‘LOT’ 또는 ‘BATCH’ 표기와 번호를 확인합니다.</p></div>
+        <div class="step3"><span class="no">02 · 입력</span><h3>제품·구매 정보 입력</h3><p>제품명, LOT/BATCH 번호, 구매일자, 휴대폰번호, 구매방법을 입력하고 동의합니다.</p></div>
+        <div class="step3"><span class="no">03 · 결과</span><h3>정품 확인·등록 결과 확인</h3><p>보유 LOT/BATCH 데이터와 대조해 정품 여부를 확인하고, 구매 정보를 등록합니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ivory" id="privacy">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>LOT/BATCH 번호는 제품 라벨에서 확인하세요</h2>
+        <div class="note">베토퀴놀코리아 「아조딜 구입처 안내」 기준</div>
+      </div>
+      <div class="lot-guide">
+        <div class="lot-visual"><img src="img/product-bottle.png" alt="아조딜 제품 라벨 사진"></div>
+        <div class="lot-copy">
+          <h2>고유번호(S/N)로 관리되는 정품 유통</h2>
+          <p>아조딜은 냉장이 유지되어야 하는 제품입니다. 베토퀴놀코리아는 각 제품에 고유번호(S/N)를 기재해 생산과 유통 과정을 관리하고 있습니다. 제품 라벨의 ‘LOT’ / ‘BATCH’ 표기 뒤 영문·숫자 조합이 고유번호입니다.</p>
+          <div class="lot-only"><b>안내</b> 일부 제품은 동물병원을 통해서만 판매됩니다. 고유번호가 확인되는 제품을 동물병원에서 구매하시고, 수의사 선생님의 지시에 따라 사용하시기 바랍니다.</div>
+          <div class="lot-only"><b>개인정보 수집·이용 안내 (시안)</b> 입력한 휴대폰번호는 정품 확인 결과 안내와 유통 관리 목적으로만 사용합니다. 실제 오픈 시 아조딜의 개인정보 처리방침에 따라 수집 항목·보관 기간·파기 절차를 안내합니다.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a class="logo" href="index.html"><span class="logo-word">Azodyl</span><span class="logo-sub">아조딜</span></a>
+        <p>반려동물 신장 케어를 위한 영양보조제, 아조딜의 공식 홈페이지입니다. 일부 제품은 동물병원을 통해서만 판매됩니다.</p>
+      </div>
+      <nav class="ft-nav" aria-label="푸터 메뉴">
+        <h4>MENU</h4>
+        <a href="index.html">아조딜</a>
+        <a href="clinics.html">동물병원 판매처 찾기</a>
+        <a href="verify.html">정품 확인·등록</a>
+        <a href="guide.html">복약 가이드</a>
+      </nav>
+      <div class="ft-info">
+        <h4>제품 정보</h4>
+        <p><b>수입·판매</b> 베토퀴놀코리아(주) · 대표자 마티유 프레첸</p>
+        <p><b>주소</b> 경기도 고양시 일산동구 백마로 195, 엠시티타워 11001-A호</p>
+        <p><b>문의</b> <a href="tel:0319678853">031-967-8853</a> · <a href="mailto:webmaster@vetoquinolkorea.com">webmaster@vetoquinolkorea.com</a></p>
+        <p><b>제조</b> ADH HEALTH PRODUCTS, INC. (미국) · <b>구분</b> 동물용의약외품</p>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>본 페이지는 MAKTOOB LAB이 제안용으로 제작한 시안이며 실제 아조딜 공식 사이트가 아닙니다. 병원 목록·주소·전화번호·LOT 번호는 모두 예시입니다.</span>
+      <span>© MAKTOOB LAB proposal demo · 2026</span>
+    </div>
+  </div>
+</footer>
+
+<aside class="rail" aria-label="빠른 메뉴">
+  <a href="clinics.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 17.5s5.5-5 5.5-9.2A5.5 5.5 0 0 0 4.5 8.3C4.5 12.5 10 17.5 10 17.5Z"/><circle cx="10" cy="8.3" r="1.9"/></svg>병원찾기</a>
+  <a href="verify.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2.5 3.5 5v4.5c0 4 2.8 6.9 6.5 8 3.7-1.1 6.5-4 6.5-8V5L10 2.5Z"/><path d="m7.2 10 2 2 3.6-3.8"/></svg>정품확인</a>
+  <a href="guide.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 3.5h9a2 2 0 0 1 2 2v11H6a2 2 0 0 1-2-2v-11Z"/><path d="M4 14.5a2 2 0 0 1 2-2h9"/></svg>복약가이드</a>
+  <a href="tel:0319678853"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4.2 3.5h3l1.3 3.4-2 1.4a10.7 10.7 0 0 0 5.2 5.2l1.4-2 3.4 1.3v3a1.5 1.5 0 0 1-1.6 1.5C8.6 16.9 3.1 11.4 2.7 5.1a1.5 1.5 0 0 1 1.5-1.6Z"/></svg>전화</a>
+</aside>
+
+<div class="mbar" aria-label="모바일 바로가기">
+  <a href="clinics.html">동물병원 찾기</a>
+  <a href="verify.html">정품 확인·등록</a>
+</div>
+
+<script src="assets/site.js"></script>
+<script>
+(function () {
+  var VALID = {
+    'AZD-26A-1001': {state: 'ok'},
+    'AZD-26A-1002': {state: 'done', date: '2026-12-18'},
+    'AZD-26A-1003': {state: 'ok'},
+    'AZD-26B-2048': {state: 'ok'}
+  };
+
+  var form = document.getElementById('verifyForm');
+  var lotEl = document.getElementById('lot');
+  var dateEl = document.getElementById('date');
+  var phoneEl = document.getElementById('phone');
+  var methodEl = document.getElementById('method');
+  var agreeEl = document.getElementById('agree');
+  var resultBody = document.getElementById('resultBody');
+
+  var ICON_CHECK = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var ICON_WARN = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 6.5v7" stroke-linecap="round"/><circle cx="12" cy="17.3" r="1.3" fill="currentColor" stroke="none"/></svg>';
+  var ICON_SEARCH = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.2"/><path d="m15.3 15.3 4.2 4.2" stroke-linecap="round"/></svg>';
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (m) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]; });
+  }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function nowStr() {
+    var d = new Date();
+    return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+  function todayStr() {
+    var d = new Date();
+    return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  }
+  function maskPhone(p) {
+    var d = p.replace(/[^0-9]/g, '');
+    if (d.length === 11) return d.slice(0, 3) + '-****-' + d.slice(7);
+    if (d.length === 10) return d.slice(0, 3) + '-***-' + d.slice(6);
+    return d;
+  }
+  function formatDate(v) {
+    var d = v.replace(/[^0-9]/g, '').slice(0, 8);
+    if (d.length <= 4) return d;
+    if (d.length <= 6) return d.slice(0, 4) + '-' + d.slice(4);
+    return d.slice(0, 4) + '-' + d.slice(4, 6) + '-' + d.slice(6);
+  }
+  function validDate(v) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;
+    var p = v.split('-').map(Number);
+    var d = new Date(p[0], p[1] - 1, p[2]);
+    if (d.getFullYear() !== p[0] || d.getMonth() !== p[1] - 1 || d.getDate() !== p[2]) return false;
+    var t = new Date(); t.setHours(0, 0, 0, 0); d.setHours(0, 0, 0, 0);
+    return d <= t && v >= '2000-01-01';
+  }
+  function formatPhone(v) {
+    var d = v.replace(/[^0-9]/g, '').slice(0, 11);
+    if (d.length < 4) return d;
+    if (d.length < 8) return d.slice(0, 3) + '-' + d.slice(3);
+    if (d.length === 10) return d.slice(0, 3) + '-' + d.slice(3, 6) + '-' + d.slice(6);
+    return d.slice(0, 3) + '-' + d.slice(3, 7) + '-' + d.slice(7);
+  }
+
+  function idle() {
+    resultBody.innerHTML =
+      '<div class="idle">' +
+        '<div class="ic">' + ICON_SEARCH + '</div>' +
+        '<b>LOT 번호를 입력하면<br>결과가 여기에 표시됩니다</b>' +
+        '<p>왼쪽에 제품 정보를 입력하고 ‘정품 확인·등록’을 눌러 주세요.</p>' +
+        '<ol>' +
+          '<li><b>01</b>제품 라벨의 LOT/BATCH 번호 확인</li>' +
+          '<li><b>02</b>제품명·구매일자·휴대폰번호·구매방법 입력</li>' +
+          '<li><b>03</b>보유 LOT 대조 → 정품 확인 및 등록</li>' +
+        '</ol>' +
+      '</div>';
+  }
+
+  function showResult(lot) {
+    var info = VALID[lot];
+    var product = document.getElementById('product').value;
+    var date = dateEl.value;
+    var phone = maskPhone(phoneEl.value);
+    var method = methodEl.value;
+
+    if (!info) {
+      resultBody.innerHTML =
+        '<div class="rstate warn">' +
+          '<div class="ric">' + ICON_WARN + '</div>' +
+          '<span class="rk">확인 불가</span>' +
+          '<h3>등록되지 않은 LOT 번호입니다</h3>' +
+          '<p>입력하신 번호와 일치하는 보유 LOT 정보를 찾지 못했습니다. 번호를 다시 한 번 확인해 주세요.</p>' +
+          '<div class="tip"><b>이런 경우 확인해 보세요</b>· 라벨의 LOT/BATCH 철자와 숫자를 다시 확인합니다.<br>· 영문 O와 숫자 0을 혼동하지 않았는지 확인합니다.<br>· 구입한 동물병원에 정품 유통 여부를 문의합니다.</div>' +
+          '<dl class="rlist">' +
+            '<div><dt>입력한 LOT</dt><dd>' + esc(lot) + '</dd></div>' +
+            '<div><dt>확인 일시</dt><dd>' + nowStr() + '</dd></div>' +
+          '</dl>' +
+          '<div class="acts"><a class="btn sm line" href="clinics.html">동물병원 찾기</a><a class="btn sm line" href="guide.html">복약 가이드</a></div>' +
+        '</div>';
+      return;
+    }
+
+    if (info.state === 'done') {
+      resultBody.innerHTML =
+        '<div class="rstate ok">' +
+          '<div class="ric">' + ICON_CHECK + '</div>' +
+          '<span class="rk">정품 확인 완료</span>' +
+          '<h3>이미 등록된 정품입니다</h3>' +
+          '<p>이 LOT 번호는 <b>' + esc(info.date) + '</b>에 정품 등록된 번호입니다. 중복 등록은 되지 않으며, 추가 확인이 필요하면 구입한 동물병원에 문의해 주세요.</p>' +
+          '<dl class="rlist">' +
+            '<div><dt>제품명</dt><dd>' + esc(product) + '</dd></div>' +
+            '<div><dt>LOT / BATCH</dt><dd>' + esc(lot) + '</dd></div>' +
+            '<div><dt>최초 등록일</dt><dd>' + esc(info.date) + '</dd></div>' +
+            '<div><dt>등록 상태</dt><dd>정품 등록 완료</dd></div>' +
+            '<div><dt>확인 일시</dt><dd>' + nowStr() + '</dd></div>' +
+          '</dl>' +
+        '</div>';
+      return;
+    }
+
+    var regNo = 'AZD-R-' + todayStr().replace(/-/g, '').slice(2) + '-' + lot.slice(-4);
+    resultBody.innerHTML =
+      '<div class="rstate ok">' +
+        '<div class="ric">' + ICON_CHECK + '</div>' +
+        '<span class="rk">정품 확인 완료</span>' +
+        '<h3>정품으로 확인되었습니다</h3>' +
+        '<p>아조딜 보유 LOT 데이터와 일치하는 번호입니다. 아래 정보로 정품 등록이 완료되었습니다.</p>' +
+        '<dl class="rlist">' +
+          '<div><dt>제품명</dt><dd>' + esc(product) + '</dd></div>' +
+          '<div><dt>LOT / BATCH</dt><dd>' + esc(lot) + '</dd></div>' +
+          '<div><dt>구매일자</dt><dd>' + esc(date) + '</dd></div>' +
+          '<div><dt>구매방법</dt><dd>' + esc(method) + '</dd></div>' +
+          '<div><dt>휴대폰번호</dt><dd>' + esc(phone) + '</dd></div>' +
+          '<div><dt>등록번호</dt><dd>' + esc(regNo) + '</dd></div>' +
+          '<div><dt>확인 일시</dt><dd>' + nowStr() + '</dd></div>' +
+        '</dl>' +
+        '<div class="tip"><b>정품 등록이 완료되었습니다.</b>등록된 정보는 정품 확인 및 유통 관리 목적으로만 사용됩니다. (시안)</div>' +
+      '</div>';
+  }
+
+  function setBad(id, bad) {
+    var el = document.getElementById(id);
+    el.classList.toggle('bad', !!bad);
+  }
+
+  function validate() {
+    var ok = true;
+    var lot = lotEl.value.trim().toUpperCase();
+    if (!/^[A-Z0-9][A-Z0-9-]{4,22}$/.test(lot)) { setBad('f-lot', true); ok = false; } else setBad('f-lot', false);
+    if (!validDate(dateEl.value.trim())) { setBad('f-date', true); ok = false; } else setBad('f-date', false);
+    var pd = phoneEl.value.replace(/[^0-9]/g, '');
+    if (!/^01[016789][0-9]{7,8}$/.test(pd)) { setBad('f-phone', true); ok = false; } else setBad('f-phone', false);
+    if (!methodEl.value) { setBad('f-method', true); ok = false; } else setBad('f-method', false);
+    if (!agreeEl.checked) { setBad('f-agree', true); ok = false; } else setBad('f-agree', false);
+    return ok;
+  }
+
+  function sampleFill(lot, mode) {
+    lotEl.value = lot;
+    dateEl.value = '2026-12-01';
+    phoneEl.value = '010-0000-0001';
+    methodEl.value = '동물병원에서 구매';
+    agreeEl.checked = true;
+    ['f-lot', 'f-date', 'f-phone', 'f-method', 'f-agree'].forEach(function (id) { setBad(id, false); });
+    showResult(lot.toUpperCase());
+    if (window.matchMedia('(max-width: 980px)').matches) {
+      document.querySelector('.resultcard').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!validate()) {
+      var firstBad = form.querySelector('.fld.bad input, .fld.bad select');
+      if (firstBad) firstBad.focus();
+      return;
+    }
+    showResult(lotEl.value.trim().toUpperCase());
+    if (window.matchMedia('(max-width: 980px)').matches) {
+      document.querySelector('.resultcard').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  });
+
+  phoneEl.addEventListener('input', function () { phoneEl.value = formatPhone(phoneEl.value); });
+  dateEl.addEventListener('input', function () { dateEl.value = formatDate(dateEl.value); });
+  lotEl.addEventListener('input', function () { lotEl.value = lotEl.value.toUpperCase(); });
+  [lotEl, dateEl, phoneEl, methodEl, agreeEl].forEach(function (el) {
+    el.addEventListener('input', function () {
+      var wrap = el.closest('.fld');
+      if (wrap) wrap.classList.remove('bad');
+    });
+    el.addEventListener('change', function () {
+      var wrap = el.closest('.fld');
+      if (wrap) wrap.classList.remove('bad');
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.lotchip'), function (b) {
+    b.addEventListener('click', function () { sampleFill(b.getAttribute('data-lot'), b.getAttribute('data-mode')); });
+  });
+
+  document.getElementById('btnClear').addEventListener('click', function () {
+    form.reset();
+    ['f-lot', 'f-date', 'f-phone', 'f-method', 'f-agree'].forEach(function (id) { setBad(id, false); });
+    idle();
+    lotEl.focus();
+  });
+
+  idle();
+})();
+</script>
+</body>
+</html>
