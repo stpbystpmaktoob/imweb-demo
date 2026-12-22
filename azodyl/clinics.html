@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>동물병원 판매처 찾기 | 아조딜</title>
 <meta name="description" content="시·도와 시·군·구, 병원명으로 아조딜 취급 동물병원을 찾아보세요. 병원명·주소·전화번호와 위치를 확인할 수 있습니다.">
-<meta name="theme-color" content="#1F7F71">
+<meta name="theme-color" content="#FBF6EC">
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="sr" href="#main">본문 바로가기</a>
@@ -22,7 +23,7 @@
     </nav>
     <div class="hd-r">
       <a class="hd-tel" href="tel:0319678853"><small>베토퀴놀코리아</small><b>031-967-8853</b></a>
-      <a class="btn sm" href="clinics.html">동물병원 찾기</a>
+      <a class="nav-cta" href="clinics.html">동물병원 찾기 <span class="arw" aria-hidden="true">→</span></a>
       <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -34,10 +35,10 @@
     <button class="mmenu-x" id="mclose" type="button" aria-label="메뉴 닫기">✕</button>
   </div>
   <nav aria-label="모바일 메뉴">
-    <a href="index.html">아조딜</a>
-    <a href="clinics.html" aria-current="page">동물병원 찾기</a>
-    <a href="verify.html">정품 확인·등록</a>
-    <a href="guide.html">복약 가이드</a>
+    <a href="index.html" style="--i:0"><small>01</small>아조딜</a>
+    <a href="clinics.html" style="--i:1" aria-current="page"><small>02</small>동물병원 찾기</a>
+    <a href="verify.html" style="--i:2"><small>03</small>정품 확인·등록</a>
+    <a href="guide.html" style="--i:3"><small>04</small>복약 가이드</a>
   </nav>
   <div class="mmenu-info"><b>베토퀴놀코리아(주)</b>031-967-8853 · webmaster@vetoquinolkorea.com<br>경기도 고양시 일산동구 백마로 195, 엠시티타워 11001-A호</div>
 </div>
@@ -46,16 +47,16 @@
   <section class="phead">
     <div class="wrap">
       <nav class="crumb" aria-label="현재 위치"><a href="index.html">아조딜</a><span>/</span><strong>동물병원 찾기</strong></nav>
-      <h1>동물병원 판매처 찾기</h1>
+      <h1 data-split="mask">동물병원 판매처 찾기</h1>
       <p>아조딜은 일부 제품이 동물병원을 통해서만 판매됩니다. 시·도와 시·군·구를 선택하거나 병원명을 입력해 가까운 취급 동물병원을 찾아보세요.</p>
     </div>
   </section>
 
-  <section class="sec" style="padding-top:0;padding-bottom:72px">
+  <section class="sec" style="padding-top:8px;padding-bottom:110px">
     <div class="wrap">
-      <div class="notice"><b>시안 안내</b><span>아래 병원 목록·주소·전화번호는 모두 <b>예시(샘플) 데이터</b>이며 실제 판매처 정보가 아닙니다. 실제 오픈 시 아조딜이 제공하는 판매처 목록으로 교체합니다.</span></div>
+      <div class="notice" data-reveal><b>시안 안내</b><span>아래 병원 목록·주소·전화번호는 모두 <b>예시(샘플) 데이터</b>이며 실제 판매처 정보가 아닙니다. 실제 오픈 시 아조딜이 제공하는 판매처 목록으로 교체합니다.</span></div>
 
-      <form class="filter" id="filterForm" autocomplete="off" role="search" aria-label="동물병원 검색">
+      <form class="filter" id="filterForm" autocomplete="off" role="search" aria-label="동물병원 검색" data-reveal>
         <div class="filter-grid">
           <div class="fld">
             <label for="sido">시/도</label>
@@ -70,7 +71,7 @@
             <input id="q" type="text" placeholder="병원명을 입력하세요 (예: 해든)" aria-label="병원명 검색">
           </div>
           <div class="filter-actions">
-            <button class="btn" type="submit" id="btnSearch">검색</button>
+            <button class="btn" type="submit" id="btnSearch">검색 <span class="arw" aria-hidden="true">→</span></button>
             <button class="btn line" type="button" id="btnReset">초기화</button>
           </div>
         </div>
@@ -91,7 +92,7 @@
           </div>
         </div>
 
-        <aside class="mapcard" aria-label="지도 안내">
+        <aside class="mapcard" aria-label="지도 안내" data-reveal="media">
           <div class="map-head"><h2>지도</h2><span id="mapCount">예시 위치 · 16곳</span></div>
           <div class="map-canvas" id="mapCanvas">
             <img src="img/map-kr.jpg" alt="대한민국 지도 (OpenStreetMap 기반)">
@@ -107,18 +108,24 @@
 
 <footer class="ft">
   <div class="wrap">
+    <div class="ft-top">
+      <p class="ft-word" aria-hidden="true">Azodyl</p>
+      <p class="ft-tag">반려동물 신장 케어를 위한 영양보조제, 아조딜의 공식 홈페이지입니다. 일부 제품은 동물병원을 통해서만 판매됩니다.</p>
+    </div>
     <div class="ft-grid">
-      <div class="ft-brand">
-        <a class="logo" href="index.html"><span class="logo-word">Azodyl</span><span class="logo-sub">아조딜</span></a>
-        <p>반려동물 신장 케어를 위한 영양보조제, 아조딜의 공식 홈페이지입니다. 일부 제품은 동물병원을 통해서만 판매됩니다.</p>
-      </div>
       <nav class="ft-nav" aria-label="푸터 메뉴">
-        <h4>MENU</h4>
+        <h4>Menu</h4>
         <a href="index.html">아조딜</a>
         <a href="clinics.html">동물병원 판매처 찾기</a>
         <a href="verify.html">정품 확인·등록</a>
         <a href="guide.html">복약 가이드</a>
       </nav>
+      <div class="ft-nav">
+        <h4>바로가기</h4>
+        <a href="clinics.html">동물병원 찾기</a>
+        <a href="verify.html">정품 확인·등록</a>
+        <a href="tel:0319678853">031-967-8853 전화</a>
+      </div>
       <div class="ft-info">
         <h4>제품 정보</h4>
         <p><b>수입·판매</b> 베토퀴놀코리아(주) · 대표자 마티유 프레첸</p>
@@ -134,17 +141,11 @@
   </div>
 </footer>
 
-<aside class="rail" aria-label="빠른 메뉴">
-  <a href="clinics.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 17.5s5.5-5 5.5-9.2A5.5 5.5 0 0 0 4.5 8.3C4.5 12.5 10 17.5 10 17.5Z"/><circle cx="10" cy="8.3" r="1.9"/></svg>병원찾기</a>
-  <a href="verify.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2.5 3.5 5v4.5c0 4 2.8 6.9 6.5 8 3.7-1.1 6.5-4 6.5-8V5L10 2.5Z"/><path d="m7.2 10 2 2 3.6-3.8"/></svg>정품확인</a>
-  <a href="guide.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 3.5h9a2 2 0 0 1 2 2v11H6a2 2 0 0 1-2-2v-11Z"/><path d="M4 14.5a2 2 0 0 1 2-2h9"/></svg>복약가이드</a>
-  <a href="tel:0319678853"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4.2 3.5h3l1.3 3.4-2 1.4a10.7 10.7 0 0 0 5.2 5.2l1.4-2 3.4 1.3v3a1.5 1.5 0 0 1-1.6 1.5C8.6 16.9 3.1 11.4 2.7 5.1a1.5 1.5 0 0 1 1.5-1.6Z"/></svg>전화</a>
-</aside>
-
-<div class="mbar" aria-label="모바일 바로가기">
+<div class="mbar" aria-label="빠른 바로가기">
   <a href="clinics.html">동물병원 찾기</a>
   <a href="verify.html">정품 확인·등록</a>
 </div>
+<div class="grain" aria-hidden="true"></div>
 
 <script src="assets/site.js"></script>
 <script>
@@ -207,6 +208,21 @@
   function telHref(t) { return 'tel:' + t.replace(/[^0-9]/g, ''); }
   function mapHref(c) { return 'https://map.naver.com/p/search/' + encodeURIComponent(c.name + ' ' + c.addr); }
 
+  /* 지도 핀은 한 번만 만들고, 필터에 따라 표시만 전환한다(부드러운 전환용). */
+  var pinDots = {};
+  CLINICS.forEach(function (c) {
+    var d = document.createElement('span');
+    d.className = 'pin-dot off';
+    d.style.left = c.x + '%'; d.style.top = c.y + '%';
+    d.setAttribute('data-pin', c.id);
+    mapCanvas.appendChild(d);
+    pinDots[c.id] = d;
+  });
+  var pinMk = document.createElement('span');
+  pinMk.className = 'pin-mk off';
+  pinMk.innerHTML = '<svg viewBox="0 0 26 34" aria-hidden="true"><path d="M13 0C5.8 0 0 5.8 0 13c0 9.8 13 21 13 21s13-11.2 13-21C26 5.8 20.2 0 13 0z" fill="#BE1A21"/><circle cx="13" cy="13" r="5.2" fill="#fff"/></svg>';
+  mapCanvas.appendChild(pinMk);
+
   function applyFilter() {
     var s = sidoEl.value, g = sigunguEl.value, q = qEl.value.trim().toLowerCase();
     visible = CLINICS.filter(function (c) {
@@ -228,9 +244,9 @@
     if (q) bits.push('“' + q + '”');
     filterEl.textContent = bits.length ? bits.join(' · ') : '전체 지역';
 
-    listEl.innerHTML = visible.map(function (c) {
+    listEl.innerHTML = visible.map(function (c, idx) {
       var on = c.id === state.selectedId;
-      return '<article class="clinic' + (on ? ' sel' : '') + '" data-id="' + c.id + '" tabindex="0" aria-label="' + esc(c.name) + ' 선택">' +
+      return '<article class="clinic' + (on ? ' sel' : '') + '" data-id="' + c.id + '" tabindex="0" style="--i:' + idx + '" aria-label="' + esc(c.name) + ' 선택">' +
         '<div class="clinic-top"><h3>' + esc(c.name) + '</h3><span class="chip-reg">' + esc(c.sido + ' ' + c.sigungu) + '</span><span class="chip-sample">예시</span></div>' +
         '<dl class="clinic-meta">' +
           '<div><dt>주소</dt><dd>' + esc(c.addr) + '</dd></div>' +
@@ -248,25 +264,22 @@
     listEl.hidden = visible.length === 0;
     mapCount.textContent = '예시 위치 · ' + visible.length + '곳';
 
-    /* 지도를 새로 그린다 */
-    Array.prototype.forEach.call(mapCanvas.querySelectorAll('.pin-dot,.pin-mk'), function (n) { n.remove(); });
-    visible.forEach(function (c) {
-      var d = document.createElement('span');
-      d.className = 'pin-dot';
-      d.style.left = c.x + '%'; d.style.top = c.y + '%';
-      mapCanvas.appendChild(d);
+    var visIds = {};
+    visible.forEach(function (c) { visIds[c.id] = true; });
+    CLINICS.forEach(function (c) {
+      pinDots[c.id].classList.toggle('off', !visIds[c.id]);
     });
+
     var sel = visible.filter(function (c) { return c.id === state.selectedId; })[0];
     if (sel) {
-      var m = document.createElement('span');
-      m.className = 'pin-mk';
-      m.style.left = sel.x + '%'; m.style.top = sel.y + '%';
-      m.innerHTML = '<svg viewBox="0 0 26 34" aria-hidden="true"><path d="M13 0C5.8 0 0 5.8 0 13c0 9.8 13 21 13 21s13-11.2 13-21C26 5.8 20.2 0 13 0z" fill="#BE1A21"/><circle cx="13" cy="13" r="5.2" fill="#fff"/></svg>';
-      mapCanvas.appendChild(m);
+      pinMk.style.left = sel.x + '%';
+      pinMk.style.top = sel.y + '%';
+      pinMk.classList.remove('off');
       mapSel.innerHTML = '<div class="nm">' + esc(sel.name) + '<span class="chip-reg">' + esc(sel.sido + ' ' + sel.sigungu) + '</span></div>' +
         '<div class="ad">' + esc(sel.addr) + ' · ' + esc(sel.tel) + '</div>' +
         '<a class="go" href="' + mapHref(sel) + '" target="_blank" rel="noopener">네이버 지도에서 열기 →</a>';
     } else {
+      pinMk.classList.add('off');
       mapSel.innerHTML = '<div class="nm">선택된 병원이 없습니다</div><div class="ad">검색 조건을 바꿔 다시 찾아보세요.</div>';
     }
   }

@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>제품 정품 확인·등록 | 아조딜</title>
 <meta name="description" content="아조딜 제품 라벨의 LOT/BATCH 번호와 구매 정보를 입력해 정품 여부를 확인하고 등록하세요.">
-<meta name="theme-color" content="#1F7F71">
+<meta name="theme-color" content="#FBF6EC">
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="sr" href="#main">본문 바로가기</a>
@@ -22,7 +23,7 @@
     </nav>
     <div class="hd-r">
       <a class="hd-tel" href="tel:0319678853"><small>베토퀴놀코리아</small><b>031-967-8853</b></a>
-      <a class="btn sm" href="clinics.html">동물병원 찾기</a>
+      <a class="nav-cta" href="clinics.html">동물병원 찾기 <span class="arw" aria-hidden="true">→</span></a>
       <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -34,10 +35,10 @@
     <button class="mmenu-x" id="mclose" type="button" aria-label="메뉴 닫기">✕</button>
   </div>
   <nav aria-label="모바일 메뉴">
-    <a href="index.html">아조딜</a>
-    <a href="clinics.html">동물병원 찾기</a>
-    <a href="verify.html" aria-current="page">정품 확인·등록</a>
-    <a href="guide.html">복약 가이드</a>
+    <a href="index.html" style="--i:0"><small>01</small>아조딜</a>
+    <a href="clinics.html" style="--i:1"><small>02</small>동물병원 찾기</a>
+    <a href="verify.html" style="--i:2" aria-current="page"><small>03</small>정품 확인·등록</a>
+    <a href="guide.html" style="--i:3"><small>04</small>복약 가이드</a>
   </nav>
   <div class="mmenu-info"><b>베토퀴놀코리아(주)</b>031-967-8853 · webmaster@vetoquinolkorea.com<br>경기도 고양시 일산동구 백마로 195, 엠시티타워 11001-A호</div>
 </div>
@@ -46,17 +47,17 @@
   <section class="phead">
     <div class="wrap">
       <nav class="crumb" aria-label="현재 위치"><a href="index.html">아조딜</a><span>/</span><strong>정품 확인·등록</strong></nav>
-      <h1>제품 정품 확인·등록</h1>
+      <h1 data-split="mask">제품 정품 확인·등록</h1>
       <p>제품 라벨에 인쇄된 LOT/BATCH 번호와 구매 정보를 입력하면, 보유 LOT 데이터와 대조해 정품 여부를 확인하고 구매 정보를 등록합니다.</p>
     </div>
   </section>
 
-  <section class="sec" style="padding-top:0;padding-bottom:72px">
+  <section class="sec" style="padding-top:8px;padding-bottom:172px">
     <div class="wrap">
-      <div class="notice"><b>시안 안내</b><span>이 화면은 시안입니다. 실제 조회는 보유 LOT 데이터베이스 연동 후 동작하며, 지금은 아래 예시 LOT 4개만 정품으로 조회됩니다. <b><span class="nw">AZD-26A-1001</span> · <span class="nw">AZD-26A-1002</span> · <span class="nw">AZD-26A-1003</span> · <span class="nw">AZD-26B-2048</span></b></span></div>
+      <div class="notice" data-reveal><b>시안 안내</b><span>이 화면은 시안입니다. 실제 조회는 보유 LOT 데이터베이스 연동 후 동작하며, 지금은 아래 예시 LOT 4개만 정품으로 조회됩니다. <b><span class="nw">AZD-26A-1001</span> · <span class="nw">AZD-26A-1002</span> · <span class="nw">AZD-26A-1003</span> · <span class="nw">AZD-26B-2048</span></b></span></div>
 
       <div class="verify-grid">
-        <form class="formcard" id="verifyForm" novalidate autocomplete="off">
+        <form class="formcard" id="verifyForm" novalidate autocomplete="off" data-reveal>
           <h2>제품 정보 입력</h2>
           <p class="lead">제품 라벨의 LOT/BATCH 번호와 구매 정보를 입력해 주세요. <span style="color:var(--sage-d);font-weight:700">*</span> 표시는 필수 항목입니다.</p>
           <div class="formgrid">
@@ -115,35 +116,41 @@
           </div>
 
           <div class="form-actions">
-            <button class="btn" type="submit" id="btnVerify">정품 확인·등록</button>
+            <button class="btn" type="submit" id="btnVerify">정품 확인·등록 <span class="arw" aria-hidden="true">→</span></button>
             <button class="btn line" type="button" id="btnClear">초기화</button>
           </div>
         </form>
 
-        <aside class="resultcard" aria-label="정품 확인 결과">
+        <aside class="resultcard" aria-label="정품 확인 결과" data-reveal="media">
           <div class="result-head2">확인 결과 <span>시안 데모</span></div>
           <div class="result-body" id="resultBody" aria-live="polite"></div>
           <div class="result-foot">예시 정품 LOT 4개: <span class="nw">AZD-26A-1001</span> · <span class="nw">AZD-26A-1002</span> · <span class="nw">AZD-26A-1003</span> · <span class="nw">AZD-26B-2048</span> (그 외 번호는 미등록으로 표시됩니다)</div>
         </aside>
       </div>
 
-      <div class="steps3">
-        <div class="step3"><span class="no">01 · 확인</span><h3>제품 라벨의 LOT/BATCH 확인</h3><p>제품 라벨에 인쇄된 ‘LOT’ 또는 ‘BATCH’ 표기와 번호를 확인합니다.</p></div>
-        <div class="step3"><span class="no">02 · 입력</span><h3>제품·구매 정보 입력</h3><p>제품명, LOT/BATCH 번호, 구매일자, 휴대폰번호, 구매방법을 입력하고 동의합니다.</p></div>
-        <div class="step3"><span class="no">03 · 결과</span><h3>정품 확인·등록 결과 확인</h3><p>보유 LOT/BATCH 데이터와 대조해 정품 여부를 확인하고, 구매 정보를 등록합니다.</p></div>
+      <div class="steps3" data-stagger="110" data-stagger-base="0">
+        <div class="step3" data-reveal><span class="no">01 · 확인</span><h3>제품 라벨의 LOT/BATCH 확인</h3><p>제품 라벨에 인쇄된 ‘LOT’ 또는 ‘BATCH’ 표기와 번호를 확인합니다.</p></div>
+        <div class="step3" data-reveal><span class="no">02 · 입력</span><h3>제품·구매 정보 입력</h3><p>제품명, LOT/BATCH 번호, 구매일자, 휴대폰번호, 구매방법을 입력하고 동의합니다.</p></div>
+        <div class="step3" data-reveal><span class="no">03 · 결과</span><h3>정품 확인·등록 결과 확인</h3><p>보유 LOT/BATCH 데이터와 대조해 정품 여부를 확인하고, 구매 정보를 등록합니다.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="sec ivory" id="privacy">
+  <section class="sheet-ivory" id="privacy" style="padding:104px 0 130px">
     <div class="wrap">
       <div class="sec-head">
-        <h2>LOT/BATCH 번호는 제품 라벨에서 확인하세요</h2>
-        <div class="note">베토퀴놀코리아 「아조딜 구입처 안내」 기준</div>
+        <div>
+          <span class="micro" data-reveal>LOT 안내</span>
+          <h2 data-reveal>LOT/BATCH 번호는<br>제품 라벨에서 확인하세요</h2>
+        </div>
+        <p class="sec-note" data-reveal>베토퀴놀코리아 「아조딜 구입처 안내」 기준</p>
       </div>
       <div class="lot-guide">
-        <div class="lot-visual"><img src="img/product-bottle.png" alt="아조딜 제품 라벨 사진"></div>
-        <div class="lot-copy">
+        <div class="lot-visual" data-reveal="media">
+          <img src="img/azodyl-bottle.png" alt="아조딜 제품 라벨 사진" loading="lazy" width="676" height="872">
+          <span class="tag">라벨의 LOT / BATCH 표기</span>
+        </div>
+        <div class="lot-copy" data-reveal>
           <h2>고유번호(S/N)로 관리되는 정품 유통</h2>
           <p>아조딜은 냉장이 유지되어야 하는 제품입니다. 베토퀴놀코리아는 각 제품에 고유번호(S/N)를 기재해 생산과 유통 과정을 관리하고 있습니다. 제품 라벨의 ‘LOT’ / ‘BATCH’ 표기 뒤 영문·숫자 조합이 고유번호입니다.</p>
           <div class="lot-only"><b>안내</b> 일부 제품은 동물병원을 통해서만 판매됩니다. 고유번호가 확인되는 제품을 동물병원에서 구매하시고, 수의사 선생님의 지시에 따라 사용하시기 바랍니다.</div>
@@ -156,18 +163,24 @@
 
 <footer class="ft">
   <div class="wrap">
+    <div class="ft-top">
+      <p class="ft-word" aria-hidden="true">Azodyl</p>
+      <p class="ft-tag">반려동물 신장 케어를 위한 영양보조제, 아조딜의 공식 홈페이지입니다. 일부 제품은 동물병원을 통해서만 판매됩니다.</p>
+    </div>
     <div class="ft-grid">
-      <div class="ft-brand">
-        <a class="logo" href="index.html"><span class="logo-word">Azodyl</span><span class="logo-sub">아조딜</span></a>
-        <p>반려동물 신장 케어를 위한 영양보조제, 아조딜의 공식 홈페이지입니다. 일부 제품은 동물병원을 통해서만 판매됩니다.</p>
-      </div>
       <nav class="ft-nav" aria-label="푸터 메뉴">
-        <h4>MENU</h4>
+        <h4>Menu</h4>
         <a href="index.html">아조딜</a>
         <a href="clinics.html">동물병원 판매처 찾기</a>
         <a href="verify.html">정품 확인·등록</a>
         <a href="guide.html">복약 가이드</a>
       </nav>
+      <div class="ft-nav">
+        <h4>바로가기</h4>
+        <a href="clinics.html">동물병원 찾기</a>
+        <a href="verify.html">정품 확인·등록</a>
+        <a href="tel:0319678853">031-967-8853 전화</a>
+      </div>
       <div class="ft-info">
         <h4>제품 정보</h4>
         <p><b>수입·판매</b> 베토퀴놀코리아(주) · 대표자 마티유 프레첸</p>
@@ -183,17 +196,11 @@
   </div>
 </footer>
 
-<aside class="rail" aria-label="빠른 메뉴">
-  <a href="clinics.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 17.5s5.5-5 5.5-9.2A5.5 5.5 0 0 0 4.5 8.3C4.5 12.5 10 17.5 10 17.5Z"/><circle cx="10" cy="8.3" r="1.9"/></svg>병원찾기</a>
-  <a href="verify.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2.5 3.5 5v4.5c0 4 2.8 6.9 6.5 8 3.7-1.1 6.5-4 6.5-8V5L10 2.5Z"/><path d="m7.2 10 2 2 3.6-3.8"/></svg>정품확인</a>
-  <a href="guide.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 3.5h9a2 2 0 0 1 2 2v11H6a2 2 0 0 1-2-2v-11Z"/><path d="M4 14.5a2 2 0 0 1 2-2h9"/></svg>복약가이드</a>
-  <a href="tel:0319678853"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4.2 3.5h3l1.3 3.4-2 1.4a10.7 10.7 0 0 0 5.2 5.2l1.4-2 3.4 1.3v3a1.5 1.5 0 0 1-1.6 1.5C8.6 16.9 3.1 11.4 2.7 5.1a1.5 1.5 0 0 1 1.5-1.6Z"/></svg>전화</a>
-</aside>
-
-<div class="mbar" aria-label="모바일 바로가기">
+<div class="mbar" aria-label="빠른 바로가기">
   <a href="clinics.html">동물병원 찾기</a>
   <a href="verify.html">정품 확인·등록</a>
 </div>
+<div class="grain" aria-hidden="true"></div>
 
 <script src="assets/site.js"></script>
 <script>
@@ -212,9 +219,12 @@
   var methodEl = document.getElementById('method');
   var agreeEl = document.getElementById('agree');
   var resultBody = document.getElementById('resultBody');
+  var resultCard = document.querySelector('.resultcard');
+  var headNote = document.querySelector('.result-head2 span');
+  var scanTimer = 0;
 
-  var ICON_CHECK = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  var ICON_WARN = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 6.5v7" stroke-linecap="round"/><circle cx="12" cy="17.3" r="1.3" fill="currentColor" stroke="none"/></svg>';
+  var ICON_CHECK = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var ICON_WARN = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 6.5v7" stroke-linecap="round"/><circle cx="12" cy="17.3" r="1.3" fill="currentColor" stroke="none"/></svg>';
   var ICON_SEARCH = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.2"/><path d="m15.3 15.3 4.2 4.2" stroke-linecap="round"/></svg>';
 
   function esc(s) {
@@ -257,7 +267,39 @@
     return d.slice(0, 3) + '-' + d.slice(3, 7) + '-' + d.slice(7);
   }
 
+  /* 결과 카드의 단계별 리빌 순서(--i)를 매긴다 */
+  function stageReveal() {
+    var state = resultBody.querySelector('.rstate');
+    if (!state) return;
+    var idx = 0;
+    Array.prototype.forEach.call(state.children, function (el) {
+      if (el.classList.contains('ric')) { el.style.setProperty('--i', '0'); return; }
+      if (el.classList.contains('rlist')) {
+        var j = 0;
+        Array.prototype.forEach.call(el.children, function (row) { row.style.setProperty('--i', j++); });
+        idx++;
+        return;
+      }
+      el.style.setProperty('--i', idx++);
+    });
+  }
+
+  function scan() {
+    if (!resultCard) return;
+    resultCard.classList.remove('scanning');
+    /* reflow → 재시작 */
+    void resultCard.offsetWidth;
+    resultCard.classList.add('scanning');
+    clearTimeout(scanTimer);
+    scanTimer = setTimeout(function () { resultCard.classList.remove('scanning'); }, 900);
+  }
+
+  function setHeadNote(txt) {
+    if (headNote) headNote.textContent = txt;
+  }
+
   function idle() {
+    setHeadNote('시안 데모');
     resultBody.innerHTML =
       '<div class="idle">' +
         '<div class="ic">' + ICON_SEARCH + '</div>' +
@@ -279,6 +321,7 @@
     var method = methodEl.value;
 
     if (!info) {
+      setHeadNote('확인 불가');
       resultBody.innerHTML =
         '<div class="rstate warn">' +
           '<div class="ric">' + ICON_WARN + '</div>' +
@@ -292,10 +335,12 @@
           '</dl>' +
           '<div class="acts"><a class="btn sm line" href="clinics.html">동물병원 찾기</a><a class="btn sm line" href="guide.html">복약 가이드</a></div>' +
         '</div>';
+      stageReveal(); scan();
       return;
     }
 
     if (info.state === 'done') {
+      setHeadNote('등록 완료');
       resultBody.innerHTML =
         '<div class="rstate ok">' +
           '<div class="ric">' + ICON_CHECK + '</div>' +
@@ -310,10 +355,12 @@
             '<div><dt>확인 일시</dt><dd>' + nowStr() + '</dd></div>' +
           '</dl>' +
         '</div>';
+      stageReveal(); scan();
       return;
     }
 
     var regNo = 'AZD-R-' + todayStr().replace(/-/g, '').slice(2) + '-' + lot.slice(-4);
+    setHeadNote('정품 확인');
     resultBody.innerHTML =
       '<div class="rstate ok">' +
         '<div class="ric">' + ICON_CHECK + '</div>' +
@@ -331,6 +378,7 @@
         '</dl>' +
         '<div class="tip"><b>정품 등록이 완료되었습니다.</b>등록된 정보는 정품 확인 및 유통 관리 목적으로만 사용됩니다. (시안)</div>' +
       '</div>';
+    stageReveal(); scan();
   }
 
   function setBad(id, bad) {
@@ -358,7 +406,7 @@
     agreeEl.checked = true;
     ['f-lot', 'f-date', 'f-phone', 'f-method', 'f-agree'].forEach(function (id) { setBad(id, false); });
     showResult(lot.toUpperCase());
-    if (window.matchMedia('(max-width: 980px)').matches) {
+    if (window.matchMedia('(max-width: 1023px)').matches) {
       document.querySelector('.resultcard').scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
   }
@@ -371,7 +419,7 @@
       return;
     }
     showResult(lotEl.value.trim().toUpperCase());
-    if (window.matchMedia('(max-width: 980px)').matches) {
+    if (window.matchMedia('(max-width: 1023px)').matches) {
       document.querySelector('.resultcard').scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
   });

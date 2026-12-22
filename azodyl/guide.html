@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>복약 가이드 | 아조딜</title>
 <meta name="description" content="아조딜 체중별 1일 급여량, 급여 방법, 보관 방법과 자주 묻는 질문을 확인하세요.">
-<meta name="theme-color" content="#1F7F71">
+<meta name="theme-color" content="#FBF6EC">
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="sr" href="#main">본문 바로가기</a>
@@ -22,7 +23,7 @@
     </nav>
     <div class="hd-r">
       <a class="hd-tel" href="tel:0319678853"><small>베토퀴놀코리아</small><b>031-967-8853</b></a>
-      <a class="btn sm" href="clinics.html">동물병원 찾기</a>
+      <a class="nav-cta" href="clinics.html">동물병원 찾기 <span class="arw" aria-hidden="true">→</span></a>
       <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -34,10 +35,10 @@
     <button class="mmenu-x" id="mclose" type="button" aria-label="메뉴 닫기">✕</button>
   </div>
   <nav aria-label="모바일 메뉴">
-    <a href="index.html">아조딜</a>
-    <a href="clinics.html">동물병원 찾기</a>
-    <a href="verify.html">정품 확인·등록</a>
-    <a href="guide.html" aria-current="page">복약 가이드</a>
+    <a href="index.html" style="--i:0"><small>01</small>아조딜</a>
+    <a href="clinics.html" style="--i:1"><small>02</small>동물병원 찾기</a>
+    <a href="verify.html" style="--i:2"><small>03</small>정품 확인·등록</a>
+    <a href="guide.html" style="--i:3" aria-current="page"><small>04</small>복약 가이드</a>
   </nav>
   <div class="mmenu-info"><b>베토퀴놀코리아(주)</b>031-967-8853 · webmaster@vetoquinolkorea.com<br>경기도 고양시 일산동구 백마로 195, 엠시티타워 11001-A호</div>
 </div>
@@ -46,31 +47,38 @@
   <section class="phead">
     <div class="wrap">
       <nav class="crumb" aria-label="현재 위치"><a href="index.html">아조딜</a><span>/</span><strong>복약 가이드</strong></nav>
-      <h1>복약 가이드</h1>
+      <h1 data-split="mask">복약 가이드</h1>
       <p>체중별 1일 급여량과 올바른 급여 방법, 보관 방법을 확인하세요. 아조딜은 수의사의 지시에 따라 사용합니다.</p>
     </div>
   </section>
 
+  <!-- 탭 인디케이터가 따라 움직이는 섹션 내비 -->
   <div class="guide-nav" aria-label="복약 가이드 바로가기">
     <div class="wrap">
-      <a href="#dose">체중별 급여량</a>
-      <a href="#howto">급여 방법</a>
-      <a href="#storage">보관 방법</a>
-      <a href="#faq">자주 묻는 질문</a>
+      <div class="gnav-pill">
+        <span class="gind" aria-hidden="true"></span>
+        <a href="#dose" class="on">체중별 급여량</a>
+        <a href="#howto">급여 방법</a>
+        <a href="#storage">보관 방법</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </div>
     </div>
   </div>
 
   <div class="wrap">
-    <figure class="gband"><img src="img/home.jpg" alt="창가에서 나란히 쉬고 있는 고양이와 강아지"></figure>
+    <figure class="gband" data-reveal="media">
+      <img src="img/home.jpg" alt="창가에서 나란히 쉬고 있는 고양이와 강아지" loading="lazy">
+      <figcaption>아조딜은 수의사의 지시에 따라 사용합니다</figcaption>
+    </figure>
   </div>
 
   <section class="gsec" id="dose">
     <div class="wrap">
       <div class="sub-head">
-        <h2>체중별 1일 급여량</h2>
-        <div class="note">베토퀴놀코리아 제품 안내 기준 · 2026-12-22 확인</div>
+        <h2 data-reveal>체중별 1일 급여량</h2>
+        <div class="note" data-reveal>베토퀴놀코리아 제품 안내 기준 · 2026-12-22 확인</div>
       </div>
-      <div class="dose-wrap">
+      <div class="dose-wrap" data-reveal="media">
         <table class="dose-table">
           <caption class="sr">체중별 아조딜 1일 급여량과 하루 급여 예시</caption>
           <thead>
@@ -80,36 +88,36 @@
             <tr>
               <td class="w">2.3kg 이하</td>
               <td class="d">1일 1캡슐</td>
-              <td class="cap"><span class="capg"><i>오전</i><svg width="26" height="12" viewBox="0 0 28 13" aria-hidden="true"><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="#1F7F71"/><path d="M6.5 0.75h7.25v11.5H6.5a5.75 5.75 0 0 1 0-11.5Z" fill="#fff"/><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span></td>
+              <td class="cap"><span class="caps"><span class="capg"><i>오전</i><svg width="34" height="16" viewBox="0 0 34 16" aria-hidden="true"><rect x="1" y="1" width="32" height="14" rx="7" fill="#1F7F71"/><path d="M8 1h8v14H8A7 7 0 0 1 1 8 7 7 0 0 1 8 1Z" fill="#FFFDF8"/><rect x="1" y="1" width="32" height="14" rx="7" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span></span></td>
             </tr>
             <tr>
               <td class="w">2.3kg ~ 4.6kg</td>
               <td class="d">1일 2캡슐<small>오전·오후 각 1캡슐씩</small></td>
-              <td class="cap"><span class="capg"><i>오전</i><svg width="26" height="12" viewBox="0 0 28 13" aria-hidden="true"><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="#1F7F71"/><path d="M6.5 0.75h7.25v11.5H6.5a5.75 5.75 0 0 1 0-11.5Z" fill="#fff"/><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span><span class="capg"><i>오후</i><svg width="26" height="12" viewBox="0 0 28 13" aria-hidden="true"><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="#1F7F71"/><path d="M6.5 0.75h7.25v11.5H6.5a5.75 5.75 0 0 1 0-11.5Z" fill="#fff"/><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span></td>
+              <td class="cap"><span class="caps"><span class="capg"><i>오전</i><svg width="34" height="16" viewBox="0 0 34 16" aria-hidden="true"><rect x="1" y="1" width="32" height="14" rx="7" fill="#1F7F71"/><path d="M8 1h8v14H8A7 7 0 0 1 1 8 7 7 0 0 1 8 1Z" fill="#FFFDF8"/><rect x="1" y="1" width="32" height="14" rx="7" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span><span class="capg"><i>오후</i><svg width="34" height="16" viewBox="0 0 34 16" aria-hidden="true"><rect x="1" y="1" width="32" height="14" rx="7" fill="#1F7F71"/><path d="M8 1h8v14H8A7 7 0 0 1 1 8 7 7 0 0 1 8 1Z" fill="#FFFDF8"/><rect x="1" y="1" width="32" height="14" rx="7" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span></span></td>
             </tr>
             <tr>
               <td class="w">4.6kg 이상</td>
               <td class="d">1일 3캡슐<small>오전 2캡슐 · 오후 1캡슐</small></td>
-              <td class="cap"><span class="capg"><i>오전</i><svg width="26" height="12" viewBox="0 0 28 13" aria-hidden="true"><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="#1F7F71"/><path d="M6.5 0.75h7.25v11.5H6.5a5.75 5.75 0 0 1 0-11.5Z" fill="#fff"/><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg><svg width="26" height="12" viewBox="0 0 28 13" aria-hidden="true"><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="#1F7F71"/><path d="M6.5 0.75h7.25v11.5H6.5a5.75 5.75 0 0 1 0-11.5Z" fill="#fff"/><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span><span class="capg"><i>오후</i><svg width="26" height="12" viewBox="0 0 28 13" aria-hidden="true"><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="#1F7F71"/><path d="M6.5 0.75h7.25v11.5H6.5a5.75 5.75 0 0 1 0-11.5Z" fill="#fff"/><rect x="0.75" y="0.75" width="26.5" height="11.5" rx="5.75" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span></td>
+              <td class="cap"><span class="caps"><span class="capg"><i>오전</i><svg width="34" height="16" viewBox="0 0 34 16" aria-hidden="true"><rect x="1" y="1" width="32" height="14" rx="7" fill="#1F7F71"/><path d="M8 1h8v14H8A7 7 0 0 1 1 8 7 7 0 0 1 8 1Z" fill="#FFFDF8"/><rect x="1" y="1" width="32" height="14" rx="7" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg><svg width="34" height="16" viewBox="0 0 34 16" aria-hidden="true"><rect x="1" y="1" width="32" height="14" rx="7" fill="#1F7F71"/><path d="M8 1h8v14H8A7 7 0 0 1 1 8 7 7 0 0 1 8 1Z" fill="#FFFDF8"/><rect x="1" y="1" width="32" height="14" rx="7" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span><span class="capg"><i>오후</i><svg width="34" height="16" viewBox="0 0 34 16" aria-hidden="true"><rect x="1" y="1" width="32" height="14" rx="7" fill="#1F7F71"/><path d="M8 1h8v14H8A7 7 0 0 1 1 8 7 7 0 0 1 8 1Z" fill="#FFFDF8"/><rect x="1" y="1" width="32" height="14" rx="7" fill="none" stroke="#1F7F71" stroke-width="1.5"/></svg></span></span></td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="dose-note">위 표는 베토퀴놀코리아 제품 안내의 용법·용량(2.3kg 이하 1일 1캡슐 / 2.3~4.6kg 1일 2캡슐 / 4.6kg 이상 1일 3캡슐)을 그대로 옮긴 것입니다. 개별 반려동물의 급여량은 수의사의 지시를 따르세요.</p>
+      <p class="dose-note" data-reveal>위 표는 베토퀴놀코리아 제품 안내의 용법·용량(2.3kg 이하 1일 1캡슐 / 2.3~4.6kg 1일 2캡슐 / 4.6kg 이상 1일 3캡슐)을 그대로 옮긴 것입니다. 개별 반려동물의 급여량은 수의사의 지시를 따르세요.</p>
     </div>
   </section>
 
   <section class="gsec" id="howto">
     <div class="wrap">
       <div class="sub-head">
-        <h2>올바른 급여 방법</h2>
-        <div class="note">급여 습관이 아조딜의 유익균을 지킵니다</div>
+        <h2 data-reveal>올바른 급여 방법</h2>
+        <div class="note" data-reveal>급여 습관이 아조딜의 유익균을 지킵니다</div>
       </div>
-      <div class="tips">
-        <div class="tip"><span class="tn">01</span><h3>공복에 급여하세요</h3><p>식사 1시간 전 또는 식사 후 2시간 뒤에 공복 상태로 급여해 주세요. 급여할 때 신선한 물을 자유롭게 마실 수 있도록 해 주세요.</p></div>
-        <div class="tip"><span class="tn">02</span><h3>캡슐은 열지 말고 통째로</h3><p>아조딜은 유익균이 대장까지 살아서 도달하도록 장용성 캡슐로 제조되었습니다. 캡슐을 열거나 부수지 말고 그대로 투여해 주세요.</p></div>
-        <div class="tip"><span class="tn">03</span><h3>항생제와는 4~5시간 간격</h3><p>항생제가 아조딜 유익균의 활성에 영향을 미쳐 효과가 감소할 수 있습니다. 항생제를 복용 중인 경우 아조딜과 4~5시간 간격으로 급여해 주세요.</p></div>
-        <div class="tip"><span class="tn">04</span><h3>수의사의 지시에 따라 사용</h3><p>아조딜은 수의사의 지시에 의해 사용합니다. 급여 중 상태 변화가 있거나 다른 약을 함께 복용 중이라면 수의사와 상담하세요.</p></div>
+      <div class="tips" data-stagger="90" data-stagger-base="0">
+        <div class="gtip" data-reveal><span class="tn">01</span><h3>공복에 급여하세요</h3><p>식사 1시간 전 또는 식사 후 2시간 뒤에 공복 상태로 급여해 주세요. 급여할 때 신선한 물을 자유롭게 마실 수 있도록 해 주세요.</p></div>
+        <div class="gtip" data-reveal><span class="tn">02</span><h3>캡슐은 열지 말고 통째로</h3><p>아조딜은 유익균이 대장까지 살아서 도달하도록 장용성 캡슐로 제조되었습니다. 캡슐을 열거나 부수지 말고 그대로 투여해 주세요.</p></div>
+        <div class="gtip" data-reveal><span class="tn">03</span><h3>항생제와는 4~5시간 간격</h3><p>항생제가 아조딜 유익균의 활성에 영향을 미쳐 효과가 감소할 수 있습니다. 항생제를 복용 중인 경우 아조딜과 4~5시간 간격으로 급여해 주세요.</p></div>
+        <div class="gtip" data-reveal><span class="tn">04</span><h3>수의사의 지시에 따라 사용</h3><p>아조딜은 수의사의 지시에 의해 사용합니다. 급여 중 상태 변화가 있거나 다른 약을 함께 복용 중이라면 수의사와 상담하세요.</p></div>
       </div>
     </div>
   </section>
@@ -117,46 +125,58 @@
   <section class="gsec" id="storage">
     <div class="wrap">
       <div class="sub-head">
-        <h2>보관 방법</h2>
-        <div class="note">유익균의 활성을 유지하려면 냉장 보관이 필요합니다</div>
+        <h2 data-reveal>보관 방법</h2>
+        <div class="note" data-reveal>유익균의 활성을 유지하려면 냉장 보관이 필요합니다</div>
       </div>
-      <div class="store-grid">
-        <div class="store"><h3>항상 냉장보관</h3><p>아조딜은 냉장이 유지되어야 하는 제품입니다. 유익균의 활성을 유지하기 위해 <b>항상 냉장 보관</b>하세요.</p></div>
-        <div class="store"><h3>유효기간 24개월</h3><p>유효기간은 <b>제조일로부터 24개월</b>입니다. 제품 라벨의 표기를 함께 확인해 주세요.</p></div>
-        <div class="store"><h3>어린이 손이 닿지 않는 곳</h3><p>어린이의 손이 닿지 않는 곳에 보관하세요. 캡슐은 열거나 부수지 말고 통째로 보관·투여하세요.</p></div>
+      <div class="store-grid" data-stagger="90" data-stagger-base="0">
+        <div class="store" data-reveal>
+          <span class="si" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4 6l16 12M20 6 4 18M12 5.5 9.5 3M12 5.5 14.5 3M12 18.5 9.5 21M12 18.5l2.5 2.5M5.8 8.7 2.6 8.2M5.8 15.3l-3.2.5M18.2 8.7l3.2-.5M18.2 15.3l3.2.5"/></svg></span>
+          <h3>항상 냉장보관</h3>
+          <p>아조딜은 냉장이 유지되어야 하는 제품입니다. 유익균의 활성을 유지하기 위해 <b>항상 냉장 보관</b>하세요.</p>
+        </div>
+        <div class="store" data-reveal>
+          <span class="si" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M8 15h3"/></svg></span>
+          <h3>유효기간 24개월</h3>
+          <p>유효기간은 <b>제조일로부터 24개월</b>입니다. 제품 라벨의 표기를 함께 확인해 주세요.</p>
+        </div>
+        <div class="store" data-reveal>
+          <span class="si" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.5" r="3.2"/><path d="M5 21c.6-4.4 3.4-6.5 7-6.5s6.4 2.1 7 6.5"/></svg></span>
+          <h3>어린이 손이 닿지 않는 곳</h3>
+          <p>어린이의 손이 닿지 않는 곳에 보관하세요. 캡슐은 열거나 부수지 말고 통째로 보관·투여하세요.</p>
+        </div>
       </div>
-      <div class="caution"><b>주의사항</b> — 1. 수의사의 지시에 따라 사용하세요. 2. 캡슐을 열거나 부수지 말고, 반드시 캡슐 전체를 투여하세요. 3. 유익균의 활성을 유지하기 위해 항상 냉장 보관하세요.</div>
+      <div class="caution" data-reveal><b>주의사항</b> — 1. 수의사의 지시에 따라 사용하세요. 2. 캡슐을 열거나 부수지 말고, 반드시 캡슐 전체를 투여하세요. 3. 유익균의 활성을 유지하기 위해 항상 냉장 보관하세요.</div>
     </div>
   </section>
 
-  <section class="gsec" id="faq">
+  <section class="gsec" id="faq" style="padding-bottom:172px">
     <div class="wrap">
       <div class="sub-head">
-        <h2>자주 묻는 질문</h2>
-        <div class="note">궁금한 항목을 눌러 답변을 확인하세요</div>
+        <h2 data-reveal>자주 묻는 질문</h2>
+        <div class="note" data-reveal>궁금한 항목을 눌러 답변을 확인하세요</div>
       </div>
-      <div class="faq">
-        <details>
+      <div class="faq" data-stagger="70" data-stagger-base="0">
+        <details data-reveal>
           <summary><span class="q">Q</span><span>아조딜 캡슐은 열어서 급여해도 되나요?</span><span class="plus" aria-hidden="true"></span></summary>
           <div class="a"><span class="aa">A</span><span>아조딜은 유익균이 대장까지 살아서 도달하도록 장용성 캡슐로 제조되었습니다. 최상의 효과를 위해 캡슐째 그대로 투여해 주세요.</span></div>
         </details>
-        <details>
+        <details data-reveal>
           <summary><span class="q">Q</span><span>다른 약물과 함께 급여해도 되나요?</span><span class="plus" aria-hidden="true"></span></summary>
           <div class="a"><span class="aa">A</span><span>항생제가 아조딜의 유익균 활성에 영향을 미쳐 효과가 감소할 수 있으므로, 항생제를 복용 중인 경우 아조딜과 4~5시간 간격으로 급여해 주세요.</span></div>
         </details>
-        <details>
+        <details data-reveal>
           <summary><span class="q">Q</span><span>아조딜은 언제 복용하는 게 가장 좋은가요?</span><span class="plus" aria-hidden="true"></span></summary>
           <div class="a"><span class="aa">A</span><span>식사 1시간 전 또는 식사 후 2시간 뒤에 공복 상태로 급여해 주시는 것이 좋습니다. 또한, 투여 시 신선한 물을 자유롭게 마실 수 있도록 해 주세요.</span></div>
         </details>
-        <details>
+        <details data-reveal>
           <summary><span class="q">Q</span><span>아조딜은 어디에서 구매할 수 있나요?</span><span class="plus" aria-hidden="true"></span></summary>
-          <div class="a"><span class="aa">A</span><span>일부 제품은 동물병원을 통해서만 판매됩니다. <a href="clinics.html" style="color:var(--sage-d);font-weight:700;text-decoration:underline">동물병원 판매처 찾기</a>에서 지역과 병원명으로 가까운 취급 동물병원을 확인할 수 있습니다.</span></div>
+          <div class="a"><span class="aa">A</span><span>일부 제품은 동물병원을 통해서만 판매됩니다. <a href="clinics.html">동물병원 판매처 찾기</a>에서 지역과 병원명으로 가까운 취급 동물병원을 확인할 수 있습니다.</span></div>
         </details>
-        <details>
+        <details data-reveal>
           <summary><span class="q">Q</span><span>제품 정품 확인은 어떻게 하나요?</span><span class="plus" aria-hidden="true"></span></summary>
-          <div class="a"><span class="aa">A</span><span>제품 라벨의 LOT/BATCH 번호를 <a href="verify.html" style="color:var(--sage-d);font-weight:700;text-decoration:underline">정품 확인·등록</a>에 입력하면, 보유 LOT 데이터와 대조해 정품 여부를 확인하고 구매 정보를 등록할 수 있습니다.</span></div>
+          <div class="a"><span class="aa">A</span><span>제품 라벨의 LOT/BATCH 번호를 <a href="verify.html">정품 확인·등록</a>에 입력하면, 보유 LOT 데이터와 대조해 정품 여부를 확인하고 구매 정보를 등록할 수 있습니다.</span></div>
         </details>
-        <details>
+        <details data-reveal>
           <summary><span class="q">Q</span><span>아조딜은 어떻게 보관해야 하나요?</span><span class="plus" aria-hidden="true"></span></summary>
           <div class="a"><span class="aa">A</span><span>유익균의 활성을 유지하기 위해 항상 냉장 보관하세요. 유효기간은 제조일로부터 24개월이며, 어린이의 손이 닿지 않는 곳에 보관하세요.</span></div>
         </details>
@@ -167,12 +187,12 @@
 
 <section class="band">
   <div class="wrap band-in">
-    <div>
-      <h2>복약 전 궁금한 점은 수의사와 상담하세요</h2>
+    <div data-reveal>
+      <h2>복약 전 궁금한 점은<br>수의사와 상담하세요</h2>
       <p>아조딜은 수의사의 지시에 따라 사용합니다. 가까운 취급 동물병원을 찾아 확인해 보세요.</p>
     </div>
-    <div class="band-r">
-      <a class="btn lg" href="clinics.html">동물병원 판매처 찾기</a>
+    <div class="band-r" data-reveal>
+      <a class="btn lg light" href="clinics.html">동물병원 판매처 찾기 <span class="arw" aria-hidden="true">→</span></a>
       <a class="band-tel" href="tel:0319678853">031-967-8853</a>
     </div>
   </div>
@@ -180,18 +200,24 @@
 
 <footer class="ft">
   <div class="wrap">
+    <div class="ft-top">
+      <p class="ft-word" aria-hidden="true">Azodyl</p>
+      <p class="ft-tag">반려동물 신장 케어를 위한 영양보조제, 아조딜의 공식 홈페이지입니다. 일부 제품은 동물병원을 통해서만 판매됩니다.</p>
+    </div>
     <div class="ft-grid">
-      <div class="ft-brand">
-        <a class="logo" href="index.html"><span class="logo-word">Azodyl</span><span class="logo-sub">아조딜</span></a>
-        <p>반려동물 신장 케어를 위한 영양보조제, 아조딜의 공식 홈페이지입니다. 일부 제품은 동물병원을 통해서만 판매됩니다.</p>
-      </div>
       <nav class="ft-nav" aria-label="푸터 메뉴">
-        <h4>MENU</h4>
+        <h4>Menu</h4>
         <a href="index.html">아조딜</a>
         <a href="clinics.html">동물병원 판매처 찾기</a>
         <a href="verify.html">정품 확인·등록</a>
         <a href="guide.html">복약 가이드</a>
       </nav>
+      <div class="ft-nav">
+        <h4>바로가기</h4>
+        <a href="clinics.html">동물병원 찾기</a>
+        <a href="verify.html">정품 확인·등록</a>
+        <a href="tel:0319678853">031-967-8853 전화</a>
+      </div>
       <div class="ft-info">
         <h4>제품 정보</h4>
         <p><b>수입·판매</b> 베토퀴놀코리아(주) · 대표자 마티유 프레첸</p>
@@ -207,17 +233,11 @@
   </div>
 </footer>
 
-<aside class="rail" aria-label="빠른 메뉴">
-  <a href="clinics.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 17.5s5.5-5 5.5-9.2A5.5 5.5 0 0 0 4.5 8.3C4.5 12.5 10 17.5 10 17.5Z"/><circle cx="10" cy="8.3" r="1.9"/></svg>병원찾기</a>
-  <a href="verify.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2.5 3.5 5v4.5c0 4 2.8 6.9 6.5 8 3.7-1.1 6.5-4 6.5-8V5L10 2.5Z"/><path d="m7.2 10 2 2 3.6-3.8"/></svg>정품확인</a>
-  <a href="guide.html"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 3.5h9a2 2 0 0 1 2 2v11H6a2 2 0 0 1-2-2v-11Z"/><path d="M4 14.5a2 2 0 0 1 2-2h9"/></svg>복약가이드</a>
-  <a href="tel:0319678853"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4.2 3.5h3l1.3 3.4-2 1.4a10.7 10.7 0 0 0 5.2 5.2l1.4-2 3.4 1.3v3a1.5 1.5 0 0 1-1.6 1.5C8.6 16.9 3.1 11.4 2.7 5.1a1.5 1.5 0 0 1 1.5-1.6Z"/></svg>전화</a>
-</aside>
-
-<div class="mbar" aria-label="모바일 바로가기">
+<div class="mbar" aria-label="빠른 바로가기">
   <a href="clinics.html">동물병원 찾기</a>
   <a href="verify.html">정품 확인·등록</a>
 </div>
+<div class="grain" aria-hidden="true"></div>
 
 <script src="assets/site.js"></script>
 </body>
