@@ -621,3 +621,154 @@ body.menu-open .mmenu{opacity:1;visibility:visible}
   .swatch .col{opacity:1;transform:none}
 }
 @media print{.hdr,.topbar,.mobile-bar,.mmenu{display:none}}
+
+/* =========================================================
+   Motion v2 + KR | EN switch (2026-12-24)
+   MotionSites-style opening choreography, scroll-linked curtain reveals,
+   parallax drift and scroll progress. No pills, radii unchanged (0-2px).
+   ========================================================= */
+
+/* ---- 2px scroll progress bar at the very top (bronze) ---- */
+.scroll-progress{position:fixed;left:0;right:0;top:0;height:2px;z-index:210;pointer-events:none}
+.scroll-progress i{display:block;width:100%;height:100%;background:var(--accent);
+  transform:scaleX(var(--sp,0));transform-origin:0 50%;will-change:transform}
+
+/* ---- header KR | EN switch (plain text, 1px straight line, no pill) ---- */
+.lang-switch{display:flex;align-items:center;gap:1px;flex:none;font-size:12.5px;font-weight:700;letter-spacing:.08em;line-height:1}
+.lang-btn{appearance:none;background:none;border:0;margin:0;padding:7px 3px;font:inherit;letter-spacing:inherit;color:var(--muted);
+  cursor:pointer;position:relative;transition:color .2s ease}
+.lang-btn::after{content:"";position:absolute;left:2px;right:2px;bottom:2px;height:1px;background:var(--ink);
+  transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.lang-btn:hover{color:var(--ink)}
+.lang-btn.is-on{color:var(--ink)}
+.lang-btn.is-on::after{transform:scaleX(1)}
+.lang-sep{color:var(--line-2);font-weight:400;font-size:11px;user-select:none}
+
+/* ---- HERO opening choreography ---- */
+.hero-rule{position:absolute;left:0;right:0;top:0;height:2px;background:var(--accent);z-index:3;
+  transform:scaleX(0);transform-origin:0 50%;transition:transform 1.35s var(--ease) .05s}
+.hero.is-ready .hero-rule{transform:scaleX(1)}
+.hero-title .hl{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.hero-title .hl-in{display:block;will-change:transform}
+html.js .hero-title .hl-in{transform:translateY(114%);transition:transform 1.1s var(--ease)}
+.hero-title .hl:nth-child(1) .hl-in{transition-delay:.1s}
+.hero-title .hl:nth-child(2) .hl-in{transition-delay:.22s}
+html.js .hero.is-ready .hero-title .hl-in{transform:translateY(0)}
+html.js .hero-copy .kicker,html.js .hero-lead,html.js .hero-actions,html.js .hero-meta{opacity:0;transform:translateY(18px);
+  transition:opacity .95s var(--ease),transform .95s var(--ease)}
+html.js .hero-copy .kicker{transition-delay:.04s}
+html.js .hero-lead{transition-delay:.44s}
+html.js .hero-actions{transition-delay:.58s}
+html.js .hero-meta{transition-delay:.7s}
+html.js .hero.is-ready .hero-copy .kicker,html.js .hero.is-ready .hero-lead,html.js .hero.is-ready .hero-actions,html.js .hero.is-ready .hero-meta{opacity:1;transform:none}
+html.js .hero-copy .kicker::before{transform:scaleX(0);transform-origin:0 50%;transition:transform .9s var(--ease) .15s}
+html.js .hero.is-ready .hero-copy .kicker::before{transform:scaleX(1)}
+/* no JS -> everything visible */
+html:not(.js) .swatch .col{opacity:1;transform:none}
+
+/* ---- hero sample board: depth on hover + caption underline wipe ---- */
+.swatch .col{transition:opacity 1s var(--ease),transform 1s var(--ease),box-shadow .6s var(--ease)}
+.swatch .col:hover{transform:translateY(-8px) scale(1.018);box-shadow:0 22px 44px rgba(30,32,34,.22);z-index:2}
+.swatch .col img{transition:scale .9s var(--ease)}
+.swatch .col:hover img{scale:1.06}
+.swatch .cap b{position:relative;display:inline-block}
+.swatch .cap b::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--accent);
+  transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease) .05s}
+.swatch .col:hover .cap b::after{transform:scaleX(1)}
+
+/* ---- section curtain reveal (clip-path) + staggered fade-up ---- */
+html.js [data-clip]{clip-path:inset(0 0 0 0);
+  transition:clip-path 1.15s var(--ease),opacity .9s var(--ease),transform .9s var(--ease);
+  transition-delay:calc(var(--d,0) * 90ms);will-change:clip-path}
+html.js [data-clip]:not(.in){clip-path:inset(0 0 102% 0)}
+
+/* ---- scroll-linked parallax (translate property composes with transform) ---- */
+[data-plx]{translate:0 var(--plx,0px);will-change:translate}
+img[data-plx]{scale:1.1}
+
+/* ---- micro interactions: sliding fill, underline wipe ---- */
+.btn-line{position:relative;overflow:hidden;isolation:isolate}
+.btn-line::before{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(0);transform-origin:0 50%;
+  transition:transform .38s var(--ease);z-index:-1}
+.btn-line:hover,.btn-line:focus-visible{color:#fff;border-color:var(--ink)}
+.btn-line:hover::before,.btn-line:focus-visible::before{transform:scaleX(1)}
+.btn:hover svg{transform:translateX(4px)}
+.doclist a{position:relative}
+.doclist a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--accent);
+  transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.doclist a:hover::after{transform:scaleX(1)}
+.fire-tag{white-space:nowrap}
+
+/* ---- EN typography fit (longer words) ---- */
+html[lang="en"] .hero-title{font-size:clamp(30px,3.45vw,50px);letter-spacing:-.038em}
+html[lang="en"] .phead h1{letter-spacing:-.04em}
+html[lang="en"] .sec-head h2,html[lang="en"] .dark h2{letter-spacing:-.03em}
+html[lang="en"] body{letter-spacing:-.004em;word-break:normal;overflow-wrap:break-word}
+
+/* ---- responsive tweaks for the switch ---- */
+@media (max-width:960px){
+  .lang-switch{margin-right:12px}
+  html[lang="en"] .hdr-in{gap:16px}
+}
+@media (max-width:760px){
+  html[lang="en"] .hero-title{font-size:clamp(25px,7vw,40px)}
+  .lang-switch{font-size:12px;margin-right:8px}
+}
+@media (max-width:360px){
+  .lang-switch{margin-right:4px}
+}
+
+/* ---- reduced motion: final state, no smoothing ---- */
+@media (prefers-reduced-motion:reduce){
+  .scroll-progress i{transition:none}
+  html.js .hero-title .hl-in,html.js .hero-copy .kicker,html.js .hero-lead,html.js .hero-actions,html.js .hero-meta{opacity:1 !important;transform:none !important}
+  html.js .hero-copy .kicker::before{transform:none}
+  html.js [data-clip],html.js [data-clip]:not(.in){clip-path:none !important}
+  [data-plx]{translate:none !important}
+  img[data-plx]{scale:1 !important}
+  .swatch .col:hover{transform:none}
+  .btn-line:hover::before{transform:none}
+}
+
+/* ---- header fit with the KR | EN switch on narrow screens ---- */
+@media (max-width:760px){
+  .hdr-in{gap:14px}
+  .logo{flex:1 1 auto;min-width:0}
+  .logo strong{white-space:nowrap}
+  .logo small{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+@media (max-width:420px){
+  .hdr-in{gap:10px}
+  .logo strong{font-size:16.5px;letter-spacing:.11em;gap:5px}
+  .logo strong span{font-size:11.5px;letter-spacing:.15em}
+  .logo small{font-size:9.5px;letter-spacing:.02em}
+  .lang-switch{font-size:11.5px;margin-right:4px}
+  .menu-btn{width:38px;height:38px}
+}
+
+/* ---- grid tracks & filter tabs: allow shrinking with longer EN words ---- */
+.grid-prod{grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-3,.cases{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-proj{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.prod,.proj,.cat,.case{min-width:0}
+.toolbar,.tools,.tabs{min-width:0;max-width:100%}
+@media (max-width:1100px){
+  .grid-prod{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:960px){
+  .cats{grid-template-columns:1fr}
+  .cases,.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-proj{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .cases,.grid-2,.grid-3,.grid-proj,.pd-scenes{grid-template-columns:1fr}
+  .grid-prod{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .steps{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .fire-tag{white-space:normal;height:auto;min-height:24px;padding:3px 7px;line-height:1.25}
+}
