@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>메뉴 · 오베르캄프 시안</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css"><script src="main.js"></script></head><body>
+<a class="c tl" href="index.html">Oberkampf</a>
+<nav class="c tr" aria-label="주 메뉴"><a href="index.html">처음</a><a href="menu.html" aria-current="page">메뉴</a><a href="story.html">사워도우</a><a href="visit.html">오시는 길</a></nav>
+<div class="c bl" aria-hidden="true"></div>
+<div class="c br"><a href="tel:050713874967">전화 0507-1387-4967</a></div>
+<style>
+.zoom{height:260vh}
+.zoom .stick{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.zoom .t{padding:110px clamp(18px,5vw,80px) 60px;display:flex;flex-direction:column;justify-content:space-between}
+.zoom h1{font:500 clamp(64px,10vw,160px)/.85 "Cormorant Garamond",serif;letter-spacing:-.04em}
+.zoom h1 i{color:var(--terra)}
+.zoom .ph{position:relative;overflow:hidden}
+.zoom .ph img{transform-origin:28% 66%;transform:scale(calc(1 + var(--p,0)*1.9))}
+.zoom .say{font:500 clamp(22px,2.6vw,34px)/1.35 "Noto Serif KR",serif;letter-spacing:-.03em;min-height:3em;transition:opacity .4s}
+@media(max-width:820px){.zoom .stick{grid-template-columns:1fr;grid-template-rows:auto 1fr}.zoom .t{padding:80px 18px 20px;gap:16px}}
+.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(60px,9vw,120px) 0;border-top:1px solid var(--line)}
+.item .ph{aspect-ratio:4/5;overflow:hidden}
+.item .en{font:500 clamp(40px,5.6vw,78px)/.95 "Cormorant Garamond",serif;letter-spacing:-.03em;margin-bottom:22px}
+.item .en i{color:var(--terra)}
+.item dl{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin:28px 0 0;font-size:15px}
+.item dt{color:var(--soft)}.item dd{margin:0}
+.noph{aspect-ratio:4/5;background:var(--bg2);display:grid;place-items:center;text-align:center;padding:30px;color:var(--soft);font-size:14px}
+.noph b{display:block;font:500 clamp(44px,6vw,90px)/1 "Cormorant Garamond",serif;color:var(--ink);font-style:italic;margin-bottom:12px}
+@media(max-width:820px){.item{grid-template-columns:1fr}}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:40px}
+.info h3{font:500 22px "Noto Serif KR",serif;margin-bottom:10px}
+</style>
+<main>
+<section class="zoom" id="zoom" data-name="메뉴">
+  <div class="stick">
+    <div class="t">
+      <div><span class="label">메뉴</span><h1>Two <i>tarts</i>,<br>every day</h1></div>
+      <p class="say" id="say">스크롤을 내려 가장자리에 다가가 보세요.</p>
+    </div>
+    <div class="ph"><img src="img/closeup.jpg" alt="결이 겹겹이 보이는 에그타르트 가장자리 (시안용 사진)"></div>
+  </div>
+</section>
+
+<section data-name="사워도우 에그타르트"><div class="wrap">
+  <div class="item">
+    <div class="ph"><img src="img/board.jpg" alt="나무 도마 위에 놓인 에그타르트 세 개 (시안용 사진)" loading="lazy"></div>
+    <div><span class="label">대표 메뉴</span>
+      <div class="en">Sourdough<br><i>egg tart</i></div>
+      <h2 style="font-size:clamp(22px,2.4vw,30px)">사워도우 에그타르트</h2>
+      <p style="margin-top:18px">바삭하게 부서지는 사워도우 타르트지에 부드러운 커스터드를 채우고, 윗면을 진하게 그을렸어요.</p>
+      <dl><dt>가격</dt><dd>4,200원</dd><dt>판매</dt><dd>포장만 해요</dd></dl>
+    </div>
+  </div>
+  <div class="item">
+    <div><span class="label">두 번째 맛</span>
+      <div class="en">Salty<br><i>chocolate</i></div>
+      <h2 style="font-size:clamp(22px,2.4vw,30px)">솔티초코 에그타르트</h2>
+      <p style="margin-top:18px">초콜릿 커스터드에 소금을 더한 맛이에요. 자세한 설명은 사장님께 여쭤 채워요.</p>
+      <dl><dt>가격</dt><dd>4,500원</dd><dt>판매</dt><dd>포장만 해요</dd></dl>
+    </div>
+    <div class="noph"><div><b>Salty chocolate</b>이 자리에 솔티초코 타르트 사진이 들어가요</div></div>
+  </div>
+  <p class="cap">가격은 공개된 정보를 참고했어요. 매장 확인 후 확정해요.</p>
+</div></section>
+
+<section class="pad" style="background:var(--bg2)" data-name="안내"><div class="wrap">
+  <h2 style="margin-bottom:48px">사 가시기 전에</h2>
+  <div class="info">
+    <div><h3>포장만 해요</h3><p>가게 안에 앉을 자리는 없어요.</p></div>
+    <div><h3>일찍 다 팔릴 수 있어요</h3><p>그날 구운 만큼만 팔아서, 다 나가면 일찍 문을 닫는 날이 있어요. 전화로 남은 수량을 물어봐 주세요.</p></div>
+    <div><h3>들어가는 재료</h3><p>밀, 달걀, 우유가 들어가요. 정확한 알레르기 정보는 매장 확인 후 적어요.</p></div>
+  </div>
+</div></section>
+</main>
+<script>
+{
+  const z=document.getElementById('zoom'),say=document.getElementById('say');
+  const t=['스크롤을 내려 가장자리에 다가가 보세요.','겹겹이 접힌 이 결이 사워도우 반죽이에요.','한 입 베어 물면 바삭하게 부서져요.'];let k=-1;
+  onScroll(()=>{const p=prog(z);z.style.setProperty('--p',p.toFixed(3));const n=p<.25?0:p<.65?1:2;if(n!==k){k=n;say.textContent=t[n]}});
+}
+</script>
+<footer data-name="Oberkampf"><div class="wrap"><div class="wm">Oberkampf</div>
+<div class="row"><div>사워도우 에그타르트<br>포장 전용</div><div>서울 강동구 성내로14길 48<br>1층 101호</div><div>0507-1387-4967</div><div><a href="menu.html">메뉴</a> · <a href="story.html">사워도우</a> · <a href="visit.html">오시는 길</a></div></div>
+<p class="concept">MAKTOOB LAB이 오베르캄프 의뢰 지원용으로 만든 시안이에요. 사진은 시안용 무료 사진(Pexels)이며, 제작할 때 매장 사진으로 바꿔요. 메뉴와 가격, 주소는 공개된 정보를 참고했고 매장 확인 후 확정해요.</p></div></footer>
+</body></html>
