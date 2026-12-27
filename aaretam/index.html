@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>아레땀 AARETAM — 2027 S/S 힙레트로 키즈웨어</title>
-<meta name="description" content="아레땀(AARETAM)은 2027년 3월 론칭하는 힙레트로 키즈웨어 브랜드입니다. 오트밀·크림 베이스에 오렌지 한 점, 90~130 데일리 12종. 컬러를 바꿔 보는 상품 그리드와 2027 S/S 룩북을 확인하세요.">
+<meta name="description" content="아레땀(AARETAM)은 2027년 3월 론칭하는 힙레트로 키즈웨어 브랜드입니다. A RARE TIME · IN FOCUS. 오트밀·크림 베이스에 오렌지 한 점, 90~130 데일리 12종. 2027 S/S 룩북과 컬러를 바꿔 보는 상품 그리드를 확인하세요.">
 <meta property="og:title" content="아레땀 AARETAM — 2027 S/S 힙레트로 키즈웨어">
-<meta property="og:description" content="A RARE TIME · IN FOCUS. 2027년 3월 론칭 예정 힙레트로 키즈웨어.">
+<meta property="og:description" content="A RARE TIME · IN FOCUS. 2027년 3월 론칭 예정 힙레트로 키즈웨어. 2027 S/S LOOKBOOK.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://stpbystpmaktoob.github.io/imweb-demo/aaretam/images/look-01.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23F7F3EC'/%3E%3Cpath d='M5 13V7a2 2 0 0 1 2-2h6M23 5h6a2 2 0 0 1 2 2v6M31 23v6a2 2 0 0 1-2 2h-6M13 31H7a2 2 0 0 1-2-2v-6' fill='none' stroke='%231F1B17' stroke-width='2.6'/%3E%3Crect x='13' y='13' width='10' height='10' fill='%23FF623F'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://stpbystpmaktoob.github.io/imweb-demo/aaretam/images/hero-01.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%231C1A17'/%3E%3Cpath d='M5 13V7a2 2 0 0 1 2-2h6M23 5h6a2 2 0 0 1 2 2v6M31 23v6a2 2 0 0 1-2 2h-6M13 31H7a2 2 0 0 1-2-2v-6' fill='none' stroke='%23F7F3EC' stroke-width='2.6'/%3E%3Crect x='13' y='13' width='10' height='10' fill='%23FF623F'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Pretendard-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Pretendard-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
@@ -65,35 +66,72 @@
 </header>
 
 <main id="main">
-  <!-- ============ HERO ============ -->
-  <section class="hero" aria-labelledby="heroTitle">
-    <div class="wrap hero-in">
-      <div class="hero-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <!-- ============ HERO · full-bleed viewfinder lookbook (v2) ============ -->
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="hero-slides" id="heroSlides" aria-hidden="true">
+      <img class="hslide is-on" src="images/hero-01.webp" alt="" width="1344" height="756" fetchpriority="high">
+      <img class="hslide" src="images/hero-02.webp" alt="" width="1344" height="756">
+      <img class="hslide" src="images/hero-03.webp" alt="" width="1344" height="756">
+      <img class="hslide" src="images/hero-04.webp" alt="" width="1344" height="756">
+    </div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <span class="hero-vf" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+
+    <div class="hero-top">
+      <p class="hero-rec"><span class="rec-box" aria-hidden="true"><i></i></span>REC <b aria-hidden="true">·</b> <span class="rec-txt">2027 S/S FIRST COLLECTION</span></p>
+      <div class="hero-nav">
+        <span class="hero-count" aria-live="polite"><b id="heroCur">01</b> / 04</span>
+        <div class="hero-ticks" id="heroTicks" role="tablist" aria-label="룩 선택"></div>
+        <button class="hnav" type="button" id="heroPrev" aria-label="이전 룩">←</button>
+        <button class="hnav" type="button" id="heroNext" aria-label="다음 룩">→</button>
+      </div>
+    </div>
+
+    <div class="hero-main">
       <div class="hero-copy">
-        <div class="badge">
+        <div class="hero-badge">
           <svg class="badge-ic" viewBox="0 0 48 48" aria-hidden="true">
-            <path d="M4 16V7a3 3 0 0 1 3-3h9M32 4h9a3 3 0 0 1 3 3v9M44 32v9a3 3 0 0 1-3 3h-9M16 44H7a3 3 0 0 1-3-3v-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/>
-            <circle cx="24" cy="24" r="6" fill="#FF623F"/>
-            <path d="M24 10.5v5.5M24 32v5.5M10.5 24H16M32 24h5.5" stroke="currentColor" stroke-width="1.8" fill="none"/>
+            <path d="M4 16V7a3 3 0 0 1 3-3h9M32 4h9a3 3 0 0 1 3 3v9M44 32v9a3 3 0 0 1-3 3h-9M16 44H7a3 3 0 0 1-3-3v-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/>
+            <rect x="17.5" y="17.5" width="13" height="13" fill="#FF623F"/>
+            <path d="M24 9v6M24 33v6M9 24h6M33 24h6" stroke="currentColor" stroke-width="1.8" fill="none"/>
           </svg>
-          <span class="badge-txt"><b>2027 S/S FIRST COLLECTION</b><span>힙레트로 키즈웨어 · 2027. 03 론칭 예정</span></span>
+          <span>2027. 03 론칭 예정 · 힙레트로 키즈웨어</span>
         </div>
-        <h1 id="heroTitle"><span class="ln"><span>카메라에 담고 싶은</span></span><span class="ln"><span>아이의 <em>지금</em>을 입혀요.</span></span></h1>
-        <p class="hero-lead">아레땀은 2027년 3월 론칭하는 힙레트로 키즈웨어 브랜드입니다. 오트밀·크림 베이스에 오렌지 한 점 — 90~130 사이즈 데일리 12종을 먼저 공개합니다.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="shop.html">신상품 보러 가기 <span aria-hidden="true">→</span></a>
-          <a class="btn btn-line" href="#lookbook">2027 S/S 룩북 보기</a>
+        <h1 class="hero-word" id="heroTitle"><span>AARETAM</span><i aria-hidden="true"></i></h1>
+        <p class="hero-line">오트밀 한 벌에, <em>오렌지 한 점.</em><br>카메라에 담고 싶은 아이의 지금을 입혀요.</p>
+        <div class="hero-cta-row">
+          <a class="hero-cta" href="shop.html">SHOP 2027 S/S <span aria-hidden="true">→</span></a>
         </div>
-        <ul class="hero-facts">
-          <li>90~130 전 사이즈</li>
-          <li>컬러 2가지 · 실측 사이즈표</li>
-          <li>5만 원 이상 무료배송</li>
-        </ul>
-        <p class="hero-slogan">A RARE TIME · IN FOCUS. — WEAR YOUR RARE TIME.</p>
       </div>
-      <div class="hero-media">
-        <aside class="feat" id="featCard" aria-label="추천 신상품 — 트래킹 집업 셋업"></aside>
+    </div>
+
+    <div class="hero-foot">
+      <div class="hero-look">
+        <span class="hl-no" id="heroLookNo">LOOK 01</span>
+        <span class="hl-title" id="heroLookTitle">오렌지 트랙 셋업</span>
+        <a class="hl-link" id="heroLookLink" href="product.html?id=track-set&c=1">이 룩의 상품 보기 →</a>
       </div>
+      <a class="hero-feat" href="product.html?id=track-set">
+        <span class="hf-k">FEATURED</span>
+        <span class="hf-n">트래킹 집업 셋업</span>
+        <span class="hf-p">78,000원</span>
+        <span class="hf-ar" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ NEW ARRIVALS ============ -->
+  <section class="sec new" aria-labelledby="newTitle">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="eyebrow">NEW IN — 2027 S/S</p>
+          <h2 id="newTitle">2027 S/S 신상품</h2>
+          <p class="sec-sub">상품에 마우스를 올리거나 컬러칩을 누르면 다른 컬러로 바뀝니다. 뷰파인더가 컬러를 포커스합니다.</p>
+        </div>
+        <a class="more textlink" href="shop.html">전체 12종 보기 <span class="ar" aria-hidden="true">→</span></a>
+      </div>
+      <div class="grid grid-4" id="newGrid" data-stagger></div>
     </div>
   </section>
 
@@ -101,7 +139,7 @@
   <section class="sec cats" aria-labelledby="catsTitle">
     <div class="wrap">
       <div class="sec-head" data-reveal>
-        <div><h2 id="catsTitle">카테고리로 찾기</h2><p class="sec-sub">상의·하의·드레스·셋업·액세서리, 2027 S/S 첫 컬렉션 12종.</p></div>
+        <div><p class="eyebrow">SHOP BY CATEGORY</p><h2 id="catsTitle">카테고리로 찾기</h2><p class="sec-sub">상의·하의·드레스·셋업·액세서리, 2027 S/S 첫 컬렉션 12종.</p></div>
         <a class="more textlink" href="shop.html">전체 상품 보기 <span class="ar" aria-hidden="true">→</span></a>
       </div>
       <div class="cat-grid" data-stagger>
@@ -115,21 +153,22 @@
     </div>
   </section>
 
-  <!-- ============ NEW ARRIVALS ============ -->
-  <section class="sec new" aria-labelledby="newTitle">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <div><h2 id="newTitle">2027 S/S 신상품</h2><p class="sec-sub">상품에 마우스를 올리거나 컬러칩을 누르면 다른 컬러로 바뀝니다.</p></div>
-        <a class="more textlink" href="shop.html">전체 12종 보기 <span class="ar" aria-hidden="true">→</span></a>
-      </div>
-      <div class="grid grid-4" id="newGrid" data-stagger></div>
+  <!-- ============ MARQUEE BAND ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>A RARE TIME · IN FOCUS.<i></i>WEAR YOUR RARE TIME.<i></i>2027 S/S FIRST COLLECTION<i></i>AARETAM KIDSWEAR<i></i>LAUNCHING 2027. 03<i></i></span>
+      <span>A RARE TIME · IN FOCUS.<i></i>WEAR YOUR RARE TIME.<i></i>2027 S/S FIRST COLLECTION<i></i>AARETAM KIDSWEAR<i></i>LAUNCHING 2027. 03<i></i></span>
     </div>
-  </section>
+  </div>
 
-  <!-- ============ LOOKBOOK ============ -->
-  <section class="sec look" id="lookbook" aria-labelledby="lookTitle">
-    <div class="wrap sec-head" data-reveal>
-      <div><h2 id="lookTitle">2027 S/S LOOKBOOK</h2><p class="sec-sub">필름 카메라로 담은 듯한 따뜻한 필름 톤, 룩 01–04. 좌우로 넘겨 보세요.</p></div>
+  <!-- ============ LOOKBOOK (charcoal band) ============ -->
+  <section class="look" id="lookbook" aria-labelledby="lookTitle">
+    <div class="wrap look-head" data-reveal>
+      <div class="look-title">
+        <p class="eyebrow eyebrow-hi">2027 S/S — LOOK 01—04</p>
+        <h2 id="lookTitle">LOOKBOOK</h2>
+      </div>
+      <p class="look-sub">필름 카메라로 담은 듯한 따뜻한 톤, 봄의 네 가지 룩. 좌우로 넘겨 보세요.</p>
       <div class="strip-nav"><button class="snav" type="button" data-strip-prev aria-label="이전 룩">←</button><button class="snav" type="button" data-strip-next aria-label="다음 룩">→</button></div>
     </div>
     <div class="strip-wrap"><div class="strip" id="lookStrip"></div></div>
@@ -139,7 +178,7 @@
   <section class="sec insta" aria-labelledby="instaTitle">
     <div class="wrap">
       <div class="sec-head" data-reveal>
-        <div><h2 id="instaTitle">INSTAGRAM <span>@aaretam.kr</span></h2><p class="sec-sub">아레땀의 새 소식과 룩을 인스타그램에서 먼저 만나보세요.</p></div>
+        <div><p class="eyebrow">INSTAGRAM · @aaretam.kr</p><h2 id="instaTitle">매일의 아레땀을 <span>@aaretam.kr</span>에서</h2><p class="sec-sub">새 소식과 룩을 인스타그램에서 먼저 만나보세요.</p></div>
         <a class="more textlink" href="https://www.instagram.com/aaretam.kr/" target="_blank" rel="noopener">인스타그램에서 보기 <span class="ar" aria-hidden="true">↗</span></a>
       </div>
       <div class="insta-grid" id="instaGrid" data-stagger></div>
@@ -188,7 +227,7 @@
 <div class="mmenu" id="mmenu" aria-hidden="true">
   <div class="mmenu-ovl"></div>
   <div class="mmenu-panel" role="dialog" aria-modal="true" aria-label="메뉴">
-    <div class="mmenu-head"><b>AARETAM MENU</b><button class="mmenu-close" type="button" id="menuClose">닫기</button></div>
+    <div class="mmenu-head"><b>AARETAM</b><button class="mmenu-close" type="button" id="menuClose">닫기</button></div>
     <form class="mmenu-search" action="shop.html" method="get" role="search">
       <label class="sr-only" for="mq">상품 검색</label>
       <input id="mq" name="q" type="search" placeholder="상품명·카테고리 검색">
@@ -209,7 +248,7 @@
       <a href="community.html?tab=notice">공지</a>
       <a href="community.html?tab=qna">Q&amp;A</a>
     </div>
-    <div class="mmenu-foot">A RARE TIME · IN FOCUS.<br>WEAR YOUR RARE TIME.<br><a href="https://www.instagram.com/aaretam.kr/" target="_blank" rel="noopener" style="color:var(--accent-d);font-weight:700;text-decoration:underline">Instagram @aaretam.kr ↗</a></div>
+    <div class="mmenu-foot">A RARE TIME · IN FOCUS.<br>WEAR YOUR RARE TIME.<br><a href="https://www.instagram.com/aaretam.kr/" target="_blank" rel="noopener" style="color:#FF623F;font-weight:700;text-decoration:underline">Instagram @aaretam.kr ↗</a></div>
   </div>
 </div>
 

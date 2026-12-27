@@ -455,26 +455,29 @@
   var LOOKBOOK = [
     {
       no: "LOOK 01",
+      title: "오렌지 트랙 셋업",
+      desc: "트래킹 집업 셋업 오렌지 — 한 벌로 완성하는 운동복 감성",
+      img: IMG + "look-02.webp",
+      hero: IMG + "hero-01.webp",
+      links: [{ id: "track-set", label: "트래킹 집업 셋업", color: 1 }]
+    },
+    {
+      no: "LOOK 02",
       title: "오트밀 스트라이프와 코듀로이",
       desc: "레트로 스트라이프 맨투맨 + 와이드 코듀로이 팬츠",
       img: IMG + "look-01.webp",
+      hero: IMG + "hero-02.webp",
       links: [
         { id: "stripe-sweat", label: "레트로 스트라이프 맨투맨", color: 0 },
         { id: "cord-pants", label: "와이드 코듀로이 팬츠", color: 0 }
       ]
     },
     {
-      no: "LOOK 02",
-      title: "오렌지 트랙 셋업",
-      desc: "트래킹 집업 셋업 오렌지 — 한 벌로 완성하는 운동복 감성",
-      img: IMG + "look-02.webp",
-      links: [{ id: "track-set", label: "트래킹 집업 셋업", color: 1 }]
-    },
-    {
       no: "LOOK 03",
       title: "테리 원피스와 버킷햇",
       desc: "테리 포켓 원피스 + 포커스 프레임 버킷햇",
       img: IMG + "look-03.webp",
+      hero: IMG + "hero-03.webp",
       links: [
         { id: "terry-dress", label: "테리 포켓 원피스", color: 0 },
         { id: "bucket-hat", label: "포커스 프레임 버킷햇", color: 1 }
@@ -485,6 +488,7 @@
       title: "브릭 체크 스모크 원피스",
       desc: "체크 스모크 원피스 브릭 체크 — 필름 카메라 한 대와 함께",
       img: IMG + "look-04.webp",
+      hero: IMG + "hero-04.webp",
       links: [{ id: "check-dress", label: "체크 스모크 원피스", color: 1 }]
     }
   ];

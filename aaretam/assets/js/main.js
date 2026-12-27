@@ -198,10 +198,9 @@
       + '<img class="img-a" src="' + c[0].img + '" alt="' + p.name + " " + c[0].name + '" loading="lazy" width="800" height="800">'
       + '<img class="img-b" src="' + c[1].img + '" alt="" aria-hidden="true" loading="lazy" width="800" height="800">'
       + '<span class="fc" aria-hidden="true"><i></i><i></i><i></i><i></i></span>'
-      + (p.tag ? '<span class="card-tag">' + p.tag + "</span>" : "")
-      + '<span class="card-cl" aria-hidden="true"><span class="cl-a">' + c[0].en + '</span><span class="cl-b">' + c[1].en + "</span></span>"
       + "</a>"
       + '<div class="card-body">'
+      + (p.tag ? '<span class="card-new">' + p.tag + "</span>" : "")
       + '<a class="card-name" href="product.html?id=' + p.id + '">' + p.name + "</a>"
       + '<p class="card-meta">' + c.map(function (x) { return x.name; }).join(" / ") + " · " + sizeLabel(p) + "</p>"
       + '<div class="card-row"><span class="card-price">' + won(p.price) + "<small>원</small></span>" + sw + "</div>"
@@ -228,60 +227,37 @@
   /* ------------------------------------------------------------------
      HOME
      ------------------------------------------------------------------ */
-  function initHome() {
-    var hero = $(".hero");
-    if (hero) requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add("is-ready"); }); });
-
-    // featured hero card
-    var fp = D.products.filter(function (p) { return p.featured; })[0] || D.products[0];
-    var feat = $("#featCard");
-    if (feat) {
-      var c = fp.colors;
-      var defSize = fp.sizes.indexOf("110") >= 0 ? "110" : fp.sizes[0];
-      feat.setAttribute("data-id", fp.id);
-      feat.setAttribute("data-active", "0");
-      feat.innerHTML = '<div class="feat-top"><span><b>FEATURED</b> · 2027 S/S</span><span>' + (fp.tag || "NEW") + "</span></div>"
-        + '<div class="feat-media">'
-        + '<img class="img-a" src="' + c[0].img + '" alt="' + fp.name + " " + c[0].name + '" width="800" height="800">'
-        + '<img class="img-b" src="' + c[1].img + '" alt="" aria-hidden="true" width="800" height="800">'
-        + '<span class="fc on" aria-hidden="true"><i></i><i></i><i></i><i></i></span>'
-        + '<span class="feat-cl" aria-hidden="true"><span class="cl-a">' + c[0].en + '</span><span class="cl-b">' + c[1].en + "</span></span>"
-        + "</div>"
-        + '<div class="feat-body">'
-        + '<div class="feat-name-row"><a class="feat-name" href="product.html?id=' + fp.id + '">' + fp.name + '</a><span class="feat-meta">' + fp.category + " · " + sizeLabel(fp) + "</span></div>"
-        + '<div class="feat-price-row"><span class="feat-price">' + won(fp.price) + "<small>원</small></span>"
-        + '<div class="swatches" role="group" aria-label="컬러 선택">' + c.map(function (col, i) {
-          return '<button type="button" class="sw" style="--sw:' + col.hex + '" data-color="' + i + '" aria-pressed="' + (i === 0) + '" aria-label="' + fp.name + " " + col.name + ' 컬러로 보기" title="' + col.name + '"></button>';
-        }).join("") + "</div></div>"
-        + '<div class="feat-opt"><span class="lb">사이즈</span><div class="feat-sizes" role="group" aria-label="사이즈 선택">' + fp.sizes.map(function (s) {
-          return '<button type="button" class="sizebtn" data-size="' + s + '" aria-pressed="' + (s === defSize) + '">' + s + "</button>";
-        }).join("") + "</div></div>"
-        + '<button type="button" class="btn btn-primary btn-block" id="featAdd">장바구니 담기</button>'
-        + "</div>";
-
-      var featSize = defSize;
-      feat.addEventListener("click", function (e) {
-        var sw = e.target.closest(".sw");
-        if (sw) {
-          var idx = +sw.getAttribute("data-color");
-          feat.setAttribute("data-active", String(idx));
-          $$(".sw", feat).forEach(function (s) { s.setAttribute("aria-pressed", String(+s.getAttribute("data-color") === idx)); });
-          return;
-        }
-        var sb = e.target.closest(".sizebtn");
-        if (sb) {
-          featSize = sb.getAttribute("data-size");
-          $$(".sizebtn", feat).forEach(function (s) { s.setAttribute("aria-pressed", String(s === sb)); });
-          return;
-        }
-        if (e.target.closest("#featAdd")) {
-          var ci = +feat.getAttribute("data-active");
-          addToCart(fp.id, ci, featSize, 1);
-          openCart();
-          toast("장바구니에 담았습니다 · " + fp.colors[ci].name + " / " + featSize);
-        }
-      });
+  function initHero() {
+    var hero = $("#hero");
+    if (!hero) return;
+    var slides = $$(".hslide", hero);
+    var ticksBox = $("#heroTicks");
+    if (ticksBox) {
+      ticksBox.innerHTML = D.lookbook.map(function (l, i) {
+        return '<button type="button" class="htick" role="tab" aria-label="' + l.no + " " + l.title + '" aria-selected="' + (i === 0) + '" data-i="' + i + '"></button>';
+      }).join("");
     }
+    var cur = 0;
+    function go(i) {
+      cur = (i + slides.length) % slides.length;
+      slides.forEach(function (sl, k) { sl.classList.toggle("is-on", k === cur); });
+      if (ticksBox) $$(".htick", ticksBox).forEach(function (t, k) { t.setAttribute("aria-selected", String(k === cur)); });
+      var l = D.lookbook[cur] || D.lookbook[0];
+      var c = $("#heroCur"); if (c) c.textContent = "0" + (cur + 1);
+      var no = $("#heroLookNo"); if (no) no.textContent = l.no;
+      var ti = $("#heroLookTitle"); if (ti) ti.textContent = l.title;
+      var lk = $("#heroLookLink"); if (lk) lk.href = l.links[0] ? "product.html?id=" + l.links[0].id + "&c=" + l.links[0].color : "shop.html";
+    }
+    var prev = $("#heroPrev"), next = $("#heroNext");
+    if (prev) prev.addEventListener("click", function () { go(cur - 1); });
+    if (next) next.addEventListener("click", function () { go(cur + 1); });
+    if (ticksBox) ticksBox.addEventListener("click", function (e) { var b = e.target.closest(".htick"); if (b) go(+b.getAttribute("data-i")); });
+    go(0);
+    requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add("is-ready"); }); });
+  }
+
+  function initHome() {
+    initHero();
 
     // new arrivals (8)
     var grid = $("#newGrid");
@@ -290,7 +266,7 @@
       grid.innerHTML = list.map(cardHTML).join("");
     }
 
-    // lookbook strip
+    // lookbook strip (charcoal band)
     var strip = $("#lookStrip");
     if (strip) {
       strip.innerHTML = D.lookbook.map(function (l) {
