@@ -28,7 +28,16 @@
   function writeCart(list) { try { localStorage.setItem(CART_KEY, JSON.stringify(list)); } catch (e) {} updateBadge(); }
   function updateBadge() {
     var n = readCart().length;
-    $$("#cartN").forEach(function (el) { el.textContent = n ? String(n) : ""; el.setAttribute("data-n", String(n)); });
+    $$("#cartN").forEach(function (el) { el.textContent = String(n); el.setAttribute("data-n", String(n)); });
+  }
+
+  /* ---------- header scroll state (transparent over hero → sand) ---------- */
+  function initHdr() {
+    var hdr = $("#hdr");
+    if (!hdr || !document.body.classList.contains("is-home")) return;
+    function upd() { hdr.classList.toggle("is-scrolled", window.scrollY > 24); }
+    window.addEventListener("scroll", upd, { passive: true });
+    upd();
   }
 
   /* ---------- overlays (drawer / modal) ---------- */
@@ -116,6 +125,8 @@
         d.setAttribute("aria-current", k === idx ? "true" : "false");
         if (k === idx) { d.style.animation = "none"; void d.offsetWidth; d.style.animation = ""; }
       });
+      var nowEl = $("#heroNow");
+      if (nowEl) nowEl.textContent = (idx + 1 < 10 ? "0" : "") + (idx + 1);
       var d = dots[idx];
       if (d) {
         if (cap) { cap.href = d.getAttribute("data-href") || "shop.html"; }
@@ -146,9 +157,9 @@
         '<img class="b" src="' + p.colors[1].img + '" alt="' + esc(p.name) + ' ' + esc(p.colors[1].name) + '" width="800" height="800" loading="lazy">' +
       '</button>' +
       '<div class="card-info">' +
-        '<div class="card-tierrow"><span class="card-tier">' + t.en + '</span><span class="card-code">' + p.code + '</span></div>' +
-        '<button class="card-name" type="button" data-open="' + p.id + '">' + esc(p.name) + ' <small>' + esc(p.colors[0].name) + ' · ' + esc(p.colors[1].name) + '</small></button>' +
-        '<span class="card-size">' + p.size + ' · ' + p.weight + '</span>' +
+        '<div class="card-top"><span class="card-tier">' + t.en + '</span><span class="card-code">' + p.code + '</span></div>' +
+        '<button class="card-name" type="button" data-open="' + p.id + '">' + esc(p.name) + '</button>' +
+        '<p class="card-sub"><span>' + esc(p.colors[0].name) + ' · ' + esc(p.colors[1].name) + '</span><span class="card-size">' + p.size + '</span></p>' +
         '<div class="card-foot"><span class="card-price">' + Number(p.price).toLocaleString("ko-KR") + '<small>원</small></span><div class="sws" role="group" aria-label="컬러 전환">' + sws + '</div></div>' +
       '</div></article>';
   }
@@ -362,7 +373,7 @@
   }
 
   function init() {
-    initNav(); initHero(); initGlobal(); initAccordions(); initCTabs();
+    initNav(); initHero(); initHdr(); initGlobal(); initAccordions(); initCTabs();
     initShop(); initPicks(); initFab(); updateBadge(); observeReveals();
     var y = $("#yr"); if (y) y.textContent = String(new Date().getFullYear());
   }

@@ -8,30 +8,28 @@
 <meta property="og:title" content="COMMUNITY — 線生 SUNSENG · 공지사항·Q&A·후기">
 <meta property="og:description" content="線生(SUNSENG)의 공지사항, Q&A, 자주 묻는 질문, 고객 후기.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="images/hero-01.webp">
+<meta property="og:image" content="images/hero-05.webp">
 <meta name="theme-color" content="#F4F0E8">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Pretendard-Regular.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/NotoSerifKR-700.woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
-<div class="notice"><span><b>현직 안경사</b> 직접 큐레이션·설계<span class="dot"></span>전 품목 매장 피팅 무료<span class="opt"><span class="dot"></span>일상 49,000원부터</span></span></div>
-<header class="hdr">
+<body class="page">
+<header class="hdr" id="hdr">
   <div class="hdr-in">
     <a class="logo" href="index.html" aria-label="線生 SUNSENG 홈"><span class="logo-han">線生</span><span class="logo-en">SUNSENG</span></a>
     <nav class="gnb" aria-label="주 메뉴"><a href="index.html">HOME</a><a href="brand.html">BRAND</a><a href="shop.html">SHOP</a><a href="fitting.html">FITTING &amp; CARE</a><a href="community.html" class="is-on">COMMUNITY</a></nav>
     <div class="hdr-r">
-      <a class="hdr-link" href="fitting.html#book">피팅 예약</a>
-      <button class="btn btn-dark btn-sm btn-kakao-hdr" type="button" data-kakao><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4C6.9 4 3 7.2 3 11.1c0 2.4 1.5 4.6 3.8 5.9l-.8 3.1 3.4-1.9c.8.2 1.7.3 2.6.3 5.1 0 9-3.2 9-7.4S17.1 4 12 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>카카오 상담</button>
-      <button class="cartbtn" type="button" data-cart aria-label="장바구니 열기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16l-1.4 12.2a1.5 1.5 0 0 1-1.5 1.3H6.9a1.5 1.5 0 0 1-1.5-1.3L4 7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.5 9V7.5a3.5 3.5 0 0 1 7 0V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="cart-n" id="cartN" data-n="0"></span></button>
+      <a class="hdr-link" href="fitting.html#book">FITTING</a>
+      <button class="hdr-bag" type="button" data-cart aria-label="장바구니 열기">BAG <span class="bag-n">(<span id="cartN" data-n="0">0</span>)</span></button>
       <button class="menu-btn" id="mnavOpen" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 <div class="mnav" id="mnav">
   <div class="mnav-top"><a class="logo" href="index.html"><span class="logo-han">線生</span><span class="logo-en">SUNSENG</span></a><button class="mnav-close" id="mnavClose" type="button" aria-label="메뉴 닫기">×</button></div>
-  <nav class="mnav-links" aria-label="모바일 메뉴"><a href="index.html">홈<small>HOME</small></a><a href="brand.html">브랜드<small>BRAND</small></a><a href="shop.html">프레임<small>SHOP</small></a><a href="fitting.html">피팅·케어<small>FITTING &amp; CARE</small></a><a href="community.html">커뮤니티<small>COMMUNITY</small></a></nav>
+  <nav class="mnav-links" aria-label="모바일 메뉴"><a href="index.html"><span>홈</span><small>HOME</small></a><a href="brand.html"><span>브랜드</span><small>BRAND</small></a><a href="shop.html"><span>프레임</span><small>SHOP</small></a><a href="fitting.html"><span>피팅·케어</span><small>FITTING &amp; CARE</small></a><a href="community.html"><span>커뮤니티</span><small>COMMUNITY</small></a></nav>
   <div class="mnav-foot">
     <button class="btn btn-dark btn-block" type="button" data-kakao><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4C6.9 4 3 7.2 3 11.1c0 2.4 1.5 4.6 3.8 5.9l-.8 3.1 3.4-1.9c.8.2 1.7.3 2.6.3 5.1 0 9-3.2 9-7.4S17.1 4 12 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>카카오톡 1:1 상담</button>
     <a class="btn btn-line btn-block" href="fitting.html#book">피팅 예약 안내</a>
@@ -42,10 +40,10 @@
 <section class="phead">
   <div class="wrap phead-row">
     <div>
-      <p class="kicker">Community</p>
+      <p class="slabel">COMMUNITY</p>
       <h1>소식과 답변.</h1>
     </div>
-    <p class="lead" style="max-width:430px">공지사항, Q&amp;A, 자주 묻는 질문, 고객 후기를 모았습니다. 궁금한 점은 카카오톡 1:1 상담으로도 문의하실 수 있습니다.</p>
+    <p class="lead">공지사항, Q&amp;A, 자주 묻는 질문, 고객 후기를 모았습니다. 궁금한 점은 카카오톡 1:1 상담으로도 문의하실 수 있습니다.</p>
   </div>
 </section>
 
@@ -70,11 +68,11 @@
 
     <div class="cpanel" data-panel="qna" hidden>
       <div class="postlist">
-        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa1"><span class="post-tag">Q</span><span class="post-title"><span class="qmark">Q.</span>처방전 없이 방문해도 되나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa1" aria-hidden="true"><div><p class="acc-body">네. 처방전이 없어도 현재 쓰는 안경의 도수로 상담이 가능합니다. 다만 도수가 많이 바뀐 느낌이 들면 검안을 권해 드리고, 안경원 검안 결과를 함께 확인합니다.</p></div></div></div>
-        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa2"><span class="post-tag">Q</span><span class="post-title"><span class="qmark">Q.</span>도수 렌즈도 끼워서 받을 수 있나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa2" aria-hidden="true"><div><p class="acc-body">네. 모든 프레임에 도수 렌즈 장착이 가능합니다. 렌즈 종류(일반·비구면·블루라이트 등)와 도수는 매장 또는 카카오톡 상담에서 안내드립니다. 가격표는 프레임 기준입니다.</p></div></div></div>
-        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa3"><span class="post-tag">Q</span><span class="post-title"><span class="qmark">Q.</span>선글라스에 도수 렌즈를 넣을 수 있나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa3" aria-hidden="true"><div><p class="acc-body">아세테이트 선글라스는 도수 렌즈로 교체해 드릴 수 있습니다. 금속 테 선글라스는 렌즈 형태에 따라 가능 여부가 달라지므로 상담 시 프레임을 확인해 드립니다.</p></div></div></div>
-        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa4"><span class="post-tag">Q</span><span class="post-title"><span class="qmark">Q.</span>매장에 프레임이 다 있나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa4" aria-hidden="true"><div><p class="acc-body">라인업 12종은 기본으로 비치하고, 컬러는 매장 재고 상황에 따라 달라질 수 있습니다. 원하시는 프레임과 컬러를 카카오톡으로 미리 알려주시면 확인해 드립니다.</p></div></div></div>
-        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa5"><span class="post-tag">Q</span><span class="post-title"><span class="qmark">Q.</span>피팅은 얼마나 걸리나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa5" aria-hidden="true"><div><p class="acc-body">처음 피팅은 약 20분 정도 걸립니다. 코받침 높낮이, 다리 각도, 수평을 맞추고 실제로 써 보시며 조정합니다.</p></div></div></div>
+        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa1"><span class="post-tag">Q</span><span class="post-title">처방전 없이 방문해도 되나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa1" aria-hidden="true"><div><p class="acc-body">네. 처방전이 없어도 현재 쓰는 안경의 도수로 상담이 가능합니다. 다만 도수가 많이 바뀐 느낌이 들면 검안을 권해 드리고, 안경원 검안 결과를 함께 확인합니다.</p></div></div></div>
+        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa2"><span class="post-tag">Q</span><span class="post-title">도수 렌즈도 끼워서 받을 수 있나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa2" aria-hidden="true"><div><p class="acc-body">네. 모든 프레임에 도수 렌즈 장착이 가능합니다. 렌즈 종류(일반·비구면·블루라이트 등)와 도수는 매장 또는 카카오톡 상담에서 안내드립니다. 가격표는 프레임 기준입니다.</p></div></div></div>
+        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa3"><span class="post-tag">Q</span><span class="post-title">선글라스에 도수 렌즈를 넣을 수 있나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa3" aria-hidden="true"><div><p class="acc-body">아세테이트 선글라스는 도수 렌즈로 교체해 드릴 수 있습니다. 금속 테 선글라스는 렌즈 형태에 따라 가능 여부가 달라지므로 상담 시 프레임을 확인해 드립니다.</p></div></div></div>
+        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa4"><span class="post-tag">Q</span><span class="post-title">매장에 프레임이 다 있나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa4" aria-hidden="true"><div><p class="acc-body">라인업 12종은 기본으로 비치하고, 컬러는 매장 재고 상황에 따라 달라질 수 있습니다. 원하시는 프레임과 컬러를 카카오톡으로 미리 알려주시면 확인해 드립니다.</p></div></div></div>
+        <div class="post"><button class="post-btn" type="button" aria-expanded="false" aria-controls="qa5"><span class="post-tag">Q</span><span class="post-title">피팅은 얼마나 걸리나요?</span><span class="post-more" aria-hidden="true">+</span><span class="qstatus">답변 완료</span></button><div class="acc-panel" id="qa5" aria-hidden="true"><div><p class="acc-body">처음 피팅은 약 20분 정도 걸립니다. 코받침 높낮이, 다리 각도, 수평을 맞추고 실제로 써 보시며 조정합니다.</p></div></div></div>
       </div>
     </div>
 
@@ -126,6 +124,7 @@
   <div class="wrap">
     <div class="kakao-in" data-rev>
       <div>
+        <p class="slabel"><b>05</b>CONSULT</p>
         <h3>찾는 답이 없으셨나요?</h3>
         <p>카카오톡 1:1 상담으로 안경선생님에게 직접 물어보세요.</p>
       </div>
@@ -136,11 +135,13 @@
 </main>
 <footer class="ft">
   <div class="wrap">
+    <div class="ft-word">
+      <span class="han">線生</span><span class="en">SUNSENG</span><span class="tag">로고값이 아닌, 설계의 밀도.</span>
+    </div>
     <div class="ft-top">
       <div class="ft-brand">
-        <a class="logo" href="index.html"><span class="logo-han">線生</span><span class="logo-en">SUNSENG</span></a>
-        <p class="ft-tag">로고값이 아닌, 설계의 밀도.</p>
-        <p class="ft-desc">현직 안경사가 직접 큐레이션하고 설계한 감성 아이웨어. 일상 49,000원 · 표준 79,000원 · 장인 149,000원.</p>
+        <p class="ft-desc">현직 안경사가 직접 큐레이션하고 설계한 감성 아이웨어.<br>일상 49,000원 · 표준 79,000원 · 장인 149,000원.</p>
+        <p class="ft-tag">CURATED BY. 안경선생님</p>
       </div>
       <div><h4>SHOP</h4><ul><li><a href="shop.html?cat=everyday">일상 라인 49,000원</a></li><li><a href="shop.html?cat=standard">표준 라인 79,000원</a></li><li><a href="shop.html?cat=artisan">장인 라인 149,000원</a></li><li><a href="shop.html?cat=sunglasses">선글라스</a></li></ul></div>
       <div><h4>BRAND</h4><ul><li><a href="brand.html">브랜드 스토리</a></li><li><a href="brand.html#detail">설계의 세 가지 디테일</a></li><li><a href="brand.html#lineup">라인업 비교</a></li></ul></div>
