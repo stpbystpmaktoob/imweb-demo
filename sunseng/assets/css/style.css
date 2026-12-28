@@ -277,15 +277,15 @@ button{font-family:inherit;color:inherit}
 .ft .logo-han{color:var(--sand);font-size:30px}
 .ft .logo-en{color:var(--gold-light)}
 .ft-tag{margin-top:12px;font-family:var(--serif);font-size:16px;color:#E6E0D3;letter-spacing:-.01em}
-.ft-desc{margin-top:10px;font-size:13.5px;line-height:1.7;color:#8F897D;max-width:300px}
+.ft-desc{margin-top:10px;font-size:13.5px;line-height:1.7;color:#A39C8F;max-width:300px}
 .ft h4{font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--gold-light);margin-bottom:12px}
 .ft li{margin:8px 0}
 .ft li a{color:#CFC9BC;transition:color .2s var(--ease-out)}
 @media (hover:hover) and (pointer:fine){.ft li a:hover{color:var(--sand)}}
 .ft-contact li{display:flex;gap:8px}
-.ft-legal{margin-top:22px;font-size:13px;line-height:1.75;color:#8F897D;word-break:keep-all}
-.ft-legal b{color:#BDB7AA;font-weight:600}
-.ft-bottom{margin-top:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:#777167}
+.ft-legal{margin-top:22px;font-size:13px;line-height:1.75;color:#A39C8F;word-break:keep-all}
+.ft-legal b{color:#D2CCBF;font-weight:600}
+.ft-bottom{margin-top:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:#9A9386}
 
 /* ---------- page head (sub pages) ---------- */
 .phead{padding:clamp(38px,5vw,68px) 0 clamp(26px,3vw,38px);border-bottom:1px solid var(--line)}
