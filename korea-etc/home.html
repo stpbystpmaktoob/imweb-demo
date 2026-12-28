@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14233C">
+<title>(주)코리아 이티씨 | 조명 도소매·자사몰 홈페이지 시안 | MAKTOOB</title>
+<meta name="description" content="조명 유통업체 (주)코리아 이티씨에 제안하는 풀 웹사이트 시안. 방등·다운라이트·트랙·산업등·전기 부자재 카테고리, 색온도 체험, 반품을 줄이는 3단계 검수, B2B 납품 문의 폼.">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preload" as="image" href="img/hero-space.webp">
+</head>
+<body>
+<div class="nbar"><div class="wrap">
+  <span class="nb-long"><b>샘플 시안</b> · 제품·수치·이미지·가격은 모두 예시이며 실제 정보로 교체 가능합니다</span>
+  <span class="nb-short"><b>샘플 시안</b> · 모든 정보는 예시입니다</span>
+</div></div>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="home.html"><b>(주)코리아 이티씨</b><span>조명 도소매 · 홈페이지 시안</span></a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a class="on" href="home.html" aria-current="page">홈 시안</a>
+      <a href="index.html">샘플 상세페이지</a>
+      <a href="catalog.html">등록 데이터</a>
+      <a href="proposal.html">제안서</a>
+    </nav>
+    <div class="hdr-right">
+      <a class="hdr-tel" href="tel:01095032905"><span>전화</span> 010-9503-2905</a>
+      <a class="btn btn-dark btn-sm" href="proposal.html">협업 제안서 보기</a>
+      <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============ 1. full-bleed hero ============ -->
+  <section class="h-hero" aria-labelledby="heroTitle">
+    <div class="h-hero-media">
+      <div class="h-hero-bg">
+        <img src="img/hero-space.webp" width="1344" height="756" alt="LED 트랙조명과 매입형 다운라이트가 설치된 밝은 조명 전시장 예시 이미지" fetchpriority="high">
+      </div>
+      <div class="h-hero-in">
+        <div class="wrap">
+          <div class="h-hero-copy">
+            <p class="h-hero-tag"><i aria-hidden="true"></i>조명 도소매 · 자사몰 홈페이지 시안</p>
+            <h1 id="heroTitle">규격부터 호환까지,<br>실패 없는 조명 유통</h1>
+            <p class="h-hero-lead">방등·다운라이트·트랙·산업등·전기 부자재까지. 상품마다 소비전력·색온도·전압을 같은 양식으로 정리해, 상세페이지와 오픈몰 등록, B2B 납품 견적까지 한 흐름으로 이어집니다.</p>
+            <div class="btn-row">
+              <a class="btn btn-amber" href="index.html">샘플 상세페이지 보기</a>
+              <a class="btn btn-line" href="#inquiry">B2B·납품 문의</a>
+            </div>
+            <p class="h-hero-meta">샘플 시안 · 제품·수치·이미지는 예시이며 실제 정보로 교체됩니다</p>
+          </div>
+        </div>
+      </div>
+      <p class="h-hero-credit">시안용 예시 이미지 · 실제 매장·제품 사진으로 교체 가능</p>
+    </div>
+  </section>
+
+  <!-- ============ 2. lineup + filter tabs ============ -->
+  <section class="h-lineup" id="lineup" aria-labelledby="lineupHead">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Lineup · 카테고리</p>
+        <h2 id="lineupHead">조명 유통 카테고리, 한 화면에서</h2>
+        <p>방등·다운라이트·트랙·산업등·전기 부자재까지. 카테고리를 눌러 품목을 골라 보고, 카드를 누르면 규격 미리보기가 열립니다. 아래 제품과 수치는 모두 샘플(예시)이며 실제 제품 정보로 교체됩니다.</p>
+      </div>
+      <div class="h-tabs" role="tablist" aria-label="카테고리 선택">
+        <button class="h-tab is-on" type="button" role="tab" aria-selected="true" aria-controls="lineupGrid" data-cat="all">전체 <b>8</b></button>
+        <button class="h-tab" type="button" role="tab" aria-selected="false" aria-controls="lineupGrid" data-cat="ceiling">방등·직부등 <b>2</b></button>
+        <button class="h-tab" type="button" role="tab" aria-selected="false" aria-controls="lineupGrid" data-cat="down">다운라이트·매입등 <b>1</b></button>
+        <button class="h-tab" type="button" role="tab" aria-selected="false" aria-controls="lineupGrid" data-cat="track">트랙·스포트 <b>1</b></button>
+        <button class="h-tab" type="button" role="tab" aria-selected="false" aria-controls="lineupGrid" data-cat="industrial">산업·창고등 <b>1</b></button>
+        <button class="h-tab" type="button" role="tab" aria-selected="false" aria-controls="lineupGrid" data-cat="parts">전기·부자재 <b>3</b></button>
+      </div>
+      <p class="h-lineup-meta"><span>샘플(예시) 제품 <b id="lineupCount">8</b>종 · 실제 제품·가격으로 교체 가능</span><span>카드를 누르면 스펙 미리보기 또는 샘플 상세페이지로 이동합니다</span></p>
+
+      <div class="h-grid" id="lineupGrid" aria-live="polite">
+        <a class="h-card reveal" href="index.html" data-cat="ceiling">
+          <div class="h-card-media">
+            <img src="img/product-hero.webp" width="1152" height="864" alt="흰색 사각 LED 방등 50W 샘플 제품 (시안용 예시 이미지)">
+            <span class="h-card-flag">샘플</span>
+          </div>
+          <div class="h-card-body">
+            <span class="h-card-cat">방등·직부등</span>
+            <h3 class="h-card-name">LED 방등 50W 직부형</h3>
+            <p class="h-card-spec">50W · 3,000–6,500K · 220V</p>
+            <span class="h-card-foot"><b>샘플 상세페이지</b><i aria-hidden="true">→</i></span>
+          </div>
+        </a>
+
+        <button class="h-card reveal" type="button" data-cat="ceiling" data-pid="02" style="--d:40ms">
+          <div class="h-card-media">
+            <img src="img/room-4000.webp" width="1152" height="864" alt="사각 LED 거실등을 켠 거실 연출 이미지">
+            <span class="h-card-flag space">연출 이미지</span>
+          </div>
+          <div class="h-card-body">
+            <span class="h-card-cat">방등·직부등</span>
+            <h3 class="h-card-name">LED 거실등 100W 사각</h3>
+            <p class="h-card-spec">100W · 4,000K · 220V</p>
+            <span class="h-card-foot"><b>스펙 미리보기</b><i aria-hidden="true">→</i></span>
+          </div>
+        </button>
+
+        <button class="h-card reveal" type="button" data-cat="down" data-pid="03" style="--d:80ms">
+          <div class="h-card-media">
+            <img src="img/hero-space.webp" width="1344" height="756" alt="매입형 다운라이트가 설치된 매장 천장 연출 이미지">
+            <span class="h-card-flag space">연출 이미지</span>
+          </div>
+          <div class="h-card-body">
+            <span class="h-card-cat">다운라이트·매입등</span>
+            <h3 class="h-card-name">LED 다운라이트 6인치 12W</h3>
+            <p class="h-card-spec">12W · 4,000K · 220V</p>
+            <span class="h-card-foot"><b>스펙 미리보기</b><i aria-hidden="true">→</i></span>
+          </div>
+        </button>
+
+        <button class="h-card reveal" type="button" data-cat="track" data-pid="04" style="--d:120ms">
+          <div class="h-card-media">
+            <img src="img/product-spot.webp" width="1152" height="864" alt="흰색 LED 트랙레일 스포트라이트 20W 샘플 제품 (시안용 예시 이미지)">
+            <span class="h-card-flag">샘플</span>
+          </div>
+          <div class="h-card-body">
+            <span class="h-card-cat">트랙·스포트</span>
+            <h3 class="h-card-name">LED 트랙레일 스포트라이트 20W</h3>
+            <p class="h-card-spec">20W · 3,000/4,000K · 220V</p>
+            <span class="h-card-foot"><b>스펙 미리보기</b><i aria-hidden="true">→</i></span>
+          </div>
+        </button>
+
+        <button class="h-card reveal" type="button" data-cat="industrial" data-pid="05">
+          <div class="h-card-media">
+            <img src="img/product-highbay.webp" width="1344" height="756" alt="흰색 원형 LED 하이베이 창고등 100W 샘플 제품 (시안용 예시 이미지)">
+            <span class="h-card-flag">샘플</span>
+          </div>
+          <div class="h-card-body">
+            <span class="h-card-cat">산업·창고등</span>
+            <h3 class="h-card-name">LED 하이베이 창고등 100W</h3>
+            <p class="h-card-spec">100W · 6,500K · 220V</p>
+            <span class="h-card-foot"><b>스펙 미리보기</b><i aria-hidden="true">→</i></span>
+          </div>
+        </button>
+
+        <button class="h-card reveal" type="button" data-cat="parts" data-pid="06" style="--d:40ms">
+          <div class="h-card-media">
+            <img src="img/product-back.webp" width="1152" height="864" alt="LED 방등 뒷면의 컨버터(안정기)와 결선 단자부 (시안용 예시 이미지)">
+            <span class="h-card-flag">샘플</span>
+          </div>
+          <div class="h-card-body">
+            <span class="h-card-cat">전기·부자재</span>
+            <h3 class="h-card-name">LED 방등용 컨버터 50W</h3>
+            <p class="h-card-spec">50W · 220V · 컨버터</p>
+            <span class="h-card-foot"><b>스펙 미리보기</b><i aria-hidden="true">→</i></span>
+          </div>
+        </button>
+
+        <button class="h-card reveal" type="button" data-cat="parts" data-pid="07" style="--d:80ms">
+          <div class="h-card-media">
+            <img src="img/install-wire.webp" width="1152" height="864" alt="LED 방등 결선 단자에 전선을 연결하는 장면 (시안용 예시 이미지)">
+            <span class="h-card-flag">샘플</span>
+          </div>
+          <div class="h-card-body">
+            <span class="h-card-cat">전기·부자재</span>
+            <h3 class="h-card-name">결선 커넥터 3구 키트</h3>
+            <p class="h-card-spec">300V · 3구 · 10개입</p>
+            <span class="h-card-foot"><b>스펙 미리보기</b><i aria-hidden="true">→</i></span>
+          </div>
+        </button>
+
+        <button class="h-card reveal" type="button" data-cat="parts" data-pid="08" style="--d:120ms">
+          <div class="h-card-media">
+            <img src="img/detail-frame.webp" width="1152" height="864" alt="LED 방등 알루미늄 프레임 모서리와 자 (시안용 예시 이미지)">
+            <span class="h-card-flag">샘플</span>
+          </div>
+          <div class="h-card-body">
+            <span class="h-card-cat">전기·부자재</span>
+            <h3 class="h-card-name">LED 방등 프레임·확산 커버</h3>
+            <p class="h-card-spec">600×600mm · 프레임</p>
+            <span class="h-card-foot"><b>스펙 미리보기</b><i aria-hidden="true">→</i></span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. colour temperature band ============ -->
+  <section class="h-temp" id="temp" aria-labelledby="hTempHead">
+    <div class="wrap">
+      <div class="sec-head light reveal">
+        <p class="eyebrow">Color Temperature · 색온도 체험</p>
+        <h2 id="hTempHead">같은 공간, 세 가지 색온도</h2>
+        <p>3,000K · 4,000K · 6,500K 버튼을 눌러 같은 방의 빛이 바로 바뀌는 것을 확인해 보세요. 색온도는 제품 옵션이자 오픈몰 등록값에 그대로 이어집니다.</p>
+      </div>
+      <figure class="h-temp-fig reveal" aria-live="polite">
+        <img class="is-on" data-k="3000" src="img/room-3000.webp" width="1152" height="864" alt="3,000K 전구색 조명을 켠 거실 예시 이미지">
+        <img data-k="4000" src="img/room-4000.webp" width="1152" height="864" alt="4,000K 주백색 조명을 켠 거실 예시 이미지">
+        <img data-k="6500" src="img/room-6500.webp" width="1152" height="864" alt="6,500K 주광색 조명을 켠 거실 예시 이미지">
+        <figcaption class="h-temp-cap"><b id="htCapK">3,000K</b><span id="htCapName">전구색 · 따뜻한 빛</span></figcaption>
+      </figure>
+      <div class="h-temp-bar reveal">
+        <div class="h-temp-tabs" role="tablist" aria-label="색온도 선택">
+          <button class="h-temp-tab is-on" type="button" role="tab" aria-selected="true" data-k="3000"><b>3,000K</b><small>전구색</small></button>
+          <button class="h-temp-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-k="4000"><b>4,000K</b><small>주백색</small></button>
+          <button class="h-temp-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-k="6500"><b>6,500K</b><small>주광색</small></button>
+        </div>
+        <p class="h-temp-line" id="htLine">노란빛이 도는 온화한 빛 — 저녁에 오래 머무는 공간</p>
+      </div>
+      <dl class="h-temp-facts reveal">
+        <div><dt>어울리는 공간</dt><dd id="htWhere">침실 · 거실 · 카페 · 식당</dd></div>
+        <div><dt>빛의 느낌</dt><dd id="htMood">노란빛이 도는 부드러운 분위기</dd></div>
+        <div><dt>이럴 때 고르세요</dt><dd id="htTip">저녁에 오래 머무는 공간</dd></div>
+      </dl>
+      <p class="temp-note">위 이미지는 빛의 차이를 보여 주기 위한 시안용 예시 이미지입니다. 색온도는 같은 제품의 옵션으로 판매할 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ============ 4. 3-step inspection process ============ -->
+  <section class="h-proc" id="process" aria-labelledby="procHead">
+    <div class="wrap">
+      <div class="h-proc-grid">
+        <div class="h-proc-side">
+          <div class="sec-head reveal">
+            <p class="eyebrow">Process · 검수 3단계</p>
+            <h2 id="procHead">반품을 줄이는 3단계 검수 프로세스</h2>
+            <p>조명은 규격과 호환이 어긋나면 설치가 안 되거나 반품이 생깁니다. 출고 전에 세 단계로 같은 값인지 확인합니다.</p>
+          </div>
+          <figure class="h-proc-fig reveal">
+            <img src="img/install-wire.webp" width="1152" height="864" alt="LED 방등 결선 단자에 전선을 연결하는 손 (시안용 예시 이미지)">
+          </figure>
+          <p class="h-proc-fig-cap">시안용 예시 이미지 · 결선·호환 확인 장면</p>
+        </div>
+        <ol class="h-proc-list reveal">
+          <li class="h-proc-item">
+            <span class="pn" aria-hidden="true">01</span>
+            <div>
+              <h3>스펙·KC 인증 데이터 표준화</h3>
+              <p>제품마다 소비전력·광속·색온도·전압·크기·인증번호를 한 양식으로 정리합니다. 상세페이지와 스펙표, 오픈몰 등록 시트가 모두 이 한 줄을 원본으로 씁니다.</p>
+              <ul>
+                <li>소비전력·광속·색온도</li>
+                <li>정격전압·크기</li>
+                <li>KC 인증번호 대조</li>
+              </ul>
+            </div>
+          </li>
+          <li class="h-proc-item">
+            <span class="pn" aria-hidden="true">02</span>
+            <div>
+              <h3>설치 전 호환 체크리스트</h3>
+              <p>천장 전압, 기존 등기구 방식, 조광기 사용 여부처럼 반품이 생기는 지점을 주문 전에 하나씩 확인하게 합니다.</p>
+              <ul>
+                <li>220V 전원</li>
+                <li>기존 등기구 방식</li>
+                <li>조광기 유무</li>
+                <li>색온도 선택</li>
+              </ul>
+              <a href="index.html#check">설치 호환 체크리스트 보기 →</a>
+            </div>
+          </li>
+          <li class="h-proc-item">
+            <span class="pn" aria-hidden="true">03</span>
+            <div>
+              <h3>오픈몰 통합 등록</h3>
+              <p>같은 스펙 값을 스마트스토어·쿠팡·11번가 항목에 맞춰 옮겨 한 번에 등록합니다. 고칠 때도 시트 한 줄만 고치면 됩니다.</p>
+              <ul>
+                <li>공통 필드 13개</li>
+                <li>옵션은 한 줄씩</li>
+                <li>몰별 항목 매핑</li>
+              </ul>
+              <a href="catalog.html">등록 데이터 시트 보기 →</a>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. B2B inquiry ============ -->
+  <section class="h-inq" id="inquiry" aria-labelledby="inqHead">
+    <div class="wrap h-inq-grid">
+      <div class="h-inq-info reveal">
+        <p class="eyebrow">B2B · 납품 문의</p>
+        <h2 id="inqHead">대량 납품·시공 견적 문의</h2>
+        <p class="h-inq-lead">사업자·인테리어 시공사·시공팀은 품목과 수량, 납품 지역을 알려 주시면 샘플 견적을 정리해 회신드립니다. 아래 폼은 시안용이라 실제로 전송되지 않습니다.</p>
+        <ul class="h-inq-points">
+          <li><span><b>품목과 수량을 먼저 확인</b> — 방등·다운라이트·트랙·산업등·부자재를 섞어서 문의하셔도 됩니다.</span></li>
+          <li><span><b>규격·색온도 확인 후 회신</b> — 납품 현장의 설치 방식과 원하는 색온도를 함께 확인합니다.</span></li>
+          <li><span><b>시범 3~5종부터</b> — 대표 품목으로 먼저 결과물을 보고 결정하시면 됩니다.</span></li>
+        </ul>
+        <div class="h-inq-contact">
+          <a class="tel" href="tel:01095032905"><small>전화 · 문자</small><b>010-9503-2905</b></a>
+          <a href="mailto:stpbystp.maktoob@gmail.com"><small>이메일</small><b>stpbystp.maktoob@gmail.com</b></a>
+        </div>
+        <p class="note">폼은 시안용 데모입니다. 입력값은 이 브라우저에서 검증만 하며 어디에도 전송되지 않습니다.</p>
+      </div>
+
+      <form class="h-form reveal" id="inquiryForm" novalidate>
+        <div class="h-form-head">
+          <h3>샘플 견적 문의</h3>
+          <span>시안용 폼 · 실제 전송되지 않습니다</span>
+        </div>
+        <div class="h-fields">
+          <div class="fld">
+            <label for="fCompany">업체명 <em>*</em></label>
+            <input id="fCompany" name="company" type="text" autocomplete="organization" placeholder="예) OO인테리어" aria-describedby="errCompany" aria-required="true">
+            <p class="fld-err" id="errCompany" hidden>업체명을 입력해 주세요.</p>
+          </div>
+          <div class="fld">
+            <label for="fName">담당자명 <em>*</em></label>
+            <input id="fName" name="name" type="text" autocomplete="name" placeholder="예) 홍길동" aria-describedby="errName" aria-required="true">
+            <p class="fld-err" id="errName" hidden>담당자명을 입력해 주세요.</p>
+          </div>
+          <div class="fld">
+            <label for="fPhone">연락처 <em>*</em></label>
+            <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="예) 010-XXXX-XXXX" aria-describedby="errPhone" aria-required="true">
+            <p class="fld-err" id="errPhone" hidden>연락처를 입력해 주세요.</p>
+          </div>
+          <div class="fld">
+            <label for="fEmail">이메일 <span class="note">(선택)</span></label>
+            <input id="fEmail" name="email" type="email" autocomplete="email" placeholder="이메일 주소 입력" aria-describedby="errEmail">
+            <p class="fld-err" id="errEmail" hidden>이메일 형식을 확인해 주세요. (예: 이름@도메인.com)</p>
+          </div>
+          <div class="fld">
+            <label for="fType">업태 <em>*</em></label>
+            <select id="fType" name="type" aria-describedby="errType" aria-required="true">
+              <option value="">선택해 주세요</option>
+              <option value="인테리어·시공사">인테리어·시공사</option>
+              <option value="사업자·매장">사업자·매장</option>
+              <option value="오피스·공장·창고">오피스·공장·창고</option>
+              <option value="개인 대량구매">개인 대량구매</option>
+              <option value="기타">기타</option>
+            </select>
+            <p class="fld-err" id="errType" hidden>업태를 선택해 주세요.</p>
+          </div>
+          <div class="fld">
+            <label for="fQty">예상 수량 <em>*</em></label>
+            <select id="fQty" name="qty" aria-describedby="errQty" aria-required="true">
+              <option value="">선택해 주세요</option>
+              <option value="1~10개">1~10개</option>
+              <option value="11~50개">11~50개</option>
+              <option value="51~200개">51~200개</option>
+              <option value="200개 이상">200개 이상</option>
+              <option value="미정">미정</option>
+            </select>
+            <p class="fld-err" id="errQty" hidden>예상 수량을 선택해 주세요.</p>
+          </div>
+          <div class="fld full">
+            <label for="fCategory">관심 품목 <em>*</em></label>
+            <select id="fCategory" name="category" aria-describedby="errCategory" aria-required="true">
+              <option value="">선택해 주세요</option>
+              <option value="방등·직부등">방등·직부등</option>
+              <option value="다운라이트·매입등">다운라이트·매입등</option>
+              <option value="트랙·스포트">트랙·스포트</option>
+              <option value="산업·창고등">산업·창고등</option>
+              <option value="전기·부자재">전기·부자재</option>
+              <option value="여러 품목 혼합">여러 품목 혼합</option>
+            </select>
+            <p class="fld-err" id="errCategory" hidden>관심 품목을 선택해 주세요.</p>
+          </div>
+          <div class="fld full">
+            <label for="fMessage">문의 내용 <em>*</em></label>
+            <textarea id="fMessage" name="message" placeholder="납품 지역, 시공 일정, 원하는 색온도·규격 등을 편하게 적어 주세요. (10자 이상)" aria-describedby="errMessage" aria-required="true"></textarea>
+            <p class="fld-err" id="errMessage" hidden>문의 내용을 10자 이상 적어 주세요.</p>
+          </div>
+        </div>
+        <div class="h-form-foot">
+          <p>시안용 폼이라 실제로 전송되지 않습니다. 실제 문의는 전화 010-9503-2905 또는 이메일로 보내 주세요.</p>
+          <button class="btn btn-amber" type="submit" id="inqSubmit">견적 문의 보내기</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite" hidden></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ 6. maker proposal banner ============ -->
+  <section class="cta" aria-labelledby="makerHead">
+    <div class="wrap cta-in">
+      <div>
+        <h2 id="makerHead">이 홈페이지는 MAKTOOB이 제안하는 월 단위 운영·리뉴얼 예시입니다</h2>
+        <p>상세페이지 제작·오픈몰 등록·제품 정보 정리를 월 단위로 맡는 협업 방식과 비교표, 비용·조건을 제안서에 정리했습니다.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-amber" href="proposal.html">협업 제안서 보기</a>
+        <a class="btn btn-line" href="catalog.html">등록 데이터 시트</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="fb">
+        <b>MAKTOOB · 마크툽랩</b>
+        <p>상품페이지 제작 · 오픈몰 등록 · 제품 정보 정리<br>홈페이지 제작과 블로그·온라인 콘텐츠 운영</p>
+      </div>
+      <div>
+        <h4>시안 바로가기</h4>
+        <ul>
+          <li><a href="home.html">홈 시안 (풀 웹사이트)</a></li>
+          <li><a href="index.html">샘플 상세페이지</a></li>
+          <li><a href="catalog.html">오픈몰 등록 데이터</a></li>
+          <li><a href="proposal.html">월 단위 협업 제안서</a></li>
+          <li><a href="https://stpbystpmaktoob.github.io/maktooblab/" target="_blank" rel="noopener">포트폴리오 ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>연락처</h4>
+        <ul class="fc">
+          <li><span>전화</span><a href="tel:01095032905">010-9503-2905</a></li>
+          <li><span>이메일</span><a href="mailto:stpbystp.maktoob@gmail.com">stpbystp.maktoob@gmail.com</a></li>
+          <li><span>채팅</span>당근 채팅으로 편하게 답장 주세요</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>본 페이지는 (주)코리아 이티씨에 제안하는 시안입니다. 샘플(예시) 제품·수치·이미지는 예시이며 실제 제품 정보로 교체됩니다.</span>
+      <span>열람 기간 · 2027-01-12까지 · © MAKTOOB</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ spec preview modal ============ -->
+<div class="h-modal" id="specModal" hidden>
+  <div class="h-modal-back" data-close></div>
+  <div class="h-modal-box" role="dialog" aria-modal="true" aria-labelledby="mName">
+    <button class="h-modal-x" type="button" data-close aria-label="닫기">✕</button>
+    <div class="h-modal-grid">
+      <figure class="h-modal-media">
+        <img id="mImg" src="img/product-hero.webp" width="1152" height="864" alt="">
+        <span class="h-card-flag" id="mFlag">샘플</span>
+      </figure>
+      <div class="h-modal-info">
+        <p class="h-card-cat" id="mCat">방등·직부등</p>
+        <h2 id="mName">제품명</h2>
+        <p class="h-modal-note" id="mNote">샘플(예시) 제품 · 실제 사진·스펙·인증번호로 교체 가능</p>
+        <dl class="h-modal-spec" id="mSpec"></dl>
+      </div>
+    </div>
+    <div class="h-modal-foot">
+      <a class="btn btn-line" href="index.html">샘플 상세페이지 보기</a>
+      <button class="btn btn-amber" type="button" id="mInquire">이 제품으로 견적 문의</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ toast ============ -->
+<div class="toast" id="toast" role="status" aria-live="polite" hidden><b id="toastTitle"></b><span id="toastText"></span></div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
