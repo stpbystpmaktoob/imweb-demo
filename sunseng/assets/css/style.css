@@ -622,6 +622,7 @@ button{font-family:inherit;color:inherit}
 @media (max-width:600px){
   .hero-media img{object-position:70% 16%}
   .hero-cap{display:block;line-height:1.5}
+  .hero-cap .no{margin-right:8px}
   .hero-cap .pr{display:none}
   .idx a{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:1px;padding:13px 8px 13px 14px}
   .idx a:nth-child(odd){padding-left:0}
