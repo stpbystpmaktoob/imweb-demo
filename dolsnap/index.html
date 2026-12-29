@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>돌스냅 — 돌잔치 · 야외촬영 · 홈스냅 스튜디오</title>
+<meta name="description" content="아이의 첫 생일을 가장 다정한 빛으로. 돌스냅은 서울·경기에서 돌잔치, 야외촬영, 홈스냅을 자연광 중심으로 담는 사진 스튜디오입니다.">
+<meta property="og:title" content="돌스냅 — 돌잔치 · 야외촬영 · 홈스냅 스튜디오">
+<meta property="og:description" content="아이의 첫 생일을, 가장 다정한 빛으로. 돌잔치 · 야외촬영 · 홈스냅.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/hero.jpg">
+<meta name="theme-color" content="#FBF8F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2322201C'/%3E%3Cpath d='9 22h14' stroke='%23FBF8F2' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='11.5 22a4.5 4.5 0 0 1 9 0' fill='none' stroke='%23FBF8F2' stroke-width='1.8'/%3E%3Cpath d='16 11.5v2.4M10.8 13.6l1.6 1.5M21.2 13.6l-1.6 1.5' stroke='%23FBF8F2' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" as="image" href="images/hero.jpg">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/GowunBatang-Bold.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Pretendard-Regular.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="돌스냅 홈">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 22h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M11.5 22a4.5 4.5 0 0 1 9 0" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 11.5v2.4M10.8 13.6l1.6 1.5M21.2 13.6l-1.6 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span class="brand-name">돌스냅</span>
+      <span class="brand-sub">DOLSNAP STUDIO</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="index.html" aria-current="page">HOME</a>
+      <a href="index.html#studio">작가소개</a>
+      <a href="gallery.html?cat=dol" data-nav-cat="dol">돌잔치</a>
+      <a href="gallery.html?cat=outdoor" data-nav-cat="outdoor">야외촬영</a>
+      <a href="gallery.html?cat=home" data-nav-cat="home">홈스냅</a>
+      <a href="packages.html">상품구성</a>
+      <a href="packages.html#confirm">예약확정</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn--ink btn--sm" href="packages.html#reserve">예약문의</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-controls="drawer" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-top">
+    <a class="brand" href="index.html" aria-label="돌스냅 홈">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 22h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M11.5 22a4.5 4.5 0 0 1 9 0" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 11.5v2.4M10.8 13.6l1.6 1.5M21.2 13.6l-1.6 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span class="brand-name">돌스냅</span>
+    </a>
+    <button class="drawer-close" id="drawerClose" type="button" aria-label="메뉴 닫기"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+  </div>
+  <nav class="drawer-nav" aria-label="모바일 메뉴">
+    <a href="index.html" aria-current="page">HOME <small>홈</small></a>
+    <a href="index.html#studio">작가소개 <small>Studio</small></a>
+    <a href="gallery.html?cat=dol">돌잔치 <small>1st Birthday</small></a>
+    <a href="gallery.html?cat=outdoor">야외촬영 <small>Outdoor</small></a>
+    <a href="gallery.html?cat=home">홈스냅 <small>Home Snap</small></a>
+    <a href="packages.html">상품구성 <small>Package</small></a>
+    <a href="packages.html#confirm">예약확정 <small>Confirm</small></a>
+  </nav>
+  <div class="drawer-foot">
+    <a class="btn btn--ink" href="packages.html#reserve">예약문의</a>
+    <p>카카오톡 채널 @dolsnap · 평일 10:00–18:30<br>서울 · 경기 출장 촬영</p>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-label="돌스냅 소개">
+    <div class="hero-figure">
+      <img src="images/hero.jpg" width="1344" height="756" alt="한복을 입은 아이를 안고 웃는 엄마, 뒤로 돌상이 보이는 밝은 창가" fetchpriority="high">
+    </div>
+    <p class="hero-corner" aria-hidden="true">DOLSNAP STUDIO — SEOUL</p>
+    <div class="hero-copy">
+      <p class="hero-kicker">돌잔치 · 야외촬영 · 홈스냅 — 서울 · 경기</p>
+      <h1>아이의 첫 생일을,<br>가장 다정한 빛으로.</h1>
+      <p class="hero-lead">과한 연출보다 아이의 표정과 그날의 공기에 가깝게. 돌스냅은 자연광을 중심으로 돌잔치·야외촬영·홈스냅을 기록합니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn--ink" href="packages.html#reserve">예약 문의하기</a>
+        <a class="tlink" href="gallery.html">작품 먼저 보기 <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <ul class="hero-facts" aria-label="촬영 기본 안내">
+        <li>촬영 60~90분</li>
+        <li>보정본 25~40컷</li>
+        <li>원본 전체 제공</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ LINEUP ============ -->
+  <section class="section" id="lineup" aria-labelledby="lineupTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="txt">
+          <p class="sec-label">촬영 안내</p>
+          <h2 class="sec-title" id="lineupTitle">세 가지 순간을 담습니다</h2>
+        </div>
+        <p class="sec-desc">아이의 첫 한 해를 기준으로, 장소와 분위기에 맞는 세 가지 촬영을 준비했습니다.</p>
+      </div>
+
+      <div class="lineup">
+        <a class="lcard reveal" href="gallery.html?cat=dol" style="--d:0">
+          <div class="lcard-media">
+            <img src="images/dol-baby.jpg" width="864" height="1152" loading="lazy" alt="돌상 옆에서 장난감을 들고 앉아 있는 한복 입은 돌 아기">
+            <span class="lcard-tag">돌잔치</span>
+          </div>
+          <div class="lcard-body">
+            <h3 class="lcard-title">돌잔치</h3>
+            <p class="lcard-desc">첫돌 잔치의 자리와 가족의 웃음을 그대로. 돌상 앞에서, 연회장 어디서든.</p>
+            <p class="lcard-meta">60~90분 · 보정본 25~40컷</p>
+            <div class="lcard-foot">
+              <span class="lcard-price">35만 원부터</span>
+              <span class="tlink">작품 보기 <span class="arr" aria-hidden="true">→</span></span>
+            </div>
+          </div>
+        </a>
+
+        <a class="lcard reveal" href="gallery.html?cat=outdoor" style="--d:90">
+          <div class="lcard-media">
+            <img src="images/out-walk.jpg" width="1152" height="864" loading="lazy" alt="해 질 무렵 공원에서 아이와 함께 걷는 부모의 뒷모습">
+            <span class="lcard-tag">야외촬영</span>
+          </div>
+          <div class="lcard-body">
+            <h3 class="lcard-title">야외촬영</h3>
+            <p class="lcard-desc">공원과 들판에서 뛰노는 아이. 해가 낮게 내려앉는 시간의 빛을 함께 담습니다.</p>
+            <p class="lcard-meta">60~90분 · 보정본 25~35컷</p>
+            <div class="lcard-foot">
+              <span class="lcard-price">30만 원부터</span>
+              <span class="tlink">작품 보기 <span class="arr" aria-hidden="true">→</span></span>
+            </div>
+          </div>
+        </a>
+
+        <a class="lcard reveal" href="gallery.html?cat=home" style="--d:180">
+          <div class="lcard-media">
+            <img src="images/home-bed.jpg" width="864" height="1152" loading="lazy" alt="아침 햇살이 드는 침실 창가에서 아기를 안고 앉아 있는 엄마">
+            <span class="lcard-tag">홈스냅</span>
+          </div>
+          <div class="lcard-body">
+            <h3 class="lcard-title">홈스냅</h3>
+            <p class="lcard-desc">가장 편안한 집에서, 가장 자연스러운 표정. 신생아부터 돌 전후까지.</p>
+            <p class="lcard-meta">60~90분 · 보정본 20~30컷</p>
+            <div class="lcard-foot">
+              <span class="lcard-price">28만 원부터</span>
+              <span class="tlink">작품 보기 <span class="arr" aria-hidden="true">→</span></span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BEST SNAPS ============ -->
+  <section class="section section--tight" aria-labelledby="bestTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="txt">
+          <p class="sec-label">Best Snaps</p>
+          <h2 class="sec-title" id="bestTitle">최근의 순간들</h2>
+        </div>
+        <div>
+          <p class="sec-desc" style="margin-bottom:14px">돌잔치·야외촬영·홈스냅의 대표 컷을 모았습니다. 사진을 누르면 크게 볼 수 있습니다.</p>
+          <a class="tlink" href="gallery.html">전체 작품 보기 (9컷) <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="best reveal" style="--d:60">
+        <button class="best-item b1" type="button" data-best data-full="images/dol-baby.jpg" data-title="첫돌, 한복 입은 날" data-meta="돌잔치 · 돌상 옆에서">
+          <img src="images/dol-baby.jpg" width="864" height="1152" loading="lazy" alt="돌상 옆에서 장난감을 들고 앉아 있는 한복 입은 돌 아기">
+          <span class="cap">돌잔치 · 첫돌</span>
+        </button>
+        <button class="best-item b2" type="button" data-best data-full="images/out-walk.jpg" data-title="해 질 무렵 산책" data-meta="야외촬영 · 공원">
+          <img src="images/out-walk.jpg" width="1152" height="864" loading="lazy" alt="해 질 무렵 공원에서 아이와 함께 걷는 부모의 뒷모습">
+          <span class="cap">야외촬영 · 해 질 무렵</span>
+        </button>
+        <button class="best-item b3" type="button" data-best data-full="images/home-hand.jpg" data-title="손끝의 온기" data-meta="홈스냅 · 디테일">
+          <img src="images/home-hand.jpg" width="1152" height="864" loading="lazy" alt="엄마 손가락을 꼭 잡은 아기 손 클로즈업">
+          <span class="cap">홈스냅 · 손끝</span>
+        </button>
+        <button class="best-item b4" type="button" data-best data-full="images/dol-table.jpg" data-title="돌상 위의 과일과 떡" data-meta="돌잔치 · 돌상">
+          <img src="images/dol-table.jpg" width="1152" height="864" loading="lazy" alt="색색의 떡과 과일이 놓인 돌상과 한복 고름">
+          <span class="cap">돌잔치 · 돌상</span>
+        </button>
+        <button class="best-item b5" type="button" data-best data-full="images/home-blocks.jpg" data-title="거실의 블록 놀이" data-meta="홈스냅 · 놀이 시간">
+          <img src="images/home-blocks.jpg" width="1152" height="864" loading="lazy" alt="거실 바닥에 앉아 나무 블록을 쌓는 아이와 소파에 앉은 아빠">
+          <span class="cap">홈스냅 · 놀이 시간</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STEPS ============ -->
+  <section class="section section--band" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="txt">
+          <p class="sec-label">예약 절차</p>
+          <h2 class="sec-title" id="stepsTitle">문의부터 사진을 받기까지</h2>
+        </div>
+        <p class="sec-desc">복잡한 단계 없이 네 번의 연락으로 끝납니다. 궁금한 점은 상담 때 편하게 물어보세요.</p>
+      </div>
+      <ol class="steps reveal" style="--d:60">
+        <li class="step">
+          <span class="step-no">01</span>
+          <h3>상담 문의</h3>
+          <p>카카오톡 채널·예약 폼·전화 중 편한 방법으로 날짜와 장소를 알려주세요.</p>
+        </li>
+        <li class="step">
+          <span class="step-no">02</span>
+          <h3>일정 확정</h3>
+          <p>가능한 시간을 안내드리고, 계약금 입금 후 일정이 확정됩니다.</p>
+        </li>
+        <li class="step">
+          <span class="step-no">03</span>
+          <h3>촬영 진행</h3>
+          <p>약속한 시간에 맞춰 60~90분. 아이 컨디션에 맞춰 천천히 진행합니다.</p>
+        </li>
+        <li class="step">
+          <span class="step-no">04</span>
+          <h3>사진 전달</h3>
+          <p>보정 후 2~3주 안에 온라인 앨범 링크로 보내드립니다.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ STUDIO ============ -->
+  <section class="section" id="studio" aria-labelledby="studioTitle">
+    <div class="wrap">
+      <div class="studio">
+        <div class="studio-media reveal">
+          <img src="images/out-lift.jpg" width="864" height="1152" loading="lazy" alt="노을 진 들판에서 아기를 번쩍 들어 올린 아빠와 웃는 아이">
+        </div>
+        <div class="studio-body reveal" style="--d:80">
+          <p class="sec-label">작가소개</p>
+          <h2 id="studioTitle">한 장을 고르는 마음으로,<br>천천히 찍습니다.</h2>
+          <p>돌스냅은 돌잔치와 가족 스냅을 전문으로 하는 사진 스튜디오입니다. 촬영과 보정을 직접 맡아, 그날의 빛과 표정을 과하지 않게 담습니다.</p>
+          <p>촬영 전 충분히 이야기를 나누고, 아이가 낯설어하지 않도록 기다려 드립니다. 결과물은 인스타그램 필터보다 원래의 피부톤과 공기에 가깝게 보정합니다.</p>
+          <ul class="studio-list">
+            <li><b>직접 촬영 · 직접 보정</b><span>외주 없이 한 명의 작가가 처음부터 끝까지 맡습니다.</span></li>
+            <li><b>자연광 중심</b><span>실내로 드는 창빛, 야외의 해 질 무렵 빛을 좋아합니다.</span></li>
+            <li><b>아이의 속도에 맞춰</b><span>울거나 놀다가도, 서두르지 않고 기다리며 찍습니다.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section section--tight" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div class="cta-main">
+          <h2 id="ctaTitle">다가오는 생일,<br>촬영 일정을 확인해 보세요.</h2>
+          <p>2027년 1월 촬영 문의를 받고 있습니다. 날짜와 장소를 알려주시면 가능한 시간을 빠르게 회신드립니다.</p>
+          <div class="cta-actions">
+            <a class="btn btn--ink" href="packages.html#reserve">예약 문의하기</a>
+            <a class="btn btn--line" href="packages.html">상품 구성 보기</a>
+          </div>
+        </div>
+        <div class="cta-side">
+          <h3>바로 연락하기</h3>
+          <dl>
+            <dt>카카오톡</dt><dd>채널 @dolsnap</dd>
+            <dt>네이버</dt><dd>예약 · 톡톡</dd>
+            <dt>전화</dt><dd>02-000-0000</dd>
+            <dt>시간</dt><dd>평일 10:00–18:30</dd>
+          </dl>
+          <p class="note">주말 촬영 가능 · 서울·경기 출장<br>연락처와 가격은 시안용 예시입니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="f-header">
+        <a class="brand" href="index.html" aria-label="돌스냅 홈">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 22h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M11.5 22a4.5 4.5 0 0 1 9 0" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 11.5v2.4M10.8 13.6l1.6 1.5M21.2 13.6l-1.6 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span class="brand-name">돌스냅</span>
+          <span class="brand-sub">DOLSNAP STUDIO</span>
+        </a>
+        <p>돌잔치 · 야외촬영 · 홈스냅.<br>아이의 첫 한 해를 자연광 중심으로 기록하는 사진 스튜디오입니다.</p>
+      </div>
+      <div class="f-col">
+        <h4>촬영</h4>
+        <ul>
+          <li><a href="gallery.html?cat=dol">돌잔치</a></li>
+          <li><a href="gallery.html?cat=outdoor">야외촬영</a></li>
+          <li><a href="gallery.html?cat=home">홈스냅</a></li>
+          <li><a href="packages.html">상품구성</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>안내</h4>
+        <ul>
+          <li><a href="index.html#studio">작가소개</a></li>
+          <li><a href="gallery.html">작품 갤러리</a></li>
+          <li><a href="packages.html#reserve">예약문의</a></li>
+          <li><a href="packages.html#confirm">예약확정</a></li>
+        </ul>
+      </div>
+      <div class="f-col f-contact">
+        <h4>연락처 <span style="font-weight:500;color:#8E8879;font-size:13px">(시안 예시)</span></h4>
+        <ul>
+          <li>카카오톡 채널 <b>@dolsnap</b><span>가장 빠른 답변</span></li>
+          <li>전화 <b>02-000-0000</b><span>평일 10:00–18:30</span></li>
+          <li>서울 · 경기 출장 촬영</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> 돌스냅 DOLSNAP. All rights reserved.</span>
+      <span>본 사이트는 제안용 시안이며, 사진은 AI 생성 예시 이미지, 가격·연락처는 예시입니다.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기" aria-hidden="true">
+  <div class="lb-inner">
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="닫기"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+    <div class="lb-frame"><img id="lbImg" src="images/dol-baby.jpg" alt=""></div>
+    <div class="lb-bar">
+      <div class="lb-caption"><b id="lbTitle"></b><span id="lbMeta"></span></div>
+      <div class="lb-controls">
+        <button class="lb-btn" id="lbPrev" type="button" aria-label="이전 사진"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M17 7H1M7 1 1 7l6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <span class="lb-count" id="lbCount">1 / 5</span>
+        <button class="lb-btn" id="lbNext" type="button" aria-label="다음 사진"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M1 7h16M11 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
