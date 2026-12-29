@@ -10,7 +10,7 @@
       'notice': '디지털 상품 · 결제 후 마이페이지에서 바로 다운로드 · 실물 교재는 배송되지 않습니다',
       'nav.shop': '모든 상품', 'nav.cats': '카테고리', 'nav.guide': '운영 가이드',
       'hero.eyebrow': '유아 영어 홈스쿨 · 출력용 PDF',
-      'hero.h1': '엄마는 편하게,<br><em>아이는 즐겁게.</em>',
+      'hero.h1': '엄마는 편하게,<br><em>아이는 즐겁게.</em><span class="hero-dots" id="heroDots" aria-hidden="true"><i></i><i></i><i></i></span>',
       'hero.lead': '출력해서 바로 쓰는 유아 영어 워크시트. 알파벳부터 파닉스까지 60일 홈스쿨 과정을, 집에서 그대로 따라 합니다.',
       'hero.c1': '현직 유아 영어 강사가 직접 제작',
       'hero.c2': '출력용 PDF · 약 180쪽 · 60일 과정',
@@ -63,7 +63,7 @@
       'notice': 'Digital download · Grab your file in My Page right after payment · No physical books are shipped',
       'nav.shop': 'All products', 'nav.cats': 'Categories', 'nav.guide': 'Operations guide',
       'hero.eyebrow': 'English home-school worksheets · Print-at-home PDF',
-      'hero.h1': 'Easy for mom,<br><em>fun for little ones.</em>',
+      'hero.h1': 'Easy for mom,<br><em>fun for little ones.</em><span class="hero-dots" id="heroDots" aria-hidden="true"><i></i><i></i><i></i></span>',
       'hero.lead': 'Print-and-go English worksheets for young learners. Follow a 60-day home-school phonics course from the alphabet, right at home.',
       'hero.c1': 'Made by a working early-years English teacher',
       'hero.c2': 'Print-at-home PDF · about 180 pages · 60-day course',
@@ -134,6 +134,7 @@
     var sq = new URLSearchParams(location.search);
     if (sq.get('lang') === 'en' || sq.get('lang') === 'ko') state.lang = sq.get('lang');
     if (sq.get('ccy') === 'USD' || sq.get('ccy') === 'KRW') state.ccy = sq.get('ccy');
+    else if (sq.get('lang')) state.ccy = state.lang === 'en' ? 'USD' : 'KRW';
     if (sq.get('cat')) state.filter = sq.get('cat');
   } catch (e) {}
   function save() {
@@ -381,7 +382,7 @@
     if (langBtn) {
       state.lang = langBtn.getAttribute('data-set-lang');
       state.ccy = state.lang === 'en' ? 'USD' : 'KRW';
-      save(); applyStatic(); renderCats(); renderChips(); renderProducts(); updateCartUI();
+      save(); applyStatic(); renderCats(); renderChips(); renderProducts(); updateCartUI(); initHeroDots();
       var cm = document.getElementById('cartMsg'); if (cm) cm.textContent = '';
       return;
     }
@@ -406,6 +407,93 @@
   var sortSel = document.getElementById('sortSel');
   if (sortSel) sortSel.addEventListener('change', function () { state.sort = sortSel.value; renderProducts(); });
 
+  /* ── 히어로 3색 닷츠 (로고 구름 속 점 색: 핑크·옐로·스카이) ──
+     로드 시 히어로 가운데에서 모여들어 제목 끝에 앉고, 잔잔히 떠다니며 포인터에 살짝 밀린다. */
+  var HD = { raf: 0, hero: null, cluster: null, dots: [], st: [], anchors: [], S: null, t: 0, launched: false, launchAt: 0, mx: null, my: null, bound: false };
+
+  function hdMeasure() {
+    var hero = HD.hero, cluster = HD.cluster, S = HD.S;
+    if (!hero || !cluster || !S) return;
+    var hr = hero.getBoundingClientRect();
+    var prev = cluster.style.transform;
+    cluster.style.transform = 'none';
+    var cr = cluster.getBoundingClientRect();
+    cluster.style.transform = prev;
+    var cx = hr.width * 0.5, cy = hr.height * 0.46;
+    var ccx = cr.left - hr.left + cr.width / 2, ccy = cr.top - hr.top + cr.height / 2;
+    HD.anchors = HD.dots.map(function (el) {
+      var r = el.getBoundingClientRect();
+      return { x: r.left - hr.left + r.width / 2, y: r.top - hr.top + r.height / 2 };
+    });
+    if (!HD.launched) { S.dx = cx - ccx; S.dy = cy - ccy; S.sc = 2.0; S.vx = S.vy = S.vsc = 0; }
+    cluster.classList.add('on');
+  }
+
+  function hdFrame() {
+    var S = HD.S, dots = HD.dots, st = HD.st;
+    if (!S || !dots.length) return;
+    var now = performance.now();
+    if (!HD.launched && now >= HD.launchAt) HD.launched = true;
+    if (HD.launched) {
+      S.vx = (S.vx + (0 - S.dx) * 0.07) * 0.78; S.dx += S.vx;
+      S.vy = (S.vy + (0 - S.dy) * 0.07) * 0.78; S.dy += S.vy;
+      S.vsc = (S.vsc + (1 - S.sc) * 0.075) * 0.78; S.sc += S.vsc;
+      if (Math.abs(S.dx) < 0.02 && Math.abs(S.dy) < 0.02 && Math.abs(S.vx) < 0.03 && Math.abs(S.vy) < 0.03 && Math.abs(S.sc - 1) < 0.002) { S.dx = 0; S.dy = 0; S.sc = 1; S.vx = S.vy = S.vsc = 0; }
+    }
+    HD.cluster.style.transform = 'translate3d(' + S.dx.toFixed(2) + 'px,' + S.dy.toFixed(2) + 'px,0) scale(' + S.sc.toFixed(3) + ')';
+    HD.t += 16;
+    for (var i = 0; i < dots.length; i++) {
+      var a = HD.anchors[i] || { x: 0, y: 0 };
+      var tx = Math.sin(HD.t * 0.0011 + i * 1.9) * 2.2, ty = Math.cos(HD.t * 0.0009 + i * 2.3) * 2.2;
+      if (HD.mx !== null) {
+        var vx = a.x - HD.mx, vy = a.y - HD.my, d = Math.sqrt(vx * vx + vy * vy) || 1;
+        if (d < 300) { var f = (1 - d / 300) * 16; tx += vx / d * f; ty += vy / d * f; }
+      }
+      var s = st[i];
+      s.vx = (s.vx + (tx - s.x) * 0.14) * 0.78; s.x += s.vx;
+      s.vy = (s.vy + (ty - s.y) * 0.14) * 0.78; s.y += s.vy;
+      dots[i].style.transform = 'translate3d(' + s.x.toFixed(2) + 'px,' + s.y.toFixed(2) + 'px,0)';
+    }
+    HD.raf = requestAnimationFrame(hdFrame);
+  }
+
+  function initHeroDots() {
+    if (HD.raf) { cancelAnimationFrame(HD.raf); HD.raf = 0; }
+    HD.hero = document.querySelector('.hero');
+    HD.cluster = document.getElementById('heroDots');
+    HD.mx = null; HD.my = null;
+    if (!HD.hero || !HD.cluster) return;
+    HD.dots = Array.prototype.slice.call(HD.cluster.querySelectorAll('i'));
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { HD.cluster.classList.add('on'); return; }
+    HD.st = HD.dots.map(function () { return { x: 0, y: 0, vx: 0, vy: 0 }; });
+    HD.S = { dx: 0, dy: 0, sc: 1, vx: 0, vy: 0, vsc: 0 };
+    HD.t = 0; HD.launched = false; HD.launchAt = performance.now() + 650;
+    if (!HD.bound) {
+      HD.bound = true;
+      document.addEventListener('pointermove', function (e) {
+        if (!HD.hero) return;
+        var r = HD.hero.getBoundingClientRect();
+        if (e.clientY < r.top - 100 || e.clientY > r.bottom + 60) { HD.mx = null; HD.my = null; return; }
+        HD.mx = e.clientX - r.left; HD.my = e.clientY - r.top;
+      }, { passive: true });
+      document.addEventListener('touchmove', function (e) {
+        if (!HD.hero || !e.touches || !e.touches.length) return;
+        var r = HD.hero.getBoundingClientRect();
+        HD.mx = e.touches[0].clientX - r.left; HD.my = e.touches[0].clientY - r.top;
+      }, { passive: true });
+      document.addEventListener('touchend', function () { HD.mx = null; HD.my = null; }, { passive: true });
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) { if (HD.raf) { cancelAnimationFrame(HD.raf); HD.raf = 0; } }
+        else if (!HD.raf && HD.dots.length && HD.S) { HD.raf = requestAnimationFrame(hdFrame); }
+      });
+      window.addEventListener('resize', function () { if (HD.S && !HD.launched) hdMeasure(); });
+    }
+    hdMeasure();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (!HD.launched) hdMeasure(); });
+    HD.raf = requestAnimationFrame(hdFrame);
+  }
+
   /* ── 스크롤 등장 ── */
   function initReveal() {
     var els = document.querySelectorAll('[data-reveal]');
@@ -418,5 +506,5 @@
 
   /* ── 부팅 ── */
   if (state.lang === 'en' && !/lang=/.test(location.search)) { /* 저장된 언어 유지 */ }
-  applyStatic(); renderCats(); renderChips(); renderProducts(); updateCartUI(); initReveal();
+  applyStatic(); renderCats(); renderChips(); renderProducts(); updateCartUI(); initHeroDots(); initReveal();
 })();
