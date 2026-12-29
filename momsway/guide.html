@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>운영 교육 가이드 | mom's way</title>
+<meta name="description" content="mom's way 운영 교육 가이드 미리보기 — 카테고리 5개 이름표, 새 상품 등록 7단계, 한/영 노출 확인표, 주문·PDF 다운로드 테스트 체크리스트.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Jua-Regular.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/guide.css">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">본문으로 건너뛰기</a>
+
+<div class="noticebar">
+  <div class="wrap"><span class="nb-dot" aria-hidden="true"></span><span data-i18n="notice">디지털 상품 · 결제 후 마이페이지에서 바로 다운로드 · 실물 교재는 배송되지 않습니다</span></div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="mom's way"><img src="images/logo.png" alt="mom's way — print. practice. perceive"></a>
+    <nav class="main-nav" aria-label="주요 메뉴">
+      <a href="shop.html" data-i18n="nav.shop">모든 상품</a>
+      <a href="index.html#categories" data-i18n="nav.cats">카테고리</a>
+      <a href="guide.html" aria-current="page" data-i18n="nav.guide">운영 가이드</a>
+    </nav>
+    <div class="header-tools">
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" class="seg-btn" data-set-lang="ko" aria-pressed="true">한국어</button>
+        <button type="button" class="seg-btn" data-set-lang="en" aria-pressed="false">English</button>
+      </div>
+      <div class="seg seg-ccy" role="group" aria-label="Currency">
+        <button type="button" class="seg-btn" data-set-ccy="KRW" aria-pressed="true">₩ KRW</button>
+        <button type="button" class="seg-btn" data-set-ccy="USD" aria-pressed="false">$ USD</button>
+      </div>
+      <button type="button" class="icon-btn" id="cartOpen" aria-label="장바구니 열기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1.5 1.5 0 0 1-1.5 1.4H7.7a1.5 1.5 0 0 1-1.5-1.4L5 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuOpen" aria-label="메뉴 열기" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="guide">
+  <!-- 헤드 -->
+  <section class="g-head">
+    <div class="wrap">
+      <p class="eyebrow"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="g.eyebrow">운영 교육 가이드 · 미리보기</span></p>
+      <h1 data-i18n-html="g.h1">직접 운영하실 수 있게,<br>순서만 정리했습니다.</h1>
+      <p class="hero-lead" data-i18n="g.lead">상품 등록·번역·카테고리 연결·PC/모바일 확인·주문 확인 — 아임웹 관리자에서 자주 쓰는 메뉴만 순서대로 담았습니다. 작업이 끝나면 실제 화면을 캡처해 이 가이드에 그대로 채워 드립니다.</p>
+      <div class="g-toc">
+        <a href="#g1"><b>1</b><span data-i18n="g.toc1">카테고리 이름표</span></a>
+        <a href="#g2"><b>2</b><span data-i18n="g.toc2">새 상품 등록 7단계</span></a>
+        <a href="#g3"><b>3</b><span data-i18n="g.toc3">한/영 노출 확인표</span></a>
+        <a href="#g4"><b>4</b><span data-i18n="g.toc4">주문·다운로드 테스트</span></a>
+        <a href="#g5"><b>5</b><span data-i18n="g.toc5">자주 막히는 곳</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1 카테고리 이름표 -->
+  <section class="g-sec" id="g1">
+    <div class="wrap">
+      <div class="g-sec-head" data-reveal>
+        <span class="g-no">1</span>
+        <div>
+          <h2 data-i18n="g1.title">카테고리 5개 이름표 (한국어 · English)</h2>
+          <p data-i18n="g1.sub">두 언어 사이트가 같은 순서, 같은 5개 항목을 그대로 씁니다. 이름은 [쇼핑 &gt; 상품 &gt; 카테고리 관리]에서 언어별로 각각 입력합니다.</p>
+        </div>
+      </div>
+      <div class="g-table-wrap" data-reveal>
+        <table class="g-table">
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="g1.th1">순서</th>
+              <th scope="col" data-i18n="g1.th2">한국어 카테고리</th>
+              <th scope="col" data-i18n="g1.th3">English category</th>
+              <th scope="col" data-i18n="g1.th4">담기는 상품</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="g-num">01</td><td><b>알파벳·파닉스</b></td><td>Alphabet &amp; Phonics</td><td data-i18n="g1.c1">알파벳 쓰기, 기본 파닉스 소리</td></tr>
+            <tr><td class="g-num">02</td><td><b>사이트워드</b></td><td>Sight Words</td><td data-i18n="g1.c2">자주 쓰는 단어 카드, 문장 만들기</td></tr>
+            <tr><td class="g-num">03</td><td><b>어휘</b></td><td>Vocabulary</td><td data-i18n="g1.c3">집·동물·색깔 등 생활 주제 단어</td></tr>
+            <tr><td class="g-num">04</td><td><b>색칠·활동</b></td><td>Coloring &amp; Activity</td><td data-i18n="g1.c4">색칠·미로·찾기 활동지</td></tr>
+            <tr><td class="g-num">05</td><td><b>세트</b></td><td>Bundles</td><td data-i18n="g1.c5">단계별 합본 세트</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="g-tip" data-reveal>
+        <span class="g-tip-tag" data-i18n="g1.tipTag">아임웹 경로</span>
+        <span data-i18n="g1.tip">쇼핑 &gt; 상품 &gt; 카테고리 관리 → 카테고리 클릭 → 언어별 카테고리명 입력 → 저장. 상단 메뉴에는 다국어 위젯을 두어 한국어 ↔ English를 바로 바꿀 수 있게 합니다.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 새 상품 등록 7단계 -->
+  <section class="g-sec" id="g2">
+    <div class="wrap">
+      <div class="g-sec-head" data-reveal>
+        <span class="g-no">2</span>
+        <div>
+          <h2 data-i18n="g2.title">새 상품 등록 7단계 (디지털 상품)</h2>
+          <p data-i18n="g2.sub">PDF 워크시트를 한국어몰과 English 몰에 함께 올리는 순서입니다. 한 번 올려 두고 언어별 칸만 채우면 두 사이트에 같이 노출됩니다.</p>
+        </div>
+      </div>
+      <ol class="g-steps">
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><h3 data-i18n="g2.s1t">디지털 상품으로 추가</h3><p data-i18n="g2.s1d">[쇼핑 &gt; 상품] 오른쪽 위 [상품 등록 – 디지털 상품] → [디지털상품 등록하기]를 누릅니다. 실물 배송 상품이 아니므로 일반 상품이 아닌 디지털 상품으로 등록합니다.</p></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><h3 data-i18n="g2.s2t">기본 정보 입력</h3><p data-i18n="g2.s2d">상품명·요약 설명·대표 이미지를 넣고, 카테고리 5개 중 하나를 체크합니다.</p></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><h3 data-i18n="g2.s3t">PDF 파일 올리기</h3><p data-i18n="g2.s3d">파일을 끌어다 놓거나 선택해 업로드합니다. 파일이 여러 개면 ZIP 하나로 묶어 올립니다.</p></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><h3 data-i18n="g2.s4t">다운로드 한도 설정</h3><p data-i18n="g2.s4d">판매방식 설정의 [다운로드 한도 설정]에서 기간(최대 180일)과 횟수(최대 10,000회)를 정합니다. 비워 두면 무제한이고, 한도를 다 쓰면 고객이 다시 구매할 수 있습니다.</p></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><h3 data-i18n="g2.s5t">언어별 정보 입력</h3><p data-i18n="g2.s5d">상품명·요약·상세 설명·가격·옵션의 English 입력칸을 채웁니다. 비워 두면 English 몰에서 한국어가 그대로 보입니다.</p></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><h3 data-i18n="g2.s6t">전시 설정 — 노출할 사이트 선택</h3><p data-i18n="g2.s6d">[전시 설정]에서 이 상품을 보여 줄 사이트(한국어 / English)를 고릅니다. 두 사이트 모두에 노출하려면 둘 다 선택합니다.</p></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><h3 data-i18n="g2.s7t">저장 후 PC·모바일에서 확인</h3><p data-i18n="g2.s7d">저장 → 사이트 미리보기에서 카테고리 위치, 상품명, 가격(₩ / $), 다운로드 버튼까지 확인합니다.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3 한/영 노출 확인표 -->
+  <section class="g-sec" id="g3">
+    <div class="wrap">
+      <div class="g-sec-head" data-reveal>
+        <span class="g-no">3</span>
+        <div>
+          <h2 data-i18n="g3.title">한/영 노출 확인표</h2>
+          <p data-i18n="g3.sub">상품을 올린 뒤 아래 6가지만 짝지어 보면 두 사이트가 같은 구조로 맞습니다.</p>
+        </div>
+      </div>
+      <ul class="g-check-grid">
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><b data-i18n="g3.a1">카테고리 5개</b><span data-i18n="g3.a1d">두 사이트에 같은 순서로 노출되는지</span></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><b data-i18n="g3.a2">상품명·요약</b><span data-i18n="g3.a2d">언어별 입력칸에 각각 저장됐는지</span></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><b data-i18n="g3.a3">옵션</b><span data-i18n="g3.a3d">옵션명·옵션값도 언어별로 들어갔는지</span></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><b data-i18n="g3.a4">가격·통화</b><span data-i18n="g3.a4d">한국어몰 KRW, English 몰 USD ([설정 &gt; 언어·지역·통화])</span></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><b data-i18n="g3.a5">사업자정보</b><span data-i18n="g3.a5d">푸터는 언어 사이트마다 따로 — 한 언어에 한 번만</span></div></li>
+        <li data-reveal><span class="g-chk" aria-hidden="true"></span><div><b data-i18n="g3.a6">언어 위젯</b><span data-i18n="g3.a6d">상단 메뉴의 다국어 위젯으로 바로 전환되는지</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 주문·PDF 다운로드 테스트 -->
+  <section class="g-sec" id="g4">
+    <div class="wrap">
+      <div class="g-sec-head" data-reveal>
+        <span class="g-no">4</span>
+        <div>
+          <h2 data-i18n="g4.title">주문·PDF 다운로드 테스트 체크리스트</h2>
+          <p data-i18n="g4.sub">결제부터 파일 열림까지, 두 언어 몰에서 같은 순서로 한 번씩 해 봅니다.</p>
+        </div>
+      </div>
+      <ol class="g-test">
+        <li data-reveal><span class="g-tick" aria-hidden="true">1</span><span data-i18n="g4.c1">한국어몰 — 테스트 상품을 카드로 결제 → 마이페이지 › 주문내역에 [다운로드] 버튼이 보이는지</span></li>
+        <li data-reveal><span class="g-tick" aria-hidden="true">2</span><span data-i18n="g4.c2">English 몰 — USD·PayPal(또는 해외 결제) 테스트 결제 → 같은 자리에 다운로드 버튼이 보이는지</span></li>
+        <li data-reveal><span class="g-tick" aria-hidden="true">3</span><span data-i18n="g4.c3">다운로드한 PDF가 열리고, 페이지 수와 파일이 맞는지</span></li>
+        <li data-reveal><span class="g-tick" aria-hidden="true">4</span><span data-i18n="g4.c4">다운로드 기간·횟수 안내가 설정한 값과 같은지</span></li>
+        <li data-reveal><span class="g-tick" aria-hidden="true">5</span><span data-i18n="g4.c5">주문 상태가 ‘상품준비중 → 구매확정’으로 넘어가는지 (디지털 상품은 배송 단계가 없습니다)</span></li>
+        <li data-reveal><span class="g-tick" aria-hidden="true">6</span><span data-i18n="g4.c6">무통장 입금 주문은 입금확인 처리 뒤 다운로드가 열리는지</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5 자주 막히는 곳 -->
+  <section class="g-sec g-faq" id="g5">
+    <div class="wrap">
+      <div class="g-sec-head" data-reveal>
+        <span class="g-no">5</span>
+        <div>
+          <h2 data-i18n="g5.title">자주 막히는 곳 5</h2>
+          <p data-i18n="g5.sub">운영하다 바로 만나는 질문만 모았습니다.</p>
+        </div>
+      </div>
+      <div class="g-qa" data-reveal>
+        <div class="g-q"><h3 data-i18n="g5.q1">English 사이트에 한국어 상품명이 그대로 보여요.</h3><p data-i18n="g5.a1">상품 편집 &gt; 언어별 상품명·요약·상세 입력칸이 비어 있으면 한국어가 그대로 나옵니다. English 칸을 채우고 저장하세요.</p></div>
+        <div class="g-q"><h3 data-i18n="g5.q2">통화를 달러로 바꾸고 싶어요.</h3><p data-i18n="g5.a2">관리자 왼쪽 위 사이트 이름에서 English 사이트로 전환 → [설정 &gt; 언어·지역·통화]에서 통화 단위를 USD로 바꿉니다. 언어 사이트 하나에는 통화 하나입니다.</p></div>
+        <div class="g-q"><h3 data-i18n="g5.q3">결제수단은 무엇을 쓸 수 있나요?</h3><p data-i18n="g5.a3">원화(KRW) 사이트는 국내 PG(이니시스·토스페이먼츠 등), 달러(USD) 사이트는 PayPal·페이버스·엑심베이 같은 해외 결제만 연동됩니다. PayPal은 한국인끼리 거래가 되지 않습니다.</p></div>
+        <div class="g-q"><h3 data-i18n="g5.q4">다운로드 기간·횟수는 어디서 바꾸나요?</h3><p data-i18n="g5.a4">[쇼핑 &gt; 상품]에서 디지털 상품을 클릭 → 판매방식 설정 &gt; 다운로드 한도 설정. 비워 두면 무제한입니다.</p></div>
+        <div class="g-q"><h3 data-i18n="g5.q5">푸터 사업자정보가 두 번 보여요.</h3><p data-i18n="g5.a5">푸터는 언어 사이트마다 따로 편집합니다. 한 사이트에는 그 언어의 사업자정보만 남기고, 반대 언어 블록은 지웁니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 드리는 것 -->
+  <section class="g-sec g-deliver">
+    <div class="wrap">
+      <div class="g-deliver-box" data-reveal>
+        <h2 data-i18n="g.deliverTitle">작업이 끝나면 함께 드리는 것</h2>
+        <ul>
+          <li><span class="g-chk" aria-hidden="true"></span><span data-i18n="g.d1">운영 가이드 PDF — 실제 관리자 화면 캡처를 넣어 완성</span></li>
+          <li><span class="g-chk" aria-hidden="true"></span><span data-i18n="g.d2">카테고리 5개 이름표 (한/영) — 그대로 복사해 쓰는 표</span></li>
+          <li><span class="g-chk" aria-hidden="true"></span><span data-i18n="g.d3">화면 공유 교육 1회 (30분) — 상품 하나를 함께 올려 보기</span></li>
+          <li><span class="g-chk" aria-hidden="true"></span><span data-i18n="g.d4">완료 후 2주 무상 수정 지원 — 설정 오류·누락 항목 확인</span></li>
+        </ul>
+        <p class="g-disc" data-i18n="g.disc">이 페이지는 가이드 미리보기입니다. 실제 아임웹 관리자 메뉴 이름·위치는 버전에 따라 조금 다를 수 있고, 작업 시점의 실제 화면 기준으로 다시 정리해 드립니다.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="mom's way">
+        <p class="footer-tag" data-i18n="footer.tag">엄마는 편하게, 아이는 즐겁게.</p>
+        <div class="footer-sns"><span>Instagram @momswayprint</span><span>YouTube @momswayprint</span></div>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="footer.h1">쇼핑몰</p>
+        <nav class="footer-links" aria-label="쇼핑몰 메뉴">
+          <a href="shop.html" data-i18n="nav.shop">모든 상품</a>
+          <a href="index.html#categories" data-i18n="nav.cats">카테고리</a>
+          <a href="guide.html" data-i18n="nav.guide">운영 가이드</a>
+        </nav>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="footer.h2">사업자정보</p>
+        <dl class="biz" data-lang-block="ko">
+          <dt>상호명</dt><dd>momsway</dd><dt>대표자</dt><dd>황도연</dd>
+          <dt>사업자등록번호</dt><dd>348-17-02757</dd><dt>통신판매업신고번호</dt><dd>제2026-서울양천-0293호</dd>
+          <dt>사업장주소</dt><dd>서울 양천구 목동서로 397 (신정동, 대림아크로빌) 1106호</dd>
+          <dt>연락처</dt><dd>010-6536-1968</dd><dt>대표자 이메일</dt><dd>momsway.print@gmail.com</dd>
+          <dt>호스팅 제공자</dt><dd>(주)아임웹</dd>
+        </dl>
+        <dl class="biz" data-lang-block="en" hidden>
+          <dt>Business name</dt><dd>momsway</dd><dt>Representative</dt><dd>Do Yon Hwang</dd>
+          <dt>Business registration no.</dt><dd>348-17-02757</dd><dt>Mail-order sales report no.</dt><dd>2026-서울양천-0293호</dd>
+          <dt>Address</dt><dd>1106, Daelim Acrovill, 397 Mokdongseo-ro, Yangcheon-gu, Seoul, Republic of Korea</dd>
+          <dt>Phone</dt><dd>+82 10-6536-1968</dd><dt>Email</dt><dd>momsway.print@gmail.com</dd>
+          <dt>Hosting</dt><dd>Imweb Co., Ltd.</dd>
+        </dl>
+        <p class="fine" style="text-align:left;margin-top:10px" data-i18n="footer.note">현재 언어에 맞는 사업자정보만 표시됩니다 — 한국어몰·English 몰 각각 한 번씩 (예시 배치).</p>
+      </div>
+    </div>
+    <div class="hr-line"></div>
+    <div class="footer-bottom">
+      <span>© 2026 mom's way. All rights reserved.</span>
+      <span class="demo-note" data-i18n="footer.demo">아임웹 리뉴얼 구조 시안 · 실제 판매 사이트가 아닙니다</span>
+    </div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="장바구니">
+  <div class="drawer-head"><h3 data-i18n="cart.title">장바구니</h3><button type="button" class="drawer-close" id="cartClose" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <ul class="cart-list" id="cartList"></ul>
+  <div class="drawer-foot">
+    <div class="cart-total"><span data-i18n="cart.total">합계</span><strong id="cartTotal">0원</strong></div>
+    <button type="button" class="btn btn-primary btn-block" id="checkoutBtn" data-i18n="cart.checkout">결제하기</button>
+    <p class="cart-msg" id="cartMsg" role="status"></p>
+    <p class="fine" data-i18n="cart.note">시안 화면입니다 — 실제 결제는 진행되지 않습니다.</p>
+  </div>
+</aside>
+<aside class="drawer drawer-menu" id="menuDrawer" aria-hidden="true" aria-label="메뉴">
+  <div class="drawer-head"><h3 data-i18n="menu.title">메뉴</h3><button type="button" class="drawer-close" id="menuClose" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="menu-body">
+    <a class="m-link" href="shop.html" data-i18n="nav.shop">모든 상품</a>
+    <a class="m-link" href="index.html#categories" data-i18n="nav.cats">카테고리</a>
+    <a class="m-link" href="guide.html" data-i18n="nav.guide">운영 가이드</a>
+    <div class="m-group"><p class="m-label">Language</p><div class="seg" role="group" aria-label="Language"><button type="button" class="seg-btn" data-set-lang="ko" aria-pressed="true">한국어</button><button type="button" class="seg-btn" data-set-lang="en" aria-pressed="false">English</button></div></div>
+    <div class="m-group"><p class="m-label">Currency</p><div class="seg" role="group" aria-label="Currency"><button type="button" class="seg-btn" data-set-ccy="KRW" aria-pressed="true">₩ KRW</button><button type="button" class="seg-btn" data-set-ccy="USD" aria-pressed="false">$ USD</button></div></div>
+  </div>
+</aside>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/guide-i18n.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

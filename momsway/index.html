@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mom's way | 유아 영어 홈스쿨 프린터블 워크시트</title>
+<meta name="description" content="출력해서 바로 쓰는 유아 영어 워크시트. 알파벳부터 파닉스까지 60일 홈스쿨 과정. 한국어·English 같은 구조의 아임웹 글로벌 몰.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Jua-Regular.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">본문으로 건너뛰기</a>
+
+<!-- 공지 바 -->
+<div class="noticebar">
+  <div class="wrap"><span class="nb-dot" aria-hidden="true"></span><span data-i18n="notice">디지털 상품 · 결제 후 마이페이지에서 바로 다운로드 · 실물 교재는 배송되지 않습니다</span></div>
+</div>
+
+<!-- 헤더 -->
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="mom's way"><img src="images/logo.png" alt="mom's way — print. practice. perceive"></a>
+    <nav class="main-nav" aria-label="주요 메뉴">
+      <a href="shop.html" data-i18n="nav.shop">모든 상품</a>
+      <a href="index.html#categories" data-i18n="nav.cats">카테고리</a>
+      <a href="guide.html" data-i18n="nav.guide">운영 가이드</a>
+    </nav>
+    <div class="header-tools">
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" class="seg-btn" data-set-lang="ko" aria-pressed="true">한국어</button>
+        <button type="button" class="seg-btn" data-set-lang="en" aria-pressed="false">English</button>
+      </div>
+      <div class="seg seg-ccy" role="group" aria-label="Currency">
+        <button type="button" class="seg-btn" data-set-ccy="KRW" aria-pressed="true">₩ KRW</button>
+        <button type="button" class="seg-btn" data-set-ccy="USD" aria-pressed="false">$ USD</button>
+      </div>
+      <button type="button" class="icon-btn" id="cartOpen" aria-label="장바구니 열기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1.5 1.5 0 0 1-1.5 1.4H7.7a1.5 1.5 0 0 1-1.5-1.4L5 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuOpen" aria-label="메뉴 열기" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 히어로 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="hero.eyebrow">유아 영어 홈스쿨 · 출력용 PDF</span></p>
+        <h1 data-i18n-html="hero.h1">엄마는 편하게,<br><em>아이는 즐겁게.</em></h1>
+        <p class="hero-lead" data-i18n="hero.lead">출력해서 바로 쓰는 유아 영어 워크시트. 알파벳부터 파닉스까지 60일 홈스쿨 과정을, 집에서 그대로 따라 합니다.</p>
+        <ul class="hero-checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8275F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="hero.c1">현직 유아 영어 강사가 직접 제작</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8275F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="hero.c2">출력용 PDF · 약 180쪽 · 60일 과정</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8275F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="hero.c3">카테고리 5개 · 한국어·English 같은 구조</span></li>
+        </ul>
+        <div class="hero-cta">
+          <button type="button" class="btn btn-primary" data-add="phonics1"><span data-i18n="hero.cta1">알파벳·파닉스 1단계 담기</span>&nbsp;· <span data-price="12900">12,900원</span></button>
+          <a class="btn btn-line" href="#categories"><span data-i18n="hero.cta2">카테고리 보기</span><span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <article class="hero-card" aria-label="대표 상품">
+        <div class="hero-card-media">
+          <img src="images/product-phonics-1.webp" alt="알파벳·기본파닉스 1단계 출력용 PDF 표지" width="900" height="900">
+          <div class="badges">
+            <span class="badge badge-pink" data-i18n="badge.pdf">출력용 PDF</span>
+            <span class="badge badge-paper" data-i18n="badge.real">실제 판매 상품</span>
+          </div>
+        </div>
+        <div class="hero-card-body">
+          <h2 data-i18n="hero.title">알파벳·기본파닉스(1단계) 프린터블</h2>
+          <p class="hero-card-meta" data-i18n="hero.meta">PDF · 약 180쪽 · 60일 홈스쿨</p>
+          <div class="price-row">
+            <p class="price" data-price="12900">12,900원</p>
+            <p class="price-note" data-i18n="hero.priceNote">결제 후 마이페이지에서 다운로드</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-block" data-add="phonics1"><span data-i18n="hero.add">장바구니 담기</span></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 카테고리 -->
+  <section class="sec" id="categories">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <h2 class="sec-title"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="sec.cats.title">5개 카테고리, 한국어·English 같은 이름</span></h2>
+          <p class="sec-sub" data-i18n="sec.cats.sub">카테고리를 만들고 순서를 정리했습니다. 두 언어 사이트가 같은 5개 항목을 그대로 씁니다.</p>
+        </div>
+        <a class="sec-link" href="shop.html"><span data-i18n="sec.cats.link">전체 상품 보기</span><span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <div class="cat-grid" id="catGrid" data-reveal></div>
+    </div>
+  </section>
+
+  <!-- 상품 그리드 -->
+  <section class="sec" id="products" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <h2 class="sec-title" data-i18n="sec.prod.title">전체 상품</h2>
+          <p class="sec-sub" data-i18n="sec.prod.sub">실제 판매 중인 상품 1종과, 구조를 보여드리기 위한 샘플 예시 8종입니다.</p>
+        </div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="카테고리 필터" data-reveal></div>
+      <div class="grid" id="productGrid"></div>
+      <p class="grid-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="sec.prod.note">샘플 상품은 카테고리·가격·통화 표시 구조를 보여드리기 위한 예시입니다. 실제 등록 상품은 ‘알파벳·기본파닉스(1단계) 프린터블’ 1종입니다.</span></p>
+    </div>
+  </section>
+
+  <!-- 다운로드 안내 -->
+  <section class="sec" id="delivery" style="padding-top:0">
+    <div class="wrap">
+      <div class="band" data-reveal>
+        <h2 class="sec-title" data-i18n="band.title">결제 후, 마이페이지에서 바로 내려받습니다</h2>
+        <p class="sec-sub" data-i18n="band.sub">한국어몰과 English 몰, 같은 주문·다운로드 구조입니다.</p>
+        <div class="band-grid">
+          <ol class="steps">
+            <li><span class="step-n">1</span><div><p class="step-t" data-i18n="band.s1t">장바구니 담기 → 결제</p><p class="step-d" data-i18n="band.s1d">카드 결제는 확인 즉시, 무통장 입금은 입금 확인 후 다운로드가 열립니다.</p></div></li>
+            <li><span class="step-n">2</span><div><p class="step-t" data-i18n="band.s2t">마이페이지 › 주문내역</p><p class="step-d" data-i18n="band.s2d">구매한 상품 옆의 다운로드 버튼을 누릅니다.</p></div></li>
+            <li><span class="step-n">3</span><div><p class="step-t" data-i18n="band.s3t">PDF 내려받아 출력</p><p class="step-d" data-i18n="band.s3d">다운로드 기간·횟수는 상품별로 설정합니다 (최대 180일 · 10,000회).</p></div></li>
+          </ol>
+          <div class="mock" aria-label="주문내역 화면 예시">
+            <div class="mock-head"><span data-i18n="mock.head">마이페이지 · 주문내역</span><span data-i18n="mock.status">결제 완료</span></div>
+            <div class="mock-row">
+              <div class="mock-thumb" aria-hidden="true">Aa</div>
+              <div>
+                <p class="mock-name" data-i18n="mock.name">알파벳·기본파닉스(1단계) 프린터블</p>
+                <p class="mock-sub" data-i18n="mock.sub">2026.12.30 주문 · PDF · 약 180쪽</p>
+              </div>
+            </div>
+            <div class="mock-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 11.5 12 16l4.5-4.5M5 20h14"/></svg><span data-i18n="mock.dl">PDF 다운로드</span></div>
+            <span class="mock-tag" data-i18n="mock.tag">화면 예시입니다</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 언어 전환 -->
+  <section class="sec" id="language" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <h2 class="sec-title"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="lang.title">언어를 바꿔도, 같은 몰</span></h2>
+          <p class="sec-sub" data-i18n="lang.sub">우측 상단에서 한국어 ↔ English, ₩ KRW ↔ $ USD를 바꿔 보세요. 같은 카테고리 5개, 같은 상품, 같은 옵션이 언어별로 이어집니다.</p>
+        </div>
+      </div>
+      <div class="swap" data-reveal>
+        <div class="swap-card">
+          <p class="swap-tag">한국어몰 <span class="flagtxt" data-i18n="lang.krNote">통화 KRW · 원화 표시</span></p>
+          <p class="swap-prod" data-i18n="lang.krProd">알파벳·기본파닉스(1단계) 프린터블</p>
+          <p class="swap-meta" data-i18n="lang.krMeta">PDF · 약 180쪽 · 60일 홈스쿨</p>
+          <p class="swap-price">12,900원</p>
+          <div class="swap-list" data-catlist="ko"></div>
+        </div>
+        <div class="swap-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
+        <div class="swap-card">
+          <p class="swap-tag">English store <span class="flagtxt" data-i18n="lang.enNote">통화 USD · 달러 표시</span></p>
+          <p class="swap-prod" data-i18n="lang.enProd">Alphabet &amp; Basic Phonics (Level 1) — Printable</p>
+          <p class="swap-meta" data-i18n="lang.enMeta">PDF · about 180 pages · 60-day course</p>
+          <p class="swap-price">$9.65</p>
+          <div class="swap-list" data-catlist="en"></div>
+        </div>
+      </div>
+      <p class="grid-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="lang.note">언어 사이트마다 통화는 하나 — 한국어몰은 KRW, English 몰은 USD로 설정합니다.</span></p>
+    </div>
+  </section>
+
+  <!-- 운영 가이드 티저 -->
+  <section class="sec" id="guide" style="padding-top:0">
+    <div class="wrap">
+      <div class="guide-teaser" data-reveal>
+        <div>
+          <h2 data-i18n="guide.teaser.title">운영 교육 가이드 미리보기</h2>
+          <p data-i18n="guide.teaser.p">상품 등록, 번역, 카테고리 연결, PC·모바일 확인, 주문 확인 — 직접 운영하실 때 자주 쓰는 순서만 추렸습니다.</p>
+          <a class="btn btn-dark" href="guide.html" style="margin-top:22px"><span data-i18n="guide.teaser.btn">가이드 미리보기</span><span class="arr" aria-hidden="true">→</span></a>
+        </div>
+        <ul class="guide-list">
+          <li><span class="num">1</span><div><b data-i18n="guide.list1b">카테고리 5개 이름표 (한/영)</b><span data-i18n="guide.list1s">같은 순서, 같은 이름으로 두 언어 사이트에 연결</span></div></li>
+          <li><span class="num">2</span><div><b data-i18n="guide.list2b">새 상품 등록 7단계</b><span data-i18n="guide.list2s">디지털 상품 파일·다운로드 한도 설정까지</span></div></li>
+          <li><span class="num">3</span><div><b data-i18n="guide.list3b">한/영 노출 확인표</b><span data-i18n="guide.list3s">카테고리·상품명·옵션·가격·사업자정보 체크</span></div></li>
+          <li><span class="num">4</span><div><b data-i18n="guide.list4b">주문·PDF 다운로드 테스트</b><span data-i18n="guide.list4s">결제 → 마이페이지 → 다운로드까지 한 번에</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 푸터 -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="mom's way">
+        <p class="footer-tag" data-i18n="footer.tag">엄마는 편하게, 아이는 즐겁게.</p>
+        <div class="footer-sns">
+          <span>Instagram @momswayprint</span>
+          <span>YouTube @momswayprint</span>
+        </div>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="footer.h1">쇼핑몰</p>
+        <nav class="footer-links" aria-label="쇼핑몰 메뉴">
+          <a href="shop.html" data-i18n="nav.shop">모든 상품</a>
+          <a href="index.html#categories" data-i18n="nav.cats">카테고리</a>
+          <a href="guide.html" data-i18n="nav.guide">운영 가이드</a>
+        </nav>
+      </div>
+      <div>
+        <p class="footer-h" data-i18n="footer.h2">사업자정보</p>
+        <!-- 한국어몰 푸터 (한국어 모드에서만 표시) -->
+        <dl class="biz" data-lang-block="ko">
+          <dt>상호명</dt><dd>momsway</dd>
+          <dt>대표자</dt><dd>황도연</dd>
+          <dt>사업자등록번호</dt><dd>348-17-02757</dd>
+          <dt>통신판매업신고번호</dt><dd>제2026-서울양천-0293호</dd>
+          <dt>사업장주소</dt><dd>서울 양천구 목동서로 397 (신정동, 대림아크로빌) 1106호</dd>
+          <dt>연락처</dt><dd>010-6536-1968</dd>
+          <dt>대표자 이메일</dt><dd>momsway.print@gmail.com</dd>
+          <dt>호스팅 제공자</dt><dd>(주)아임웹</dd>
+        </dl>
+        <!-- English store footer (English mode only) -->
+        <dl class="biz" data-lang-block="en" hidden>
+          <dt>Business name</dt><dd>momsway</dd>
+          <dt>Representative</dt><dd>Do Yon Hwang</dd>
+          <dt>Business registration no.</dt><dd>348-17-02757</dd>
+          <dt>Mail-order sales report no.</dt><dd>2026-서울양천-0293호</dd>
+          <dt>Address</dt><dd>1106, Daelim Acrovill, 397 Mokdongseo-ro, Yangcheon-gu, Seoul, Republic of Korea</dd>
+          <dt>Phone</dt><dd>+82 10-6536-1968</dd>
+          <dt>Email</dt><dd>momsway.print@gmail.com</dd>
+          <dt>Hosting</dt><dd>Imweb Co., Ltd.</dd>
+        </dl>
+        <p class="fine" style="text-align:left;margin-top:10px" data-i18n="footer.note">현재 언어에 맞는 사업자정보만 표시됩니다 — 한국어몰·English 몰 각각 한 번씩 (예시 배치).</p>
+      </div>
+    </div>
+    <div class="hr-line"></div>
+    <div class="footer-bottom">
+      <span>© 2026 mom's way. All rights reserved.</span>
+      <span class="demo-note" data-i18n="footer.demo">아임웹 리뉴얼 구조 시안 · 실제 판매 사이트가 아닙니다</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 오버레이 · 장바구니 드로어 · 모바일 메뉴 -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="장바구니">
+  <div class="drawer-head">
+    <h3 data-i18n="cart.title">장바구니</h3>
+    <button type="button" class="drawer-close" id="cartClose" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <ul class="cart-list" id="cartList"></ul>
+  <div class="drawer-foot">
+    <div class="cart-total"><span data-i18n="cart.total">합계</span><strong id="cartTotal">0원</strong></div>
+    <button type="button" class="btn btn-primary btn-block" id="checkoutBtn" data-i18n="cart.checkout">결제하기</button>
+    <p class="cart-msg" id="cartMsg" role="status"></p>
+    <p class="fine" data-i18n="cart.note">시안 화면입니다 — 실제 결제는 진행되지 않습니다.</p>
+  </div>
+</aside>
+<aside class="drawer drawer-menu" id="menuDrawer" aria-hidden="true" aria-label="메뉴">
+  <div class="drawer-head">
+    <h3 data-i18n="menu.title">메뉴</h3>
+    <button type="button" class="drawer-close" id="menuClose" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="menu-body">
+    <a class="m-link" href="shop.html" data-i18n="nav.shop">모든 상품</a>
+    <a class="m-link" href="index.html#categories" data-i18n="nav.cats">카테고리</a>
+    <a class="m-link" href="guide.html" data-i18n="nav.guide">운영 가이드</a>
+    <div class="m-group">
+      <p class="m-label">Language</p>
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" class="seg-btn" data-set-lang="ko" aria-pressed="true">한국어</button>
+        <button type="button" class="seg-btn" data-set-lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <div class="m-group">
+      <p class="m-label">Currency</p>
+      <div class="seg" role="group" aria-label="Currency">
+        <button type="button" class="seg-btn" data-set-ccy="KRW" aria-pressed="true">₩ KRW</button>
+        <button type="button" class="seg-btn" data-set-ccy="USD" aria-pressed="false">$ USD</button>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
