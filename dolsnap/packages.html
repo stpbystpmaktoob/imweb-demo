@@ -3,28 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>상품 구성 · 예약 문의 — 돌스냅</title>
+<title>상품 구성 · 예약 문의 — 돌스냅 DOLSNAP</title>
 <meta name="description" content="돌잔치·야외촬영·홈스냅 패키지 안내와 예약 확정 절차, 예약 문의. 돌스냅 스튜디오.">
-<meta property="og:title" content="상품 구성 · 예약 문의 — 돌스냅">
+<meta property="og:title" content="상품 구성 · 예약 문의 — 돌스냅 DOLSNAP">
 <meta property="og:description" content="돌잔치 · 야외촬영 · 홈스냅 패키지와 예약 안내.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/dol-table.jpg">
 <meta name="theme-color" content="#FBF8F2">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2322201C'/%3E%3Cpath d='9 22h14' stroke='%23FBF8F2' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='11.5 22a4.5 4.5 0 0 1 9 0' fill='none' stroke='%23FBF8F2' stroke-width='1.8'/%3E%3Cpath d='16 11.5v2.4M10.8 13.6l1.6 1.5M21.2 13.6l-1.6 1.5' stroke='%23FBF8F2' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
-<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23201E1A'/%3E%3Cpath d='M9 22h14' stroke='%23FBF8F2' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M11.5 22a4.5 4.5 0 0 1 9 0' fill='none' stroke='%23FBF8F2' stroke-width='1.8'/%3E%3Cpath d='M16 11.5v2.4M10.8 13.6l1.6 1.5M21.2 13.6l-1.6 1.5' stroke='%23FBF8F2' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__dsReady)document.documentElement.classList.remove('js')},2600);</script>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/GowunBatang-Bold.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Pretendard-Regular.woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
 
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="index.html" aria-label="돌스냅 홈">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 22h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M11.5 22a4.5 4.5 0 0 1 9 0" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 11.5v2.4M10.8 13.6l1.6 1.5M21.2 13.6l-1.6 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
       <span class="brand-name">돌스냅</span>
-      <span class="brand-sub">DOLSNAP STUDIO</span>
+      <span class="brand-latin">DOLSNAP</span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="index.html">HOME</a>
@@ -66,72 +67,80 @@
 </div>
 
 <main id="main">
-  <section class="page-head">
+  <section class="page-head" aria-label="상품 구성">
     <div class="wrap">
-      <p class="crumb"><a href="index.html">HOME</a><span>/</span>상품구성</p>
-      <h1>상품 구성</h1>
-      <p class="lead">촬영 종류와 시간에 따라 세 가지 라인업, 여섯 가지 패키지를 준비했습니다. 아래 금액은 시안 기준 예시 가격이며, 실제 상품과 가격은 상담 후 확정합니다.</p>
+      <p class="crumb reveal"><a href="index.html">HOME</a><span>/</span>상품구성</p>
+      <div class="ph-grid">
+        <h1 class="lines" style="--d:40"><span class="l"><span class="l-in">상품 구성</span></span></h1>
+        <div class="ph-side reveal" style="--d:160">
+          <p class="ph-en">Packages <i>— &amp; Reserve</i></p>
+          <p class="lead">촬영 종류와 시간에 따라 세 가지 라인업, 여섯 가지 패키지를 준비했습니다. 아래 금액은 시안 기준 예시 가격이며, 실제 상품과 가격은 상담 후 확정합니다.</p>
+        </div>
+      </div>
+      <nav class="subnav reveal" style="--d:200" aria-label="페이지 내 이동">
+        <a href="#price"><span>01</span>가격표</a>
+        <a href="#confirm"><span>02</span>예약확정</a>
+        <a href="#reserve"><span>03</span>예약문의</a>
+        <a href="#faq"><span>04</span>자주 묻는 질문</a>
+      </nav>
     </div>
   </section>
 
   <!-- ============ PRICE TABLE ============ -->
-  <section class="section section--tight" aria-label="촬영 패키지 가격표" style="padding-top:8px">
+  <section class="section section--tight" id="price" aria-label="촬영 패키지 가격표" style="padding-top:clamp(18px,2.2vw,28px)">
     <div class="wrap">
       <div class="price-wrap reveal">
         <table class="price">
           <caption class="sr-only">돌스냅 촬영 패키지 가격표 (시안 예시, VAT 별도)</caption>
-          <colgroup><col style="width:10%"><col style="width:23%"><col style="width:13%"><col style="width:13%"><col style="width:14%"><col></colgroup>
+          <colgroup><col style="width:26%"><col style="width:14%"><col style="width:13%"><col style="width:16%"><col></colgroup>
           <thead>
-            <tr><th scope="col">구분</th><th scope="col">패키지</th><th scope="col">촬영 시간</th><th scope="col">보정본</th><th scope="col">원본</th><th scope="col" class="r">금액 (VAT 별도)</th></tr>
+            <tr><th scope="col">패키지</th><th scope="col">촬영 시간</th><th scope="col">보정본</th><th scope="col">원본</th><th scope="col" class="r">금액 (VAT 별도)</th></tr>
           </thead>
           <tbody>
+            <tr class="grp"><th colspan="5" scope="colgroup"><span class="grp-no">01</span><span class="grp-name">돌잔치</span><span class="grp-en">1st Birthday</span></th></tr>
             <tr>
-              <td class="cat" data-label="구분">돌잔치</td>
               <td class="name" data-label="패키지">라이트</td>
               <td data-label="촬영 시간">60분</td>
               <td data-label="보정본">25컷</td>
               <td data-label="원본">전체 제공</td>
-              <td class="price" data-label="금액">350,000원</td>
+              <td class="price" data-label="금액"><span class="amt">350,000<small>원</small></span></td>
             </tr>
             <tr>
-              <td class="cat" data-label="구분">돌잔치</td>
               <td class="name" data-label="패키지">시그니처</td>
               <td data-label="촬영 시간">90분</td>
               <td data-label="보정본">40컷</td>
               <td data-label="원본">전체 제공</td>
-              <td class="price" data-label="금액">550,000원</td>
+              <td class="price" data-label="금액"><span class="amt">550,000<small>원</small></span></td>
             </tr>
+            <tr class="grp"><th colspan="5" scope="colgroup"><span class="grp-no">02</span><span class="grp-name">야외촬영</span><span class="grp-en">Outdoor Session</span></th></tr>
             <tr>
-              <td class="cat" data-label="구분">야외촬영</td>
               <td class="name" data-label="패키지">가족 스냅</td>
               <td data-label="촬영 시간">60분</td>
               <td data-label="보정본">25컷</td>
               <td data-label="원본">전체 제공</td>
-              <td class="price" data-label="금액">300,000원</td>
+              <td class="price" data-label="금액"><span class="amt">300,000<small>원</small></span></td>
             </tr>
             <tr>
-              <td class="cat" data-label="구분">야외촬영</td>
               <td class="name" data-label="패키지">골든아워</td>
               <td data-label="촬영 시간">90분</td>
               <td data-label="보정본">35컷</td>
               <td data-label="원본">전체 제공</td>
-              <td class="price" data-label="금액">450,000원</td>
+              <td class="price" data-label="금액"><span class="amt">450,000<small>원</small></span></td>
             </tr>
+            <tr class="grp"><th colspan="5" scope="colgroup"><span class="grp-no">03</span><span class="grp-name">홈스냅</span><span class="grp-en">Home Snap</span></th></tr>
             <tr>
-              <td class="cat" data-label="구분">홈스냅</td>
               <td class="name" data-label="패키지">뉴본</td>
               <td data-label="촬영 시간">60분</td>
               <td data-label="보정본">20컷</td>
               <td data-label="원본">전체 제공</td>
-              <td class="price" data-label="금액">280,000원</td>
+              <td class="price" data-label="금액"><span class="amt">280,000<small>원</small></span></td>
             </tr>
             <tr>
-              <td class="cat" data-label="구분">홈스냅</td>
               <td class="name" data-label="패키지">반나절</td>
               <td data-label="촬영 시간">90분</td>
               <td data-label="보정본">30컷</td>
               <td data-label="원본">전체 제공</td>
-              <td class="price" data-label="금액">380,000원</td>
+              <td class="price" data-label="금액"><span class="amt">380,000<small>원</small></span></td>
             </tr>
           </tbody>
         </table>
@@ -147,33 +156,33 @@
   </section>
 
   <!-- ============ CONFIRM ============ -->
-  <section class="section section--band" id="confirm" aria-labelledby="confirmTitle">
+  <section class="section section--stone" id="confirm" aria-labelledby="confirmTitle">
     <div class="wrap">
-      <div class="sec-head reveal">
+      <div class="sec-head">
         <div class="txt">
-          <p class="sec-label">예약확정 안내</p>
-          <h2 class="sec-title" id="confirmTitle">이렇게 예약이 확정됩니다</h2>
+          <p class="sec-mark reveal"><span class="sec-no">02</span><span class="sec-rule"></span><span>Confirm</span></p>
+          <h2 class="sec-title lines" id="confirmTitle"><span class="l"><span class="l-in">이렇게 예약이 확정됩니다</span></span></h2>
         </div>
-        <p class="sec-desc">계약금 입금 전까지는 일정이 잠정 상태로 유지됩니다. 아래 순서대로 진행됩니다.</p>
+        <p class="sec-desc reveal" style="--d:120">계약금 입금 전까지는 일정이 잠정 상태로 유지됩니다. 아래 순서대로 진행됩니다.</p>
       </div>
-      <ol class="confirm reveal" style="--d:60">
+      <ol class="steps reveal">
         <li class="step">
-          <span class="step-no">01</span>
+          <span class="step-no" aria-hidden="true">01</span>
           <h3>문의 접수</h3>
           <p>예약 폼·카카오톡·전화로 날짜·장소·촬영 종류를 알려주세요.</p>
         </li>
         <li class="step">
-          <span class="step-no">02</span>
+          <span class="step-no" aria-hidden="true">02</span>
           <h3>가능 시간 회신</h3>
           <p>영업일 1일 이내에 가능한 시간과 안내 사항을 보내드립니다.</p>
         </li>
         <li class="step">
-          <span class="step-no">03</span>
+          <span class="step-no" aria-hidden="true">03</span>
           <h3>계약금 입금</h3>
           <p>안내드린 계좌로 계약금 10만 원을 입금하시면 예약이 확정됩니다. (시안 예시)</p>
         </li>
         <li class="step">
-          <span class="step-no">04</span>
+          <span class="step-no" aria-hidden="true">04</span>
           <h3>확정 안내</h3>
           <p>확정 문자와 준비 안내를 보내드리고, 촬영 3일 전 다시 한번 알려드립니다.</p>
         </li>
@@ -185,12 +194,12 @@
   <!-- ============ RESERVE ============ -->
   <section class="section" id="reserve" aria-labelledby="reserveTitle">
     <div class="wrap">
-      <div class="sec-head reveal">
+      <div class="sec-head">
         <div class="txt">
-          <p class="sec-label">예약문의</p>
-          <h2 class="sec-title" id="reserveTitle">편한 방법으로 문의해 주세요</h2>
+          <p class="sec-mark reveal"><span class="sec-no">03</span><span class="sec-rule"></span><span>Reserve</span></p>
+          <h2 class="sec-title lines" id="reserveTitle"><span class="l"><span class="l-in">편한 방법으로 문의해 주세요</span></span></h2>
         </div>
-        <p class="sec-desc">날짜와 장소, 아이 나이를 함께 알려주시면 더 빠르게 안내드릴 수 있습니다.</p>
+        <p class="sec-desc reveal" style="--d:120">날짜와 장소, 아이 나이를 함께 알려주시면 더 빠르게 안내드릴 수 있습니다.</p>
       </div>
 
       <div class="reserve">
@@ -270,34 +279,34 @@
   </section>
 
   <!-- ============ FAQ ============ -->
-  <section class="section section--band" aria-labelledby="faqTitle">
+  <section class="section section--stone" id="faq" aria-labelledby="faqTitle">
     <div class="wrap">
-      <div class="sec-head reveal">
+      <div class="sec-head">
         <div class="txt">
-          <p class="sec-label">자주 묻는 질문</p>
-          <h2 class="sec-title" id="faqTitle">촬영 전에 궁금한 것들</h2>
+          <p class="sec-mark reveal"><span class="sec-no">04</span><span class="sec-rule"></span><span>FAQ</span></p>
+          <h2 class="sec-title lines" id="faqTitle"><span class="l"><span class="l-in">촬영 전에 궁금한 것들</span></span></h2>
         </div>
       </div>
       <div class="faq reveal">
         <details>
           <summary>돌잔치 촬영은 몇 명까지 가능한가요? <span class="ic" aria-hidden="true"></span></summary>
-          <div class="a">핵심 가족을 중심으로 진행하며 인원 제한은 두지 않습니다. 다만 원활한 촬영을 위해 자리 동선은 미리 안내드립니다.</div>
+          <div class="a"><div class="a-in">핵심 가족을 중심으로 진행하며 인원 제한은 두지 않습니다. 다만 원활한 촬영을 위해 자리 동선은 미리 안내드립니다.</div></div>
         </details>
         <details>
           <summary>촬영 시간은 얼마나 걸리나요? <span class="ic" aria-hidden="true"></span></summary>
-          <div class="a">패키지에 따라 60~90분입니다. 아이 컨디션에 따라 조금 길어질 수 있고, 서두르지 않고 진행합니다.</div>
+          <div class="a"><div class="a-in">패키지에 따라 60~90분입니다. 아이 컨디션에 따라 조금 길어질 수 있고, 서두르지 않고 진행합니다.</div></div>
         </details>
         <details>
           <summary>보정과 전달은 얼마나 걸리나요? <span class="ic" aria-hidden="true"></span></summary>
-          <div class="a">촬영 후 2~3주 안에 보정본과 원본을 온라인 앨범 링크로 전달드립니다.</div>
+          <div class="a"><div class="a-in">촬영 후 2~3주 안에 보정본과 원본을 온라인 앨범 링크로 전달드립니다.</div></div>
         </details>
         <details>
           <summary>원본도 받을 수 있나요? <span class="ic" aria-hidden="true"></span></summary>
-          <div class="a">네. 보정 전 원본 JPG를 전체 제공합니다. 원본은 보정본과 함께 링크로 받아 보실 수 있습니다.</div>
+          <div class="a"><div class="a-in">네. 보정 전 원본 JPG를 전체 제공합니다. 원본은 보정본과 함께 링크로 받아 보실 수 있습니다.</div></div>
         </details>
         <details>
           <summary>야외 촬영 때 비가 오면 어떻게 하나요? <span class="ic" aria-hidden="true"></span></summary>
-          <div class="a">촬영 1~2일 전 일기예보를 확인해 일정을 조율합니다. 우천 시 홈스냅으로 변경하거나 다른 날짜로 변경할 수 있습니다.</div>
+          <div class="a"><div class="a-in">촬영 1~2일 전 일기예보를 확인해 일정을 조율합니다. 우천 시 홈스냅으로 변경하거나 다른 날짜로 변경할 수 있습니다.</div></div>
         </details>
       </div>
       <p class="price-note">※ 상품·가격·일정·채널 정보는 시안용 예시이며, 실제 운영 기준으로 교체합니다.</p>
@@ -307,12 +316,13 @@
 
 <footer class="site-footer">
   <div class="wrap">
+    <div class="footer-word" aria-hidden="true">DOLSNAP</div>
     <div class="footer-grid">
       <div class="f-header">
         <a class="brand" href="index.html" aria-label="돌스냅 홈">
           <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 22h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M11.5 22a4.5 4.5 0 0 1 9 0" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 11.5v2.4M10.8 13.6l1.6 1.5M21.2 13.6l-1.6 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           <span class="brand-name">돌스냅</span>
-          <span class="brand-sub">DOLSNAP STUDIO</span>
+          <span class="brand-latin">DOLSNAP</span>
         </a>
         <p>돌잔치 · 야외촬영 · 홈스냅.<br>아이의 첫 한 해를 자연광 중심으로 기록하는 사진 스튜디오입니다.</p>
       </div>
@@ -335,7 +345,7 @@
         </ul>
       </div>
       <div class="f-col f-contact">
-        <h4>연락처 <span style="font-weight:500;color:#8E8879;font-size:13px">(시안 예시)</span></h4>
+        <h4>연락처 <span class="f-sub">(시안 예시)</span></h4>
         <ul>
           <li>카카오톡 채널 <b>@dolsnap</b><span>가장 빠른 답변</span></li>
           <li>전화 <b>02-000-0000</b><span>평일 10:00–18:30</span></li>
