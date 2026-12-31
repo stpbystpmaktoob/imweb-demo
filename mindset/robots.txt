@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stpbystpmaktoob.github.io/imweb-demo/mindset/sitemap.xml
