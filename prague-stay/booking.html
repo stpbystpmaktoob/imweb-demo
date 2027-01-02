@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예약하기 — PRAGUE STAY 프라하 한인민박</title>
+<meta name="description" content="프라하 스테이 예약 신청. 객실과 날짜를 고르면 성수기·비수기 요금이 자동으로 계산됩니다. 담당자 확인 후 24시간 안에 안내드립니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%238C4A32'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' text-anchor='middle' fill='%23fff'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="booking">
+
+<header class="site-head solid" id="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="PRAGUE STAY 홈">
+      <span class="wm">Prague Stay</span>
+      <span class="sub">프라하 한인민박</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="about.html">민박 소개</a>
+      <a href="rooms.html">객실</a>
+      <a class="on" href="booking.html" aria-current="page">예약</a>
+      <a href="faq.html">공지 · FAQ</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-line" href="rooms.html">객실 보기</a>
+      <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="drawer" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <nav aria-label="모바일 메뉴">
+    <a href="index.html">홈 <span>Home</span></a>
+    <a href="about.html">민박 소개 <span>About</span></a>
+    <a href="rooms.html">객실 <span>Rooms</span></a>
+    <a href="booking.html">예약하기 <span>Booking</span></a>
+    <a href="faq.html">공지 · FAQ <span>Info</span></a>
+  </nav>
+  <div class="drawer-foot">
+    <b>카카오톡 채널 @praguestay</b>
+    hello@prague-stay.kr · 체코 현지 09:00–21:00
+  </div>
+</div>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a><i>/</i><span>예약하기</span></nav>
+      <h1>예약하기</h1>
+      <p class="ph-en">Booking Request</p>
+      <p class="lead">객실과 날짜를 고르면 성수기·비수기 요금이 자동으로 계산됩니다. 신청서를 보내 주시면 담당자가 24시간 안에 빈 객실과 최종 금액을 확인해 드립니다.</p>
+    </div>
+  </section>
+
+  <section class="wrap bk-grid">
+    <form class="form-card" id="bk-form" novalidate>
+      <div class="fset">
+        <h3>숙박 일정 <span>Stay</span></h3>
+        <p class="fnote">체크인·체크아웃 날짜를 고르면 아래 요약에서 숙박 기간과 예상 금액을 바로 확인할 수 있습니다.</p>
+        <div class="fgrid">
+          <div class="field full">
+            <label for="bk-room">객실</label>
+            <select id="bk-room" name="room" required>
+              <option value="double">더블 룸 — 2인 · 17㎡ · €58~78</option>
+              <option value="twin">트윈 룸 — 2인 · 19㎡ · €62~84</option>
+              <option value="triple">트리플 룸 — 3인 · 24㎡ · €82~108</option>
+              <option value="attic">아틀릭 패밀리 스위트 — 4인 · 30㎡ · €96~128</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="bk-in">체크인 <i>*</i></label>
+            <input type="date" id="bk-in" name="in" required>
+            <span class="msg"></span>
+          </div>
+          <div class="field">
+            <label for="bk-out">체크아웃 <i>*</i></label>
+            <input type="date" id="bk-out" name="out" required>
+            <span class="msg"></span>
+          </div>
+          <div class="field">
+            <label for="bk-guests">인원</label>
+            <select id="bk-guests" name="guests">
+              <option value="1">1명</option>
+              <option value="2" selected>2명</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="fset">
+        <h3>예약자 정보 <span>Guest</span></h3>
+        <p class="fnote">확정 안내를 받으실 연락처를 적어 주세요. 카카오톡 ID도 괜찮습니다.</p>
+        <div class="fgrid">
+          <div class="field">
+            <label for="bk-name">성함 <i>*</i></label>
+            <input type="text" id="bk-name" name="name" autocomplete="name" placeholder="홍길동" required>
+            <span class="msg"></span>
+          </div>
+          <div class="field">
+            <label for="bk-phone">연락처 <i>*</i></label>
+            <input type="text" id="bk-phone" name="phone" placeholder="전화번호 또는 카카오톡 ID" required>
+            <span class="msg"></span>
+          </div>
+          <div class="field full">
+            <label for="bk-email">이메일 <span style="color:var(--muted);font-weight:400">(선택)</span></label>
+            <input type="email" id="bk-email" name="email" autocomplete="email" placeholder="name@example.com">
+            <span class="msg"></span>
+          </div>
+          <div class="field full">
+            <label for="bk-req">요청 사항 <span style="color:var(--muted);font-weight:400">(선택)</span></label>
+            <textarea id="bk-req" name="req" placeholder="도착 예정 시간, 유아 침대, 공항 픽업(편명·도착 시간) 등 편하게 적어 주세요."></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="fset">
+        <h3>확인 <span>Confirm</span></h3>
+        <label class="check" for="bk-agree">
+          <input type="checkbox" id="bk-agree" name="agree" required>
+          <span>예약 확인을 위해 성함·연락처·이메일을 수집하며, 예약 목적으로만 사용하는 것에 동의합니다. <button type="button" id="privacy-btn">수집 항목 보기</button></span>
+        </label>
+        <p class="agree-msg">개인정보 수집·이용에 동의해 주세요.</p>
+        <div style="margin-top:22px">
+          <button class="btn btn-solid btn-block" type="submit">예약 신청하기</button>
+        </div>
+        <p class="fnote" style="margin:12px 0 0">* 이 페이지는 디자인 시안입니다. 실제 예약·결제·전송은 이루어지지 않습니다.</p>
+      </div>
+    </form>
+
+    <aside class="bk-summary" aria-label="예약 요약">
+      <p class="bs-k">BOOKING SUMMARY</p>
+      <div class="bs-room">
+        <img id="bs-thumb" src="assets/img/room-double-1.webp" alt="선택한 객실 사진">
+        <div><b id="bs-name">더블 룸</b><span id="bs-en">Double Room</span></div>
+      </div>
+      <div class="bs-lines">
+        <div><span>체크인</span><b id="bs-in">—</b></div>
+        <div><span>체크아웃</span><b id="bs-out">—</b></div>
+        <div><span>숙박</span><b id="bs-nights">—</b></div>
+        <div><span>인원</span><b id="bs-guests">—</b></div>
+      </div>
+      <p class="bs-break" id="bs-break"></p>
+      <div class="bs-total"><span>예상 합계</span><b id="bs-total">€0</b></div>
+      <p class="bs-note">조식·VAT 포함 · 체코 시티택스 별도<br>표시 요금은 시안용 샘플입니다.</p>
+      <a class="bs-kakao" href="faq.html#contact">카카오톡으로 먼저 문의하기</a>
+    </aside>
+  </section>
+
+  <!-- Steps -->
+  <section class="sec sec-tight" style="background:var(--sand)">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <h2>예약 절차 <span class="en">How it works</span></h2>
+          <p>신청서를 보내면 24시간 안에 담당자가 직접 확인해 답장드립니다.</p>
+        </div>
+      </div>
+      <ol class="steps" data-reveal>
+        <li><b>01</b><h4>신청서 제출</h4><p>객실·날짜·인원을 고르고 연락처를 적어 보냅니다.</p></li>
+        <li><b>02</b><h4>확인 · 안내</h4><p>24시간 안에 빈 객실과 최종 금액을 카카오톡·이메일로 안내합니다.</p></li>
+        <li><b>03</b><h4>입금 · 결제</h4><p>안내받은 계좌로 입금하거나, 카드 결제 링크로 결제합니다.</p></li>
+        <li><b>04</b><h4>예약 확정</h4><p>확정 안내와 체크인 방법, 찾아오는 길을 보내 드립니다.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Cancellation + payment -->
+  <section class="sec">
+    <div class="wrap infocols">
+      <div data-reveal>
+        <div class="sec-head" style="margin-bottom:18px">
+          <div><h2>취소 · 환불 규정 <span class="en">Cancellation</span></h2></div>
+        </div>
+        <div class="tbl-scroll">
+          <table class="tbl">
+            <thead><tr><th>취소 시점</th><th class="num">환불</th></tr></thead>
+            <tbody>
+              <tr><td>체크인 7일 전까지</td><td class="num">전액 환불</td></tr>
+              <tr><td>체크인 3~6일 전</td><td class="num">50% 환불</td></tr>
+              <tr><td>체크인 2일 전 ~ 당일</td><td class="num">환불 불가</td></tr>
+              <tr><td>비수기 예약</td><td class="num">체크인 3일 전까지 전액 환불</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="rate-note">* 위 규정은 시안용 샘플입니다. 실제 운영 규정은 오픈 전 확정해 공지해 주세요.</p>
+      </div>
+      <div data-reveal style="--d:120ms">
+        <div class="sec-head" style="margin-bottom:18px">
+          <div><h2>결제 안내 <span class="en">Payment</span></h2></div>
+        </div>
+        <ul class="rulelist">
+          <li><b>기본</b><span>계좌이체 (확정 안내와 함께 계좌 정보를 보내 드립니다)</span></li>
+          <li><b>카드</b><span>요청 시 결제 링크 발송 · 카드사 환율과 해외 결제 수수료 별도</span></li>
+          <li><b>통화</b><span>EUR(유로) 기준 · 원화 환산 금액은 입금일 환율에 따라 달라집니다</span></li>
+          <li><b>포함</b><span>조식 · 무료 Wi-Fi · 세금(VAT)</span></li>
+          <li><b>별도</b><span>체코 시티택스(1인 1박) · 공항 픽업(편도 €28)</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap band-in">
+      <div data-reveal>
+        <h2>예약 전에 궁금한 점이 있으신가요?</h2>
+        <p>자주 묻는 질문을 모아 두었습니다. 찾는 답이 없으면 카카오톡으로 문의해 주세요.</p>
+      </div>
+      <div class="band-actions" data-reveal style="--d:120ms">
+        <a class="btn btn-light" href="faq.html">공지 · FAQ 보기</a>
+        <button class="btn btn-outline-light" type="button" data-kakao>카카오톡 상담</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="wm">Prague Stay</div>
+        <div class="sub">프라하 한인민박</div>
+        <p>구시가지와 중앙역 사이, 한국어가 통하는 작은 게스트하우스.</p>
+      </div>
+      <div class="foot-col">
+        <h4>MENU</h4>
+        <ul>
+          <li><a href="about.html">민박 소개</a></li>
+          <li><a href="rooms.html">객실 안내</a></li>
+          <li><a href="booking.html">예약하기</a></li>
+          <li><a href="faq.html">공지 · FAQ</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>CONTACT</h4>
+        <ul>
+          <li>카카오톡 채널 <a href="faq.html#contact">@praguestay</a></li>
+          <li><a href="mailto:hello@prague-stay.kr">hello@prague-stay.kr</a></li>
+          <li>+420 000 000 000 <span>(샘플)</span></li>
+          <li>상담 09:00–21:00 <span>(체코 현지)</span></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>ADDRESS</h4>
+        <ul>
+          <li>Na Poříčí 56, 110 00 Praha 1</li>
+          <li>체크인 15:00–22:00 · 체크아웃 11:00</li>
+          <li>조식 07:30–09:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2027 PRAGUE STAY. 이 페이지는 아임웹 의뢰용 디자인 시안(데모)입니다. 실제 예약·결제·상담이 처리되지 않으며, 상호·주소·연락처·요금·사진은 모두 샘플입니다.</p>
+      <p>디자인 시안 · MAKTOOB LAB</p>
+    </div>
+  </div>
+</footer>
+
+<button class="chat-btn" id="chat-btn" type="button" aria-expanded="false" aria-controls="chat-panel" aria-label="실시간 상담 열기">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 9 9 0 0 1-3.6-.7L4 20l1-3.8a8.1 8.1 0 0 1-1.5-4.7A8.4 8.4 0 0 1 12 3.2a8.4 8.4 0 0 1 9 8.3Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>
+</button>
+<div class="chat-panel" id="chat-panel" aria-hidden="true">
+  <div class="cp-head"><b>실시간 상담</b><button class="cp-x" id="chat-close" type="button" aria-label="상담 창 닫기">×</button></div>
+  <p>체코 현지 09:00–21:00 · 보통 10분 안에 답장드립니다.</p>
+  <div class="chat-opt">
+    <button type="button" data-kakao><span><span class="kk">카카오톡 채널</span><small>@praguestay · 실시간 채팅</small></span><span aria-hidden="true">→</span></button>
+    <a href="faq.html#contact"><span><b>1:1 문의 남기기</b><small>답변은 영업시간 내 이메일·문자로</small></span><span aria-hidden="true">→</span></a>
+  </div>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-x" type="button" data-close aria-label="닫기">×</button>
+    <p class="modal-kicker" id="modal-kicker">시안 데모</p>
+    <h3 id="modal-title"></h3>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-actions"></div>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

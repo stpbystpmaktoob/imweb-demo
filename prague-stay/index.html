@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRAGUE STAY — 체코 프라하 한인민박 | 프라하 스테이</title>
+<meta name="description" content="체코 프라하 한인민박 프라하 스테이. 구시가지·중앙역 도보권, 욕실이 딸린 개인실 4종, 매일 아침 한식 조식, 한국어 응대. 날짜를 넣어 바로 예약 신청하세요.">
+<meta property="og:title" content="PRAGUE STAY — 체코 프라하 한인민박">
+<meta property="og:description" content="프라하의 아침이 편안한 집. 개인실 4종 · 한식 조식 · 한국어 응대.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%238C4A32'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' text-anchor='middle' fill='%23fff'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/img/hero.webp">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+
+<header class="site-head" id="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="PRAGUE STAY 홈">
+      <span class="wm">Prague Stay</span>
+      <span class="sub">프라하 한인민박</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="about.html">민박 소개</a>
+      <a href="rooms.html">객실</a>
+      <a href="booking.html">예약</a>
+      <a href="faq.html">공지 · FAQ</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-line" href="booking.html">예약하기</a>
+      <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="drawer" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <nav aria-label="모바일 메뉴">
+    <a href="index.html">홈 <span>Home</span></a>
+    <a href="about.html">민박 소개 <span>About</span></a>
+    <a href="rooms.html">객실 <span>Rooms</span></a>
+    <a href="booking.html">예약하기 <span>Booking</span></a>
+    <a href="faq.html">공지 · FAQ <span>Info</span></a>
+  </nav>
+  <div class="drawer-foot">
+    <b>카카오톡 채널 @praguestay</b>
+    hello@prague-stay.kr · 체코 현지 09:00–21:00
+  </div>
+</div>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-media"><img src="assets/img/hero.webp" alt="프라하 구시가지의 붉은 지붕과 블타바 강, 멀리 찰스 브리지" fetchpriority="high"></div>
+    <div class="hero-in">
+      <div class="hero-copy">
+        <p class="kicker">체코 프라하 · 한인민박</p>
+        <h1>프라하의 아침이<br><em>편안한</em> 집</h1>
+        <p>구시가지와 중앙역 사이, 한국어로 응대하는 작은 게스트하우스. 매일 아침 한식 조식이 나옵니다.</p>
+      </div>
+      <form class="searchbar" id="hero-search" action="booking.html" method="get" aria-label="객실 날짜 검색">
+        <div class="sb-field">
+          <label for="hs-in">체크인</label>
+          <input type="date" id="hs-in" name="in" required>
+        </div>
+        <div class="sb-field">
+          <label for="hs-out">체크아웃</label>
+          <input type="date" id="hs-out" name="out" required>
+        </div>
+        <div class="sb-field">
+          <label for="hs-guests">인원</label>
+          <select id="hs-guests" name="guests">
+            <option value="1">1명</option>
+            <option value="2" selected>2명</option>
+            <option value="3">3명</option>
+            <option value="4">4명</option>
+          </select>
+        </div>
+        <button class="btn btn-solid sb-btn" type="submit">객실 찾기</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="sec" id="intro">
+    <div class="wrap intro-grid">
+      <div class="intro-copy" data-reveal>
+        <p class="kicker">PRAGUE STAY · 프라하 스테이</p>
+        <h2>여행의 피로가<br>풀리는 집</h2>
+        <p>프라하 스테이는 구시가지와 중앙역 사이, 프라하의 중심까지 걸어서 닿는 자리에 있습니다. 한국인 사장님이 상주하며 체크인부터 여행 팁까지 한국어로 안내해 드립니다.</p>
+        <p>방은 단출하지만 침구와 욕실은 매일 새로 정돈합니다. 아침에는 집에서 먹던 한식이 나옵니다.</p>
+        <ul class="facts">
+          <li>중앙역 도보 8분</li>
+          <li>구시가지 도보 15분</li>
+          <li>매일 한식 조식</li>
+          <li>한국어 응대</li>
+        </ul>
+      </div>
+      <figure class="intro-media" data-reveal style="--d:140ms">
+        <img src="assets/img/window-room.webp" alt="큰 창 옆에 놓인 침대와 프라하 시내 전망" loading="lazy">
+        <figcaption><b>Guest rooms</b> 모든 객실은 욕실이 딸린 개인실입니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Rooms preview -->
+  <section class="sec sec-tight" id="rooms">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <h2>머무는 곳 <span class="en">Rooms</span></h2>
+          <p>네 가지 객실, 모두 욕실이 딸린 개인실입니다. 성수기와 비수기 요금이 다르며, 날짜를 넣으면 예약 신청까지 바로 이어집니다.</p>
+        </div>
+        <div class="side"><a class="tlink" href="rooms.html">객실 전체 보기 <span class="ar">→</span></a></div>
+      </div>
+
+      <div class="rooms-grid">
+        <a class="room-feature" href="room-detail.html?id=double" data-reveal>
+          <figure><img src="assets/img/room-double-1.webp" alt="흰 침구와 원목 헤드보드가 있는 더블 룸" loading="lazy"></figure>
+          <div class="rf-body">
+            <div>
+              <h3>더블 룸 <span>Double Room</span></h3>
+              <p class="rf-meta">2인 · 17㎡ · 퀸 베드 1 · 개인 욕실</p>
+            </div>
+            <p class="rf-price">1박<br><b>€58</b> ~ €78</p>
+          </div>
+        </a>
+
+        <div class="room-list" data-reveal style="--d:120ms">
+          <a href="room-detail.html?id=twin">
+            <figure><img src="assets/img/room-twin-1.webp" alt="싱글 베드 두 개가 놓인 트윈 룸" loading="lazy"></figure>
+            <div>
+              <h3>트윈 룸 <span>Twin Room</span></h3>
+              <p>2인 · 19㎡ · 싱글 베드 2 · <b>€62</b> ~ €84</p>
+            </div>
+          </a>
+          <a href="room-detail.html?id=triple">
+            <figure><img src="assets/img/room-triple-1.webp" alt="싱글 베드 세 개가 놓인 트리플 룸" loading="lazy"></figure>
+            <div>
+              <h3>트리플 룸 <span>Triple Room</span></h3>
+              <p>3인 · 24㎡ · 싱글 베드 3 · <b>€82</b> ~ €108</p>
+            </div>
+          </a>
+          <a href="room-detail.html?id=attic">
+            <figure><img src="assets/img/room-attic-1.webp" alt="경사 지붕 아래 침대가 있는 다락 패밀리 스위트" loading="lazy"></figure>
+            <div>
+              <h3>아틀릭 패밀리 스위트 <span>Attic Family Suite</span></h3>
+              <p>4인 · 30㎡ · 침대 2 + 매트리스 2 · <b>€96</b> ~ €128</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="rooms-foot" data-reveal>
+        <a class="tlink" href="rooms.html">요금표와 객실 사진 모두 보기 <span class="ar">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breakfast -->
+  <section class="sec sec-sand" id="breakfast">
+    <div class="wrap bf-grid">
+      <figure class="bf-media" data-reveal>
+        <img src="assets/img/breakfast.webp" alt="된장국과 반찬, 고기 요리가 차려진 한식 상" loading="lazy">
+        <figcaption class="tag">매일 07:30 – 09:30</figcaption>
+      </figure>
+      <div class="bf-copy" data-reveal style="--d:120ms">
+        <p class="kicker">BREAKFAST</p>
+        <h2>아침은 집에서 먹던<br>한식으로</h2>
+        <p>매일 아침 공용 다이닝에서 한식 조식이 나옵니다. 그날 끓인 국에 김치, 계란말이, 나물 몇 가지. 토스트와 커피, 차도 함께 준비합니다.</p>
+        <ul class="menu-list">
+          <li><b>밥 · 국</b> 쌀밥, 된장국 · 미역국 · 콩나물국 중 하루 한 가지</li>
+          <li><b>반찬</b> 김치, 계란말이, 나물 2~3가지</li>
+          <li><b>곁들임</b> 토스트, 시리얼, 계절 과일</li>
+          <li><b>음료</b> 커피, 녹차 · 홍차, 주스</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section class="sec" id="location">
+    <div class="wrap loc-grid">
+      <div class="loc-copy" data-reveal>
+        <p class="kicker">LOCATION</p>
+        <h2>걸어서 닿는<br>프라하</h2>
+        <p>숙소는 프라하 1구, 중앙역과 플로렌츠 버스터미널 사이에 있습니다. 시내 어디를 가도 지하철과 트램이 가깝고, 구시가지까지는 걸어서 갑니다.</p>
+        <ul class="walk">
+          <li><span>중앙역 Hlavní nádraží</span><b>8<i>분</i></b></li>
+          <li><span>플로렌츠 버스터미널</span><b>7<i>분</i></b></li>
+          <li><span>구시가지 광장</span><b>15<i>분</i></b></li>
+          <li><span>찰스 브리지</span><b>18<i>분</i></b></li>
+          <li><span>바츨라프 광장</span><b>10<i>분</i></b></li>
+          <li><span>파우더 타워</span><b>6<i>분</i></b></li>
+        </ul>
+      </div>
+      <figure class="loc-media" data-reveal style="--d:140ms">
+        <img src="assets/img/street.webp" alt="돌바닥이 깔린 프라하 구시가지의 좁은 골목" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="band">
+    <div class="wrap band-in">
+      <div data-reveal>
+        <h2>프라하에서의 날짜를 알려주세요</h2>
+        <p>빈 객실과 요금을 확인해 드립니다. 예약 신청은 1분이면 충분합니다.</p>
+      </div>
+      <div class="band-actions" data-reveal style="--d:120ms">
+        <a class="btn btn-light" href="booking.html">예약하기</a>
+        <button class="btn btn-outline-light" type="button" data-kakao>카카오톡 상담</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="wm">Prague Stay</div>
+        <div class="sub">프라하 한인민박</div>
+        <p>구시가지와 중앙역 사이, 한국어가 통하는 작은 게스트하우스.</p>
+      </div>
+      <div class="foot-col">
+        <h4>MENU</h4>
+        <ul>
+          <li><a href="about.html">민박 소개</a></li>
+          <li><a href="rooms.html">객실 안내</a></li>
+          <li><a href="booking.html">예약하기</a></li>
+          <li><a href="faq.html">공지 · FAQ</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>CONTACT</h4>
+        <ul>
+          <li>카카오톡 채널 <a href="faq.html#contact">@praguestay</a></li>
+          <li><a href="mailto:hello@prague-stay.kr">hello@prague-stay.kr</a></li>
+          <li>+420 000 000 000 <span>(샘플)</span></li>
+          <li>상담 09:00–21:00 <span>(체코 현지)</span></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>ADDRESS</h4>
+        <ul>
+          <li>Na Poříčí 56, 110 00 Praha 1</li>
+          <li>체크인 15:00–22:00 · 체크아웃 11:00</li>
+          <li>조식 07:30–09:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2027 PRAGUE STAY. 이 페이지는 아임웹 의뢰용 디자인 시안(데모)입니다. 실제 예약·결제·상담이 처리되지 않으며, 상호·주소·연락처·요금·사진은 모두 샘플입니다.</p>
+      <p>디자인 시안 · MAKTOOB LAB</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Chat widget -->
+<button class="chat-btn" id="chat-btn" type="button" aria-expanded="false" aria-controls="chat-panel" aria-label="실시간 상담 열기">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 9 9 0 0 1-3.6-.7L4 20l1-3.8a8.1 8.1 0 0 1-1.5-4.7A8.4 8.4 0 0 1 12 3.2a8.4 8.4 0 0 1 9 8.3Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>
+</button>
+<div class="chat-panel" id="chat-panel" aria-hidden="true">
+  <div class="cp-head"><b>실시간 상담</b><button class="cp-x" id="chat-close" type="button" aria-label="상담 창 닫기">×</button></div>
+  <p>체코 현지 09:00–21:00 · 보통 10분 안에 답장드립니다.</p>
+  <div class="chat-opt">
+    <button type="button" data-kakao><span><span class="kk">카카오톡 채널</span><small>@praguestay · 실시간 채팅</small></span><span aria-hidden="true">→</span></button>
+    <a href="faq.html#contact"><span><b>1:1 문의 남기기</b><small>답변은 영업시간 내 이메일·문자로</small></span><span aria-hidden="true">→</span></a>
+  </div>
+</div>
+
+<!-- Demo modal -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-x" type="button" data-close aria-label="닫기">×</button>
+    <p class="modal-kicker" id="modal-kicker">시안 데모</p>
+    <h3 id="modal-title"></h3>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-actions"></div>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
