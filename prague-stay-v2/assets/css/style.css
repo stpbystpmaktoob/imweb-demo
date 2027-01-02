@@ -1,6 +1,6 @@
 /* ==========================================================================
    PRAGUE STAY — 체코 프라하 한인민박 (Design Study 2027 · 3 themes)
-   A · Warm Stayfolio Editorial      alabaster · ink · terracotta brick
+   A · Warm Classic                  alabaster · ink · terracotta brick
    B · Prague Linen & Sage Minimal   oat linen · deep charcoal · sage
    C · Boutique Twilight             espresso walnut · cream · antique brass
    ========================================================================== */
@@ -20,7 +20,7 @@
 :root{
   --wrap:1300px;
   --pad:clamp(20px,4.4vw,60px);
-  --strip-h:36px;
+  --strip-h:0px;
   --head-h:84px;
   --ease-out:cubic-bezier(0.23,1,0.32,1);
   --ease-in-out:cubic-bezier(0.77,0,0.175,1);
@@ -30,7 +30,7 @@
   --on-photo:#FFFFFF;
 }
 
-/* A — Warm Stayfolio Editorial */
+/* A — Warm Classic */
 html[data-theme="a"]{
   --bg:#FAF8F4; --bg-2:#F1ECE3; --surface:#FFFFFF; --sand:#F1ECE3; --cream:#F7F2E9;
   --ink:#1A1917; --ink-2:#3B3732; --muted:#847B71;
@@ -40,7 +40,7 @@ html[data-theme="a"]{
   --field-bg:#FFFDF9; --img-bg:#E8E3DA;
   --font-display:"PS Serif","Noto Serif KR",serif;
   --disp-weight:500; --disp-ls:-.035em; --disp-lh:1.16;
-  --font-latin:"PS Latin","Cormorant Garamond",Georgia,serif; --latin-style:italic;
+  --font-latin:"PS Latin","Cormorant Garamond",Georgia,serif; --latin-style:normal;
   --font-label:"PS Sans",Pretendard,sans-serif; --label-ls:.16em;
   --hero-em:#F3D6C0;
   --band-overlay:linear-gradient(180deg,rgba(30,17,11,.72),rgba(30,17,11,.78));
@@ -74,7 +74,7 @@ html[data-theme="c"]{
   --field-bg:#2A2421; --img-bg:#2A2421;
   --font-display:"PS Serif","Noto Serif KR",serif;
   --disp-weight:500; --disp-ls:-.03em; --disp-lh:1.18;
-  --font-latin:"PS Latin","Cormorant Garamond",Georgia,serif; --latin-style:italic;
+  --font-latin:"PS Latin","Cormorant Garamond",Georgia,serif; --latin-style:normal;
   --font-label:"PS Sans",Pretendard,sans-serif; --label-ls:.18em;
   --hero-em:#D9B981;
   --band-overlay:linear-gradient(180deg,rgba(16,13,11,.8),rgba(16,13,11,.86));
@@ -104,11 +104,8 @@ option{background:var(--bg);color:var(--ink)}
 
 /* ---------- Typography ---------- */
 h1,h2,h3,h4{font-family:var(--font-display);font-weight:var(--disp-weight);letter-spacing:var(--disp-ls);line-height:var(--disp-lh)}
-h1 em,h2 em,h3 em{font-family:var(--font-latin);font-style:var(--latin-style);font-weight:400;letter-spacing:-.01em;color:var(--accent);font-size:1.06em;line-height:.92}
-.en{font-family:var(--font-latin);font-style:var(--latin-style);font-weight:400;letter-spacing:0;color:var(--accent)}
-html[data-theme="b"] .en,html[data-theme="b"] h2 em,html[data-theme="b"] h3 em{text-transform:uppercase;font-size:.56em;letter-spacing:.1em;font-weight:500;vertical-align:.14em;line-height:1}
-html[data-theme="b"] .hero-copy h1 em{font-size:.78em;letter-spacing:.02em;vertical-align:.06em}
-html[data-theme="b"] .intro-copy h2 em,html[data-theme="b"] .band h2 em{text-transform:none;font-size:.9em;letter-spacing:-.03em;vertical-align:0}
+h1 em,h2 em,h3 em{font-style:normal;font-weight:inherit;color:inherit;font-size:1em;letter-spacing:inherit}
+.en{font-family:var(--font-label);font-style:normal;font-weight:500;font-size:max(12.5px,.34em);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);vertical-align:.42em;margin-left:.5em;line-height:1}
 
 .kicker{font-family:var(--font-label);font-size:13px;font-weight:600;letter-spacing:var(--label-ls);text-transform:uppercase;color:var(--accent)}
 .eyebrow{font-size:13px;font-weight:600;letter-spacing:.1em;color:var(--muted)}
@@ -146,24 +143,6 @@ html[data-theme="b"] .intro-copy h2 em,html[data-theme="b"] .band h2 em{text-tra
 .tlink:hover .ar{transform:translateX(4px)}
 .tlink-light{border-color:rgba(255,255,255,.55);color:#fff}
 .tlink-light:hover{color:#fff;border-color:#fff}
-
-/* ---------- Theme strip (design study switcher) ---------- */
-.strip{position:fixed;top:0;left:0;right:0;z-index:110;height:var(--strip-h);background:var(--bg);border-bottom:1px solid var(--line-2);color:var(--muted);transition:background-color .4s var(--ease-out),color .4s var(--ease-out)}
-.strip-in{width:min(var(--wrap),100% - 2 * var(--pad));margin-inline:auto;height:100%;display:flex;align-items:center;justify-content:space-between;gap:18px;font-family:var(--font-label);font-size:13px;letter-spacing:.13em;text-transform:uppercase}
-.strip-t{display:flex;align-items:center;gap:10px;white-space:nowrap;font-size:12.5px;letter-spacing:.16em}
-.strip-t span{color:var(--ink);font-weight:600}
-.strip-t i{font-style:normal;opacity:.45}
-.strip-links{display:flex;align-items:center;gap:26px}
-.strip-links a{display:inline-flex;align-items:center;gap:7px;padding:6px 0;font-size:12.5px;letter-spacing:.12em;color:var(--muted);border-bottom:1px solid transparent;transition:color .2s var(--ease-out),border-color .2s var(--ease-out)}
-.strip-links a b{font-weight:600;font-size:12.5px;letter-spacing:.04em}
-.strip-links a .sw{width:7px;height:7px;flex:none;background:currentColor;opacity:.55}
-.strip-links a[data-theme-link="a"] .sw{background:#8F4A33}
-.strip-links a[data-theme-link="b"] .sw{background:#4C5E52}
-.strip-links a[data-theme-link="c"] .sw{background:#B8935A}
-.strip-links a:hover{color:var(--ink)}
-.strip-links a.on{color:var(--ink);border-color:var(--accent)}
-.strip-links a.on .sw{opacity:1}
-html[data-theme="b"] .strip-links a{font-family:"PS Grotesk",Archivo,sans-serif;letter-spacing:.16em}
 
 /* ---------- Header ---------- */
 .site-head{position:fixed;top:var(--strip-h);left:0;right:0;z-index:90;color:#fff;transition:background-color .4s var(--ease-out),color .4s var(--ease-out)}
@@ -217,11 +196,10 @@ html[data-theme="c"] .hero::before{background:var(--hero-overlay),linear-gradien
 html[data-theme="c"] .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 80% at 80% 10%,rgba(184,147,90,.16),transparent 60%);pointer-events:none}
 .hero-in{width:min(var(--wrap),100% - 2 * var(--pad));margin-inline:auto;flex:1;display:flex;align-items:flex-end;gap:40px;padding-top:calc(var(--strip-h) + var(--head-h) + 40px);padding-bottom:clamp(30px,5vh,56px)}
 .hero-copy{max-width:820px;text-shadow:0 1px 26px rgba(0,0,0,.32)}
-.hero-kicker{display:flex;align-items:center;gap:14px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.88);margin-bottom:22px}
-.hero-kicker i{display:block;width:40px;height:1px;background:rgba(255,255,255,.6)}
+.hero-kicker{font-size:15px;font-weight:500;letter-spacing:.04em;color:rgba(255,255,255,.92);margin-bottom:16px}
 .hero-copy h1{font-size:clamp(42px,6vw,86px);font-weight:var(--disp-weight);line-height:1.08;letter-spacing:-.04em;text-wrap:balance;color:#fff}
 html[data-theme="b"] .hero-copy h1{font-weight:500;line-height:1.12}
-.hero-copy h1 em{color:var(--hero-em);font-size:1.04em}
+.hero-copy h1 em{color:#fff;font-size:1em}
 .hero-sub{margin-top:24px;font-size:clamp(15.5px,1.35vw,18.5px);line-height:1.72;color:rgba(255,255,255,.9);max-width:48ch}
 .hero-side{margin-left:auto;flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:14px;padding-bottom:8px;font-family:var(--font-label);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.78);writing-mode:vertical-rl;text-orientation:mixed;white-space:nowrap}
 .hero-side i{display:block;width:1px;height:48px;background:rgba(255,255,255,.5)}
@@ -368,10 +346,8 @@ html[data-theme="b"] .band-kicker{color:#DDE7DF}
 .crumb a:hover{color:#fff}
 .crumb i{font-style:normal;opacity:.5}
 .page-hero h1{font-size:clamp(40px,5.4vw,76px);letter-spacing:-.045em;line-height:1.06;color:#fff;text-wrap:balance}
-.page-hero h1 em{color:var(--hero-em);font-size:.92em}
+.page-hero h1 em{font-family:var(--font-label);font-style:normal;font-weight:500;font-size:max(12.5px,.26em);letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.72);vertical-align:.55em;margin-left:.6em}
 .page-hero .lead{margin-top:20px;color:rgba(255,255,255,.9);max-width:56ch;font-size:clamp(15.5px,1.3vw,18px)}
-.page-hero .ph-kicker{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:16px;display:flex;align-items:center;gap:14px}
-.page-hero .ph-kicker i{display:block;width:36px;height:1px;background:rgba(255,255,255,.6)}
 
 /* ---------- Rooms page ---------- */
 .filters{display:flex;align-items:center;gap:30px;border-bottom:1px solid var(--line);margin-top:4px;overflow-x:auto}
@@ -812,4 +788,23 @@ html[data-theme="c"] .g-zoom{background:rgba(31,27,24,.9);color:var(--ink)}
   .searchbar{grid-template-columns:1fr}
   .sb-field{border-right:0;padding-left:0 !important}
   .sb-field:nth-child(3){grid-column:auto}
+}
+
+
+/* ---------- Practical layout refinements (clean, booking-first) ---------- */
+.intro-media{padding:0}
+.intro-media .im-a img{aspect-ratio:4/3}
+.intro-media .im-b{display:none}
+.intro-media .im-cap{margin-top:14px;font-size:14px;line-height:1.6;color:var(--muted)}
+.intro-media .im-cap b{color:var(--ink);font-weight:600;margin-right:8px}
+.bf-media{padding:0}
+.bf-media .bf-a img{aspect-ratio:4/3}
+.bf-media .bf-b,.bf-media .tag{display:none}
+.bf-media .bf-cap{margin-top:14px;font-size:14px;line-height:1.6;color:var(--muted)}
+.sec-head{margin-bottom:clamp(26px,3.2vw,44px)}
+.sec-head p{margin-top:12px}
+.hero-copy h1{letter-spacing:-.035em}
+@media (max-width:920px){
+  .intro-media{padding:0}
+  .bf-media{padding:0}
 }
