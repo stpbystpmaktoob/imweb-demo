@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PRAGUE STAY — 체코 프라하 한인민박 (Design Study 2027 · 3 themes)
+   PRAGUE STAY — 체코 프라하 한인민박 (theme a | b | c)
    A · Warm Classic                  alabaster · ink · terracotta brick
    B · Prague Linen & Sage Minimal   oat linen · deep charcoal · sage
    C · Boutique Twilight             espresso walnut · cream · antique brass
@@ -201,9 +201,6 @@ html[data-theme="c"] .hero::after{content:"";position:absolute;inset:0;z-index:-
 html[data-theme="b"] .hero-copy h1{font-weight:500;line-height:1.12}
 .hero-copy h1 em{color:#fff;font-size:1em}
 .hero-sub{margin-top:24px;font-size:clamp(15.5px,1.35vw,18.5px);line-height:1.72;color:rgba(255,255,255,.9);max-width:48ch}
-.hero-side{margin-left:auto;flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:14px;padding-bottom:8px;font-family:var(--font-label);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.78);writing-mode:vertical-rl;text-orientation:mixed;white-space:nowrap}
-.hero-side i{display:block;width:1px;height:48px;background:rgba(255,255,255,.5)}
-@media (max-width:1180px){.hero-side{display:none}}
 .hero-scroll{position:absolute;left:50%;bottom:calc(clamp(30px,5vh,56px) + 100px);transform:translateX(-50%);display:none}
 
 /* hero reservation strip : underline fields (Sanders grammar) */
@@ -699,8 +696,7 @@ html[data-theme="c"] .g-zoom{background:rgba(31,27,24,.9);color:var(--ink)}
   .strip-links{gap:20px}
   .hero{min-height:min(100svh,860px)}
   .hero-in{padding-top:calc(var(--strip-h) + var(--head-h) + 34px)}
-  .hero-side{display:none}
-  .searchbar{grid-template-columns:1fr 1fr}
+    .searchbar{grid-template-columns:1fr 1fr}
   .sb-field{padding:15px 18px 13px 0;border-bottom:1px solid rgba(255,255,255,.18)}
   .sb-field + .sb-field{padding-left:18px}
   .sb-field:nth-child(2){border-right:0}

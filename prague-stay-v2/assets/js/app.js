@@ -1,4 +1,4 @@
-/* PRAGUE STAY — 공통 스크립트 + 페이지별 로직 (Design Study 2027 · theme a|b|c) */
+/* PRAGUE STAY — 공통 스크립트 + 페이지별 로직 (theme a|b|c) */
 (function () {
   "use strict";
   var PS = window.PS || {};
